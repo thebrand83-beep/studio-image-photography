@@ -27,7 +27,13 @@ function image(p,label){var id='i'+Math.random().toString(36).slice(2);
   setTimeout(function(){var f=document.getElementById(id+'f'),u=document.getElementById(id+'u');
     f.onchange=function(){var file=f.files[0];if(!file)return;compress(file,function(d){set(p,d);document.getElementById(id+'p').src=d;u.value='(תמונה חדשה – תועלה בפרסום)';toast('✓ התמונה נוספה ודוחסה');});};
     u.oninput=function(){if(u.value&&u.value.indexOf('(')!==0){set(p,u.value);document.getElementById(id+'p').src=u.value;}};});
-  var v=get(p)||'';return '<div class="f"><span>'+esc(label)+'</span><div class="img"><img id="'+id+'p" src="'+esc(v)+'" alt=""><div class="c"><input type="file" accept="image/*" id="'+id+'f"><input id="'+id+'u" dir="ltr" value="'+esc(v.indexOf('data:')===0?'(תמונה חדשה – תועלה בפרסום)':v)+'" placeholder="assets/portfolio/..."></div></div></div>';}
+  var v=get(p)||'';return '<div class="f"><span>'+esc(label)+'</span><div class="img"><img id="'+id+'p" src="'+esc(v)+'" alt=""><div class="c"><input type="file" accept="image/*" id="'+id+'f"><input id="'+id+'u" dir="ltr" value="'+esc(v.indexOf('data:')===0?'(תמונה חדשה – תועלה בפרסום)':v)+'" placeholder="assets/portfolio/..."></div></div>'+focal(p)+'</div>';}
+function posPath(p){if(/\.img$/.test(p))return p.replace(/\.img$/,'.pos');var m=p.match(/^media\.(hero|about|evf|manifesto)$/);return m?'media.pos.'+m[1]:null;}
+var FOCAL=[['','אוטומטי (מרכז)'],['50% 0%','למעלה'],['50% 15%','מרכז-עליון'],['50% 30%','שליש עליון'],['50% 50%','מרכז'],['50% 80%','למטה'],['20% 30%','שמאל-עליון'],['80% 30%','ימין-עליון']];
+function focal(p){var pp=posPath(p);if(!pp)return '';var id='fp'+Math.random().toString(36).slice(2),v=get(pp)||'';
+  setTimeout(function(){var el=document.getElementById(id);if(!el)return;el.onchange=function(){set(pp,el.value);var im=el.closest('.f').querySelector('.img img');if(im)im.style.objectPosition=el.value||'';toast('✓ מיקוד התמונה עודכן');};var im=el.closest('.f').querySelector('.img img');if(im&&v)im.style.objectPosition=v;});
+  var opts=FOCAL.slice();if(v&&!FOCAL.some(function(o){return o[0]===v;}))opts.push([v,'מותאם: '+v]);
+  return '<label class="f focal"><span>מיקוד תמונה (כדי שראשים ופנים לא ייחתכו)</span><select id="'+id+'">'+opts.map(function(o){return '<option value="'+esc(o[0])+'"'+(o[0]===v?' selected':'')+'>'+esc(o[1])+'</option>';}).join('')+'</select></label>';}
 function compress(file,cb){var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var max=2000,w=im.width,h=im.height,s=Math.min(1,max/Math.max(w,h));var c=document.createElement('canvas');c.width=Math.round(w*s);c.height=Math.round(h*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
   var d=c.toDataURL('image/webp',.82);if(d.indexOf('data:image/webp')!==0)d=c.toDataURL('image/jpeg',.84);cb(d);};im.src=r.result;};r.readAsDataURL(file);}
 function list(arrP,title,itemFn,tpl){var arr=get(arrP)||[];

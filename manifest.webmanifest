@@ -1,0 +1,24 @@
+{
+ "name": "Studio Image Photography",
+ "short_name": "Studio Image",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#141210",
+ "theme_color": "#141210",
+ "lang": "he",
+ "dir": "rtl",
+ "icons": [
+  {
+   "src": "assets/img/favicon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/img/favicon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

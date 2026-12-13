@@ -39,6 +39,8 @@ function applyTheme(){
 }
 function show(k){return !C.theme||!C.theme.sections||C.theme.sections[k]!==false;}
 
+function op(v){v=String(v||'').trim();return v&&/^[0-9a-z%. -]+$/i.test(v)?' style="object-position:'+v+'"':'';}
+function mp(k){return (C.media&&C.media.pos&&C.media.pos[k])||'';}
 function render(){
   var t=T(), c=C.contact, m=C.media;
   document.documentElement.lang=L; document.documentElement.dir=L==='he'?'rtl':'ltr';
@@ -54,7 +56,7 @@ function render(){
    +'<a class="btn" href="'+wa(waMsg)+'" target="_blank" rel="noopener">'+ICON.wa+esc(t.nav.cta)+'</a>'
    +'<button class="burger" id="burger" aria-label="menu"><i></i><i></i><i></i></button></div></header>';
   // hero
-  h+='<section class="hero" id="top"><div class="hero-bg"><img src="'+esc(m.hero)+'" alt="" fetchpriority="high"></div>'
+  h+='<section class="hero" id="top"><div class="hero-bg"><img src="'+esc(m.hero)+'" alt="" fetchpriority="high" decoding="async"'+op(mp('hero'))+'></div>'
    +'<a class="gbadge" href="'+esc(c.google)+'" target="_blank" rel="noopener">'+ICON.g.replace('<svg','<svg width="16" height="16" fill="#c9a866"')+'<b>★ '+esc(c.rating)+'</b>'+esc(t.hero.badge)+'</a>'
    +'<div class="hero-c wrap"><span class="label">'+esc(t.hero.kicker)+'</span><h1 style="margin:0"><img class="hero-logo" src="'+esc(m.logoLight)+'" alt="Studio Image Photography – סטודיו ימאג׳"></h1>'
    +'<p class="hero-tag">'+esc(t.hero.tagline)+'</p>'
@@ -62,8 +64,8 @@ function render(){
    +'</div><i class="scroll-cue"></i></section>';
   if(show('quote')) h+='<section class="quote"><div class="wrap rv"><blockquote>'+esc(t.quote.text)+'</blockquote><cite>— '+esc(t.quote.author)+'</cite></div></section>';
   if(show('services')) h+='<section class="services" id="services"><div class="wrap"><div class="head rv"><span class="label">'+esc(t.services.kicker)+'</span><h2>'+esc(t.services.title)+'</h2><p>'+esc(t.services.text)+'</p></div><div class="svc-grid">'
-   +C.services.map(function(s){var x=loc(s);return '<article class="svc rv"><div class="svc-img"><img src="'+esc(s.img)+'" alt="'+esc(x.title)+'" loading="lazy"></div><div class="svc-b"><span class="label">'+esc(x.kicker)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p><ul>'+(x.items||[]).map(function(i){return '<li>'+esc(i)+'</li>';}).join('')+'</ul><a class="btn solid" target="_blank" rel="noopener" href="'+wa((L==='he'?'היי זיו, אשמח לשמוע על ':'Hi Ziv, I would like to hear about ')+x.kicker)+'">'+ICON.wa+esc(x.cta)+'</a></div></article>';}).join('')+'</div></div></section>';
-  if(show('about')) h+='<section class="about" id="about"><div class="wrap"><div class="about-img rv"><img src="'+esc(m.about)+'" alt="Ziv Taviv" loading="lazy"></div><div class="rv"><span class="label">'+esc(t.about.kicker)+'</span><h2>'+esc(t.about.title)+'</h2>'
+   +C.services.map(function(s){var x=loc(s);return '<article class="svc rv"><div class="svc-img"><img src="'+esc(s.img)+'" alt="'+esc(x.title)+'" loading="lazy" decoding="async"'+op(s.pos)+'></div><div class="svc-b"><span class="label">'+esc(x.kicker)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p><ul>'+(x.items||[]).map(function(i){return '<li>'+esc(i)+'</li>';}).join('')+'</ul><a class="btn solid" target="_blank" rel="noopener" href="'+wa((L==='he'?'היי זיו, אשמח לשמוע על ':'Hi Ziv, I would like to hear about ')+x.kicker)+'">'+ICON.wa+esc(x.cta)+'</a></div></article>';}).join('')+'</div></div></section>';
+  if(show('about')) h+='<section class="about" id="about"><div class="wrap"><div class="about-img rv"><img src="'+esc(m.about)+'" alt="Ziv Taviv" loading="lazy" decoding="async"'+op(mp('about'))+'></div><div class="rv"><span class="label">'+esc(t.about.kicker)+'</span><h2>'+esc(t.about.title)+'</h2>'
    +t.about.paras.map(function(p){return '<p>'+esc(p)+'</p>';}).join('')+'<div class="cred">'+t.about.stats.map(function(s){return '<div><strong>'+esc(s.n)+'</strong><span>'+esc(s.l)+'</span></div>';}).join('')+'</div></div></div></section>';
   if(show('camera')){var k=t.camera;
    h+='<section class="cam" id="cam" aria-label="Nikon Z8 + NIKKOR Z 24-70mm f/2.8 S"><div class="cam-stage"><canvas></canvas>'
@@ -72,22 +74,22 @@ function render(){
    +'<div class="co co-lens"><i class="ln v"></i><i class="ln h"></i><i class="dot"></i><div class="tx"><span class="label">'+esc(k.lensLabel)+'</span><strong>'+esc(k.lensTitle)+'</strong><small>'+esc(k.lensSpec)+'</small></div></div>'
    +'<div class="co co-zoom"><i class="ln v"></i><i class="ln h"></i><i class="dot"></i><div class="tx"><span class="mm">24</span><span class="label">mm</span><strong class="zc" data-list="'+esc(JSON.stringify(k.zoom))+'">'+esc(k.zoom[0])+'</strong><small>'+esc(k.lensSpec)+'</small></div></div>'
    +'<p class="cam-phrase dark p1">'+esc(k.phrase1)+'</p><p class="cam-phrase light p2">'+esc(k.phrase2)+'</p>'
-   +'<div class="evf"><div class="evf-screen"><img src="'+esc(m.evf)+'" alt=""><div class="hud"><div class="grid"></div><div class="top"><div class="g"><span>AF-C</span><span>[ Eye ]</span><span>RAW</span><span>FX</span></div><div class="g"><span class="cnt">[1248]</span><i class="bat"></i></div></div><div class="af"></div>'
+   +'<div class="evf"><div class="evf-screen"><img src="'+esc(m.evf)+'" alt="" decoding="async"'+op(mp('evf'))+'><div class="hud"><div class="grid"></div><div class="top"><div class="g"><span>AF-C</span><span>[ Eye ]</span><span>RAW</span><span>FX</span></div><div class="g"><span class="cnt">[1248]</span><i class="bat"></i></div></div><div class="af"></div>'
    +'<div class="bot"><div class="g"><span>M</span><span>1/250</span><span>F2.8</span><span class="y">ISO 1600</span><span>70mm</span></div><div class="scale"><span>-</span><i></i><i></i><i></i><i class="z"></i><i></i><i></i><i></i><span>+</span></div></div></div><div class="shutter"></div></div></div>'
-   +'<button class="snd" type="button" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.2h3.8L12 5.4v13.2l-4.7-3.8H3.5z"/><path class="w" d="M15.4 9a4.2 4.2 0 0 1 0 6M17.8 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="m" d="M15.6 9.6l4.8 4.8M20.4 9.6l-4.8 4.8"/></svg>'+esc(k.sound)+'</button>'
+   +'<button class="snd" type="button" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.2h3.8L12 5.4v13.2l-4.7-3.8H3.5z"/><path class="w" d="M15.4 9a4.2 4.2 0 0 1 0 6M17.8 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="m" d="M15.6 9.6l4.8 4.8M20.4 9.6l-4.8 4.8"/></svg><span class="snd-l">'+esc(k.sound)+'</span></button>'
    +'</div><img class="fly" alt=""></section>';}
   if(show('portfolio')){var pt=t.portfolio;
    h+='<section class="portfolio" id="portfolio"><div class="wrap"><div class="head rv"><span class="label">'+esc(pt.kicker)+'</span><h2>'+esc(pt.title)+'</h2></div>'
    +'<div class="filters"><button class="on" data-f="all">'+esc(pt.all)+'</button><button data-f="weddings">'+esc(pt.weddings)+'</button><button data-f="business">'+esc(pt.business)+'</button></div>'
    +'<div class="pf-wrap"><button class="arrow prev" aria-label="prev">‹</button><div class="pf" id="pf">'
-   +C.portfolio.map(function(p,i){var x=loc(p);return '<a href="'+esc(p.img)+'" data-cat="'+esc(p.cat)+'" data-i="'+i+'"><div class="ph"><img src="'+esc(p.img)+'" alt="'+esc(x.title)+'" loading="lazy"></div><div class="cap"><h3>'+esc(x.title)+'</h3><span>'+esc(x.place)+'</span></div></a>';}).join('')
+   +C.portfolio.map(function(p,i){var x=loc(p);return '<a href="'+esc(p.img)+'" data-cat="'+esc(p.cat)+'" data-i="'+i+'"><div class="ph"><img src="'+esc(p.img)+'" alt="'+esc(x.title)+'" loading="lazy" decoding="async"'+op(p.pos)+'></div><div class="cap"><h3>'+esc(x.title)+'</h3><span>'+esc(x.place)+'</span></div></a>';}).join('')
    +'</div><button class="arrow next" aria-label="next">›</button></div></div></section>';}
   if(show('manifesto')){var mf=t.manifesto;
    h+='<section class="mf"><div class="wrap"><div class="rv"><span class="label">'+esc(mf.kicker)+'</span><p class="big"><span class="o">'+esc(mf.line1)+'</span><span class="f">'+esc(mf.line2)+'</span></p><p class="sub">'+esc(mf.sub)+'</p><p class="side">'+esc(mf.side)+'</p></div>'
-   +'<div class="mf-img rv"><svg class="mf-line" viewBox="0 0 100 100" preserveAspectRatio="none"><path pathLength="1" d="M2 20 C 30 -5, 70 10, 96 4 S 110 60, 90 98"/></svg><img src="'+esc(m.manifesto)+'" alt="" loading="lazy"></div></div></section>';}
+   +'<div class="mf-img rv"><svg class="mf-line" viewBox="0 0 100 100" preserveAspectRatio="none"><path pathLength="1" d="M2 20 C 30 -5, 70 10, 96 4 S 110 60, 90 98"/></svg><img src="'+esc(m.manifesto)+'" alt="" loading="lazy" decoding="async"'+op(mp('manifesto'))+'></div></div></section>';}
   if(show('process')){var pr=t.process;
    h+='<section class="process" id="process"><div class="wrap"><div class="head rv"><span class="label">'+esc(pr.kicker)+'</span><h2>'+esc(pr.title)+'</h2></div><div class="steps">'
-   +C.process.map(function(s,i){var x=loc(s);var media=(s.chat&&i===0)?'<div class="phone"><div class="phone-in"><div class="phone-top"><i style="background-image:url('+esc(m.icon)+')"></i><div><b>'+esc(pr.chatName)+'</b><small>'+esc(pr.chatStatus)+'</small></div></div><div class="msgs">'+(pr.chat||[]).map(function(q){return '<div class="msg'+(q.me?' me':'')+'">'+esc(q.t)+'</div>';}).join('')+'</div></div></div>':'<img src="'+esc(s.img)+'" alt="'+esc(x.title)+'" loading="lazy">';
+   +C.process.map(function(s,i){var x=loc(s);var media=(s.chat&&i===0)?'<div class="phone"><div class="phone-in"><div class="phone-top"><i style="background-image:url('+esc(m.icon)+')"></i><div><b>'+esc(pr.chatName)+'</b><small>'+esc(pr.chatStatus)+'</small></div></div><div class="msgs">'+(pr.chat||[]).map(function(q){return '<div class="msg'+(q.me?' me':'')+'">'+esc(q.t)+'</div>';}).join('')+'</div></div></div>':'<img src="'+esc(s.img)+'" alt="'+esc(x.title)+'" loading="lazy" decoding="async"'+op(s.pos)+'>';
      return '<div class="step"><div class="step-media rv">'+media+'</div><div class="step-card rv"><span class="label">'+(L==='he'?'שלב ':'Step ')+(i+1)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p></div></div>';}).join('')
    +'</div><div style="text-align:center;margin-top:70px" class="rv"><a class="btn dark" href="'+wa(waMsg)+'" target="_blank" rel="noopener">'+ICON.wa+esc(t.nav.cta)+'</a></div></div></section>';}
   if(show('testimonials')){var ts=t.testimonials;
@@ -154,7 +156,7 @@ function init(){
       [['name',t.name],['phone',t.phone],['type',t.type],['date',t.date],['place',t.place],['message',t.message]].forEach(function(p){var v=(fd.get(p[0])||'').toString().trim();if(v)lines.push(p[1]+': '+v);});return lines.join('\n');};
     cf.addEventListener('input',function(){document.getElementById('cf-mail').href='mailto:'+C.contact.email+'?subject='+encodeURIComponent('Studio Image – '+(L==='he'?'פנייה מהאתר':'Website inquiry'))+'&body='+encodeURIComponent(build());});
     cf.onsubmit=function(e){e.preventDefault();window.open(wa(build()),'_blank','noopener');cf.querySelector('.ok').style.display='inline';};}
-  if(window.CamScene&&document.getElementById('cam')) window.CamScene.init(document.getElementById('cam'),{evf:C.media.evf});
+  if(window.CamScene&&document.getElementById('cam')) window.CamScene.init(document.getElementById('cam'),{evf:C.media.evf,evfPos:mp('evf')});
 }
 window.SIP={reload:load};
 load();

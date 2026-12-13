@@ -24,12 +24,18 @@
  },
  "media": {
   "hero": "assets/portfolio/ziv-hero-garden-bw.jpg",
-  "about": "assets/portfolio/about-photographer-bw.jpg",
+  "about": "assets/portfolio/about-ziv.jpg",
   "evf": "assets/portfolio/ziv-wedding-hotel-lobby.jpg",
   "manifesto": "assets/portfolio/ziv-manifesto-bench-bw.jpg",
   "logoLight": "assets/img/logo-light.png",
   "logoDark": "assets/img/logo-dark.png",
-  "icon": "assets/img/icon-light.png"
+  "icon": "assets/img/icon-light.png",
+  "pos": {
+   "hero": "56% 35%",
+   "about": "50% 15%",
+   "evf": "54% 35%",
+   "manifesto": "50% 40%"
+  }
  },
  "contact": {
   "phone": "050-7888160",
@@ -72,7 +78,8 @@
      "Corporate events & conferences"
     ],
     "cta": "Check your date on WhatsApp"
-   }
+   },
+   "pos": "50% 12%"
   },
   {
    "img": "assets/portfolio/ziv-product-wallet-detail.jpg",
@@ -101,7 +108,8 @@
      "Monthly content retainer"
     ],
     "cta": "Let's talk on WhatsApp"
-   }
+   },
+   "pos": "50% 50%"
   }
  ],
  "portfolio": [
@@ -115,7 +123,8 @@
    "en": {
     "title": "Hotel wedding",
     "place": "North"
-   }
+   },
+   "pos": "60% 30%"
   },
   {
    "img": "assets/portfolio/ziv-wedding-garden-bench.jpg",
@@ -127,7 +136,8 @@
    "en": {
     "title": "A quiet moment in the garden",
     "place": "Haifa"
-   }
+   },
+   "pos": "50% 50%"
   },
   {
    "img": "assets/portfolio/ziv-product-leather-wallet.jpg",
@@ -139,7 +149,8 @@
    "en": {
     "title": "Product shoot for a leather brand",
     "place": "Kiryat Bialik"
-   }
+   },
+   "pos": "50% 45%"
   },
   {
    "img": "assets/portfolio/ziv-wedding-piano.jpg",
@@ -151,7 +162,8 @@
    "en": {
     "title": "By the piano",
     "place": "Haifa"
-   }
+   },
+   "pos": "50% 12%"
   },
   {
    "img": "assets/portfolio/ziv-bat-mitzvah-flowers.jpg",
@@ -163,7 +175,8 @@
    "en": {
     "title": "Bat Mitzvah flower wall",
     "place": "Krayot"
-   }
+   },
+   "pos": "90% 40%"
   },
   {
    "img": "assets/portfolio/ziv-product-gift-box.jpg",
@@ -175,7 +188,8 @@
    "en": {
     "title": "Content for an online store",
     "place": "Krayot"
-   }
+   },
+   "pos": "50% 45%"
   },
   {
    "img": "assets/portfolio/ziv-product-wallet-hand.jpg",
@@ -187,7 +201,8 @@
    "en": {
     "title": "Product content for social",
     "place": "Haifa"
-   }
+   },
+   "pos": "50% 45%"
   },
   {
    "img": "assets/portfolio/ziv-bat-mitzvah-garden.jpg",
@@ -199,7 +214,8 @@
    "en": {
     "title": "Bat Mitzvah garden session",
     "place": "Haifa"
-   }
+   },
+   "pos": "38% 40%"
   },
   {
    "img": "assets/portfolio/ziv-bride-portrait.jpg",
@@ -211,7 +227,8 @@
    "en": {
     "title": "Bridal portrait",
     "place": "North"
-   }
+   },
+   "pos": "62% 30%"
   }
  ],
  "process": [
@@ -225,7 +242,8 @@
    "en": {
     "title": "First chat",
     "text": "Send a WhatsApp message with your date, venue and vibe. We reply quickly with availability and ideas."
-   }
+   },
+   "pos": "50% 40%"
   },
   {
    "img": "assets/portfolio/step-shoot.jpg",
@@ -236,7 +254,8 @@
    "en": {
     "title": "Plan & concept",
     "text": "A meet-and-greet, timeline, locations and the moments not to miss. For businesses: message, audience and content style."
-   }
+   },
+   "pos": "50% 40%"
   },
   {
    "img": "assets/portfolio/ziv-wedding-hotel-lobby.jpg",
@@ -247,7 +266,8 @@
    "en": {
     "title": "The shoot day",
     "text": "You live the moment while I work quietly and warmly, from the morning to the last dance or the last frame at your business."
-   }
+   },
+   "pos": "60% 30%"
   },
   {
    "img": "assets/portfolio/step-edit.jpg",
@@ -258,7 +278,8 @@
    "en": {
     "title": "Cinematic editing",
     "text": "Careful selection and cinematic colour grading. For social: captions, motion text and music."
-   }
+   },
+   "pos": "50% 40%"
   },
   {
    "img": "assets/portfolio/step-delivery.jpg",
@@ -269,7 +290,8 @@
    "en": {
     "title": "Delivery",
     "text": "Digital gallery, film and a designed album, or Reels ready to post, on the timeline we agreed."
-   }
+   },
+   "pos": "50% 40%"
   }
  ],
  "testimonials": [

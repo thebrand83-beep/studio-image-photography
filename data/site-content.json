@@ -1,713 +1,735 @@
 {
-  "version": 1,
-  "theme": {
-    "cream": "#f7f3ec",
-    "cream2": "#efe8db",
-    "ink": "#1c1a17",
-    "grey": "#6b655b",
-    "gold": "#a4813f",
-    "goldSoft": "#c9a866",
-    "black": "#141210",
-    "fontScale": 1,
-    "sections": {
-      "heroStats": true,
-      "quote": true,
-      "services": true,
-      "about": true,
-      "camera": true,
-      "portfolio": true,
-      "manifesto": true,
-      "process": true,
-      "testimonials": true,
-      "contact": true
-    }
+ "version": 1,
+ "theme": {
+  "cream": "#f7f3ec",
+  "cream2": "#efe8db",
+  "ink": "#1c1a17",
+  "grey": "#6b655b",
+  "gold": "#a4813f",
+  "goldSoft": "#c9a866",
+  "black": "#141210",
+  "fontScale": 1,
+  "sections": {
+   "heroStats": true,
+   "quote": true,
+   "services": true,
+   "about": true,
+   "camera": true,
+   "portfolio": true,
+   "manifesto": true,
+   "process": true,
+   "testimonials": true,
+   "contact": true
+  }
+ },
+ "media": {
+  "hero": "assets/portfolio/ziv-hero-garden-bw.jpg",
+  "about": "assets/portfolio/about-ziv.jpg",
+  "evf": "assets/portfolio/ziv-wedding-hotel-lobby.jpg",
+  "manifesto": "assets/portfolio/ziv-manifesto-bench-bw.jpg",
+  "logoLight": "assets/img/logo-light.png",
+  "logoDark": "assets/img/logo-dark.png",
+  "icon": "assets/img/icon-light.png",
+  "pos": {
+   "hero": "56% 35%",
+   "about": "50% 15%",
+   "evf": "54% 35%",
+   "manifesto": "50% 40%"
+  }
+ },
+ "contact": {
+  "phone": "050-7888160",
+  "phoneIntl": "+972507888160",
+  "whatsapp": "972507888160",
+  "email": "studioimage1983@gmail.com",
+  "instagram": "https://www.instagram.com/zivtaviv/",
+  "facebook": "https://www.facebook.com/zivtaviv",
+  "tiktok": "https://www.tiktok.com/@mycreativelife5",
+  "x": "https://x.com/studioimage1983",
+  "google": "https://g.page/r/CRzNOJw8v3FpEAE/review",
+  "rating": "5.0",
+  "reviews": "17"
+ },
+ "services": [
+  {
+   "img": "assets/portfolio/ziv-couple-embrace.jpg",
+   "he": {
+    "kicker": "חתונות ואירועים",
+    "title": "הסיפור שלכם, כמו סרט",
+    "text": "ליווי אישי מהשיחה הראשונה ועד הגלריה והאלבום. סטילס ווידאו בסגנון טבעי וקולנועי, בלי לעצור את השמחה.",
+    "items": [
+     "חתונות",
+     "בר ובת מצווה",
+     "בריתות ובריתות",
+     "חינות ואירועים משפחתיים",
+     "אירועים עסקיים וכנסים"
+    ],
+    "cta": "לבדיקת תאריך בוואטסאפ"
+   },
+   "en": {
+    "kicker": "Weddings & Events",
+    "title": "Your story, told like a film",
+    "text": "Personal care from the first call to the final gallery and album. Natural, cinematic stills and video that never interrupt the celebration.",
+    "items": [
+     "Weddings",
+     "Bar & Bat Mitzvahs",
+     "Brit ceremonies",
+     "Henna & family celebrations",
+     "Corporate events & conferences"
+    ],
+    "cta": "Check your date on WhatsApp"
+   },
+   "pos": "50% 12%"
   },
-  "media": {
-    "hero": "assets/portfolio/ziv-hero-garden-bw.jpg",
-    "about": "assets/portfolio/about-photographer-bw.jpg",
-    "evf": "assets/portfolio/ziv-wedding-hotel-lobby.jpg",
-    "manifesto": "assets/portfolio/ziv-manifesto-bench-bw.jpg",
-    "logoLight": "assets/img/logo-light.png",
-    "logoDark": "assets/img/logo-dark.png",
-    "icon": "assets/img/icon-light.png"
+  {
+   "img": "assets/portfolio/ziv-product-wallet-detail.jpg",
+   "he": {
+    "kicker": "סושיאל לעסקים",
+    "title": "תוכן שעוצר את הגלילה",
+    "text": "צילום ווידאו לעסקים ברמה של הפקה: רילס וטיקטוק אנכיים עם כתוביות, מוזיקה וקצב, וצילומי סטילס שמוכרים. אפשר גם בריטיינר חודשי.",
+    "items": [
+     "מסעדות ובתי קפה",
+     "חנויות ועסקים קטנים",
+     "רילס וטיקטוק ערוכים",
+     "צילומי מנות ומוצרים",
+     "ריטיינר חודשי קבוע"
+    ],
+    "cta": "לשיחת היכרות בוואטסאפ"
+   },
+   "en": {
+    "kicker": "Social Media for Business",
+    "title": "Content that stops the scroll",
+    "text": "Production-grade photo and video for businesses: vertical Reels and TikToks with captions, music and rhythm, plus stills that sell. Available as a monthly retainer.",
+    "items": [
+     "Restaurants & cafés",
+     "Shops & small businesses",
+     "Edited Reels & TikToks",
+     "Food & product photography",
+     "Monthly content retainer"
+    ],
+    "cta": "Let's talk on WhatsApp"
+   },
+   "pos": "50% 50%"
+  }
+ ],
+ "portfolio": [
+  {
+   "img": "assets/portfolio/ziv-wedding-hotel-lobby.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "חתונה במלון",
+    "place": "צפון"
+   },
+   "en": {
+    "title": "Hotel wedding",
+    "place": "North"
+   },
+   "pos": "60% 30%"
+  },
+  {
+   "img": "assets/portfolio/ziv-wedding-garden-bench.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "רגע שקט בגן",
+    "place": "חיפה"
+   },
+   "en": {
+    "title": "A quiet moment in the garden",
+    "place": "Haifa"
+   },
+   "pos": "50% 50%"
+  },
+  {
+   "img": "assets/portfolio/ziv-product-leather-wallet.jpg",
+   "cat": "business",
+   "he": {
+    "title": "צילום מוצר למותג עור",
+    "place": "קריית ביאליק"
+   },
+   "en": {
+    "title": "Product shoot for a leather brand",
+    "place": "Kiryat Bialik"
+   },
+   "pos": "50% 45%"
+  },
+  {
+   "img": "assets/portfolio/ziv-wedding-piano.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "זוגיות ליד הפסנתר",
+    "place": "חיפה"
+   },
+   "en": {
+    "title": "By the piano",
+    "place": "Haifa"
+   },
+   "pos": "50% 12%"
+  },
+  {
+   "img": "assets/portfolio/ziv-bat-mitzvah-flowers.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "בת מצווה בקיר פרחים",
+    "place": "הקריות"
+   },
+   "en": {
+    "title": "Bat Mitzvah flower wall",
+    "place": "Krayot"
+   },
+   "pos": "90% 40%"
+  },
+  {
+   "img": "assets/portfolio/ziv-product-gift-box.jpg",
+   "cat": "business",
+   "he": {
+    "title": "תוכן לחנות אונליין",
+    "place": "הקריות"
+   },
+   "en": {
+    "title": "Content for an online store",
+    "place": "Krayot"
+   },
+   "pos": "50% 45%"
+  },
+  {
+   "img": "assets/portfolio/ziv-product-wallet-hand.jpg",
+   "cat": "business",
+   "he": {
+    "title": "תוכן מוצר לסושיאל",
+    "place": "חיפה"
+   },
+   "en": {
+    "title": "Product content for social",
+    "place": "Haifa"
+   },
+   "pos": "50% 45%"
+  },
+  {
+   "img": "assets/portfolio/ziv-bat-mitzvah-garden.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "בת מצווה בגנים",
+    "place": "חיפה"
+   },
+   "en": {
+    "title": "Bat Mitzvah garden session",
+    "place": "Haifa"
+   },
+   "pos": "38% 40%"
+  },
+  {
+   "img": "assets/portfolio/ziv-bride-portrait.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "פורטרט כלה",
+    "place": "צפון"
+   },
+   "en": {
+    "title": "Bridal portrait",
+    "place": "North"
+   },
+   "pos": "62% 30%"
+  }
+ ],
+ "process": [
+  {
+   "img": "assets/portfolio/step-chat.jpg",
+   "chat": true,
+   "he": {
+    "title": "שיחה ראשונה",
+    "text": "שולחים הודעה בוואטסאפ עם התאריך, המקום והאווירה. חוזרים אליכם מהר עם זמינות ורעיונות."
+   },
+   "en": {
+    "title": "First chat",
+    "text": "Send a WhatsApp message with your date, venue and vibe. We reply quickly with availability and ideas."
+   },
+   "pos": "50% 40%"
+  },
+  {
+   "img": "assets/portfolio/step-shoot.jpg",
+   "he": {
+    "title": "תכנון וקונספט",
+    "text": "שיחת היכרות, לוח זמנים, לוקיישנים ורשימת הרגעים שאסור לפספס. לעסקים: מסר, קהל וסגנון תוכן."
+   },
+   "en": {
+    "title": "Plan & concept",
+    "text": "A meet-and-greet, timeline, locations and the moments not to miss. For businesses: message, audience and content style."
+   },
+   "pos": "50% 40%"
+  },
+  {
+   "img": "assets/portfolio/ziv-wedding-hotel-lobby.jpg",
+   "he": {
+    "title": "יום הצילום",
+    "text": "אתם חיים את הרגע ואני שם, בשקט ובחום, מהבוקר ועד הריקוד האחרון או עד הפריים האחרון בעסק."
+   },
+   "en": {
+    "title": "The shoot day",
+    "text": "You live the moment while I work quietly and warmly, from the morning to the last dance or the last frame at your business."
+   },
+   "pos": "60% 30%"
+  },
+  {
+   "img": "assets/portfolio/step-edit.jpg",
+   "he": {
+    "title": "עריכה קולנועית",
+    "text": "בחירה קפדנית ועריכת צבע בסגנון קולנועי. בסושיאל: כתוביות, טקסטים קופצים ומוזיקה."
+   },
+   "en": {
+    "title": "Cinematic editing",
+    "text": "Careful selection and cinematic colour grading. For social: captions, motion text and music."
+   },
+   "pos": "50% 40%"
+  },
+  {
+   "img": "assets/portfolio/step-delivery.jpg",
+   "he": {
+    "title": "מסירה",
+    "text": "גלריה דיגיטלית, סרט ואלבום מעוצב, או רילס מוכנים להעלאה, בזמנים שסיכמנו מראש."
+   },
+   "en": {
+    "title": "Delivery",
+    "text": "Digital gallery, film and a designed album, or Reels ready to post, on the timeline we agreed."
+   },
+   "pos": "50% 40%"
+  }
+ ],
+ "testimonials": [
+  {
+   "he": {
+    "name": "ענבל ואליהו",
+    "event": "חינה וחתונה",
+    "text": "בחרנו בהם בתור התחלה לצילומי חינה, ולאחר שראינו אותם בעבודה מיד סגרנו איתם גם על החתונה. עשינו את הבחירה הטובה ביותר! רמה גבוהה, מקצועיות ויחס מהטובים שראינו. ממליצים בחום ובאהבה!"
+   },
+   "en": {
+    "name": "Inbal & Eliyahu",
+    "event": "Henna & wedding",
+    "text": "We first booked them for our henna, and after seeing them at work we immediately booked our wedding too. Best choice we made! Top level, truly professional and the kindest service we've seen. Highly recommended!"
+   }
+  },
+  {
+   "he": {
+    "name": "מדלן",
+    "event": "בת מצווה",
+    "text": "צוות מדהים! עשו לנו צילומי בת מצווה מהחלומות, גם תמונות וגם קליפ שיצא פשוט מושלם. הילדה ראתה אותו כנראה 200 פעם ועדיין לא מפסיקה. מרוצים מעל השמיים."
+   },
+   "en": {
+    "name": "Madlen",
+    "event": "Bat Mitzvah",
+    "text": "An amazing team! Dream bat mitzvah photos, plus a clip that came out perfect. My daughter has watched it about 200 times and still can't stop. We're over the moon."
+   }
+  },
+  {
+   "he": {
+    "name": "שרון",
+    "event": "אירוע",
+    "text": "זיו והצוות שלו פשוט מושלמים! התמונות והווידאו יצאו מהממים ובלתי נשכחים. הם באמת יודעים לתפוס את הרגעים הנכונים. ממליצים בחום."
+   },
+   "en": {
+    "name": "Sharon",
+    "event": "Event",
+    "text": "Ziv and his team are simply perfect! The photos and video are stunning and unforgettable. They really know how to catch the right moments. Highly recommended."
+   }
+  },
+  {
+   "he": {
+    "name": "ילונה",
+    "event": "צילומים",
+    "text": "היה מושלם. זיו מקצועי בטירוף, עם המון סבלנות, ויודע איך להדריך כדי להוציא תמונות מושלמות מכל מצב. ממליצים עליו בחום ובאהבה."
+   },
+   "en": {
+    "name": "Yelona",
+    "event": "Photo session",
+    "text": "It was perfect. Ziv is incredibly professional, endlessly patient, and knows how to guide you to get perfect photos in any situation. Warmly recommended."
+   }
+  },
+  {
+   "he": {
+    "name": "לאוניד",
+    "event": "אירוע",
+    "text": "מהצלמים המוכשרים ביותר שפגשתי. המקצועיות, הסבלנות והיחס האישי והחם קונים אותך עוד לפני ששמעת מחיר, והיחס נשאר חם גם אחרי האירוע. מומלץ בחום."
+   },
+   "en": {
+    "name": "Leonid",
+    "event": "Event",
+    "text": "Some of the most talented photographers I've met. Their professionalism, patience and warm personal care win you over before you even hear a price, and the warmth stays after the event. Highly recommended."
+   }
+  },
+  {
+   "he": {
+    "name": "שלומית ראובן",
+    "event": "צילומים",
+    "text": "זיו היקר, תודה ענקית! תמונות מהממות באיכות של ליגה, והיחס החם והסבלנות שלך. נהנינו מכל רגע. ממליצה בחום בלי לחשוב פעמיים."
+   },
+   "en": {
+    "name": "Shlomit Reuven",
+    "event": "Photo session",
+    "text": "Dear Ziv, a huge thank you! Gorgeous, top-league photos, and your warmth and patience. We enjoyed every moment. I recommend you without a second thought."
+   }
+  },
+  {
+   "he": {
+    "name": "אוראל",
+    "event": "אירוע",
+    "text": "דאגו לכל מה שביקשנו על הצד הטוב ביותר. שירות מעבר למצופה ומקצועיות ללא פשרות. אין ספק שנבחר בכם שוב."
+   },
+   "en": {
+    "name": "Orel",
+    "event": "Event",
+    "text": "They took care of everything we asked, in the best possible way. Service beyond expectations and uncompromising professionalism. We'd choose them again, no doubt."
+   }
+  },
+  {
+   "he": {
+    "name": "רפאל בר מוחא",
+    "event": "אירוע",
+    "text": "לקחתי אותו לאירוע ולא התחרטתי לרגע. סבלני ומקצועי ברמות, התמונות והווידאו יצאו מושלמים, וגם בעריכת האלבום הדיגיטלי רואים ניסיון רב."
+   },
+   "en": {
+    "name": "Refael Bar Mocha",
+    "event": "Event",
+    "text": "I hired him for an event and didn't regret it for a second. Extremely patient and professional, the photos and video came out perfect, and the digital album design shows real experience."
+   }
+  }
+ ],
+ "he": {
+  "meta": {
+   "title": "Studio Image Photography | צילומי חתונות, אירועים וסושיאל לעסקים בחיפה והקריות",
+   "description": "סטודיו ימאג' – זיו טביב. צילומי חתונות ואירועים שמרגישים כמו סרט ותוכן סושיאל לעסקים. קריית ביאליק, חיפה, הקריות, עכו ונהריה."
+  },
+  "nav": {
+   "about": "אודות",
+   "services": "שירותים",
+   "portfolio": "עבודות",
+   "process": "תהליך",
+   "reviews": "המלצות",
+   "contact": "צור קשר",
+   "cta": "הצעת מחיר בוואטסאפ"
+  },
+  "hero": {
+   "kicker": "צילומי חתונות, אירועים ותוכן לעסקים · חיפה והצפון",
+   "tagline": "צילומי חתונה ואירועים שמרגישים כמו סרט — ותוכן סושיאל שגורם לעסקים לבלוט",
+   "badge": "5.0 בגוגל",
+   "stats": [
+    {
+     "n": "10+",
+     "l": "שנות ניסיון"
+    },
+    {
+     "n": "5.0",
+     "l": "דירוג בגוגל"
+    },
+    {
+     "n": "דור 2",
+     "l": "דור שני לצילום"
+    }
+   ]
+  },
+  "quote": {
+   "text": "אני לא רק מצלם רגעים. אני שומר את התחושה שלהם, כדי שתוכלו לחזור אליה גם בעוד עשרים שנה.",
+   "author": "זיו טביב, צלם"
+  },
+  "services": {
+   "kicker": "מה אנחנו עושים",
+   "title": "שני עולמות, עין אחת",
+   "text": "בלי מחירונים קבועים: כל הצעה נבנית במיוחד בשבילכם."
+  },
+  "about": {
+   "kicker": "נעים להכיר",
+   "title": "גדלתי מאחורי המצלמה",
+   "paras": [
+    "אני זיו טביב, צלם דור שני. הצילום עבר אליי מהבית, יחד עם ההבנה שתמונה טובה מתחילה הרבה לפני הלחיצה: בהקשבה, בסבלנות ובכבוד לאנשים שמולך.",
+    "כבר יותר מעשור אני מצלם חתונות, בר ובת מצווה, בריתות ואירועים, וגם יוצר תוכן סושיאל לעסקים. הסטודיו שלי בקריית ביאליק, ואני מצלם בחיפה, בקריות, בעכו ובנהריה.",
+    "הגישה שלי קולנועית ואמיתית: פחות פוזות, יותר רגעים. ובעסקים, תוכן שמספר את הסיפור שלכם ומביא לקוחות."
+   ],
+   "stats": [
+    {
+     "n": "10+",
+     "l": "שנות ניסיון"
+    },
+    {
+     "n": "5.0",
+     "l": "17 ביקורות בגוגל"
+    },
+    {
+     "n": "2",
+     "l": "דור שני לצילום"
+    },
+    {
+     "n": "4",
+     "l": "ערים באזור השירות"
+    }
+   ]
+  },
+  "camera": {
+   "kicker": "הציוד",
+   "title": "נבחר כדי לא לפספס אף רגע.",
+   "text": "זה הקיט המרכזי שלנו. כשהרגע דורש משהו אחר, מגיעים עם הציוד המתאים.",
+   "bodyLabel": "גוף",
+   "bodyTitle": "פוקוס שעוקב אחרי העין",
+   "bodySpec": "Nikon Z8 · Full Frame 45.7MP",
+   "lensLabel": "עדשה",
+   "lensTitle": "מהאולם כולו ועד הפרט הקטן, בלי להחליף עדשה",
+   "lensSpec": "NIKKOR Z 24-70mm f/2.8 S",
+   "zoom": [
+    "האולם כולו",
+    "הפורטרט",
+    "הפרט הקטן"
+   ],
+   "phrase1": "כל סיפור מתחיל בעינית.",
+   "phrase2": "עכשיו אתם בצד שלי של המצלמה.",
+   "sound": "צליל"
+  },
+  "portfolio": {
+   "kicker": "עבודות נבחרות",
+   "title": "חתונות, אירועים ועסקים",
+   "all": "הכל",
+   "weddings": "חתונות ואירועים",
+   "business": "סושיאל לעסקים"
+  },
+  "manifesto": {
+   "kicker": "צילום · עין של במאי",
+   "line1": "פחות פוזות.",
+   "line2": "יותר אמת.",
+   "sub": "קודם מרגישים. אחר כך מצלמים.",
+   "side": "צלם עם עין של קולנוען, לזוגות, למשפחות ולעסקים בצפון."
+  },
+  "process": {
+   "kicker": "איך זה עובד",
+   "title": "מההודעה הראשונה ועד הגלריה",
+   "chatName": "Studio Image",
+   "chatStatus": "מחובר",
+   "chat": [
+    {
+     "me": false,
+     "t": "היי זיו! מתחתנים בספטמבר בחיפה. התאריך פנוי?"
+    },
+    {
+     "me": true,
+     "t": "מזל טוב! כן, פנוי 🎉 ספרו לי קצת על הסגנון שאתם אוהבים?"
+    },
+    {
+     "me": false,
+     "t": "טבעי, שמרגיש כמו סרט 🎬"
+    },
+    {
+     "me": true,
+     "t": "אז אנחנו על אותו גל. נקבע שיחת היכרות?"
+    }
+   ]
+  },
+  "testimonials": {
+   "kicker": "המלצות",
+   "title": "מה הלקוחות מספרים",
+   "rating": "5.0 · 17 ביקורות בגוגל",
+   "read": "לכתיבת ביקורת בגוגל"
   },
   "contact": {
-    "phone": "050-7888160",
-    "phoneIntl": "+972507888160",
-    "whatsapp": "972507888160",
-    "email": "studioimage1983@gmail.com",
-    "instagram": "https://www.instagram.com/zivtaviv/",
-    "facebook": "https://www.facebook.com/zivtaviv",
-    "tiktok": "https://www.tiktok.com/@mycreativelife5",
-    "x": "https://x.com/studioimage1983",
-    "google": "https://g.page/r/CRzNOJw8v3FpEAE/review",
-    "rating": "5.0",
-    "reviews": "17"
+   "kicker": "בואו נדבר",
+   "title1": "הסיפור שלכם ראוי",
+   "title2": "להיראות כמו סרט",
+   "text": "ספרו לנו על האירוע או העסק, ונחזור אליכם עם הצעה מותאמת אישית. בלי התחייבות.",
+   "wa": "שלחו הודעה בוואטסאפ",
+   "call": "התקשרו",
+   "hoursLabel": "שעות פעילות",
+   "hours": "א׳–ה׳ 9:00–18:00",
+   "areaLabel": "אזור שירות",
+   "area": "קריית ביאליק · חיפה · הקריות · עכו · נהריה",
+   "reply": "עונים מהר, בדרך כלל באותו יום.",
+   "form": {
+    "name": "שם מלא",
+    "phone": "טלפון",
+    "type": "סוג הפנייה",
+    "types": [
+     "חתונה",
+     "בר / בת מצווה",
+     "ברית / בריתה",
+     "אירוע עסקי",
+     "סושיאל לעסק",
+     "אחר"
+    ],
+    "date": "תאריך האירוע",
+    "place": "מיקום",
+    "message": "ספרו לנו עוד",
+    "send": "שליחה בוואטסאפ",
+    "mail": "או שלחו במייל",
+    "select": "בחרו",
+    "sent": "הוואטסאפ נפתח עם ההודעה שלכם. רק ללחוץ שליחה!"
+   }
   },
-  "services": [
-    {
-      "img": "assets/portfolio/ziv-couple-embrace.jpg",
-      "he": {
-        "kicker": "חתונות ואירועים",
-        "title": "הסיפור שלכם, כמו סרט",
-        "text": "ליווי אישי מהשיחה הראשונה ועד הגלריה והאלבום. סטילס ווידאו בסגנון טבעי וקולנועי, בלי לעצור את השמחה.",
-        "items": [
-          "חתונות",
-          "בר ובת מצווה",
-          "בריתות ובריתות",
-          "חינות ואירועים משפחתיים",
-          "אירועים עסקיים וכנסים"
-        ],
-        "cta": "לבדיקת תאריך בוואטסאפ"
-      },
-      "en": {
-        "kicker": "Weddings & Events",
-        "title": "Your story, told like a film",
-        "text": "Personal care from the first call to the final gallery and album. Natural, cinematic stills and video that never interrupt the celebration.",
-        "items": [
-          "Weddings",
-          "Bar & Bat Mitzvahs",
-          "Brit ceremonies",
-          "Henna & family celebrations",
-          "Corporate events & conferences"
-        ],
-        "cta": "Check your date on WhatsApp"
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-product-wallet-detail.jpg",
-      "he": {
-        "kicker": "סושיאל לעסקים",
-        "title": "תוכן שעוצר את הגלילה",
-        "text": "צילום ווידאו לעסקים ברמה של הפקה: רילס וטיקטוק אנכיים עם כתוביות, מוזיקה וקצב, וצילומי סטילס שמוכרים. אפשר גם בריטיינר חודשי.",
-        "items": [
-          "מסעדות ובתי קפה",
-          "חנויות ועסקים קטנים",
-          "רילס וטיקטוק ערוכים",
-          "צילומי מנות ומוצרים",
-          "ריטיינר חודשי קבוע"
-        ],
-        "cta": "לשיחת היכרות בוואטסאפ"
-      },
-      "en": {
-        "kicker": "Social Media for Business",
-        "title": "Content that stops the scroll",
-        "text": "Production-grade photo and video for businesses: vertical Reels and TikToks with captions, music and rhythm, plus stills that sell. Available as a monthly retainer.",
-        "items": [
-          "Restaurants & cafés",
-          "Shops & small businesses",
-          "Edited Reels & TikToks",
-          "Food & product photography",
-          "Monthly content retainer"
-        ],
-        "cta": "Let's talk on WhatsApp"
-      }
-    }
-  ],
-  "portfolio": [
-    {
-      "img": "assets/portfolio/ziv-wedding-hotel-lobby.jpg",
-      "cat": "weddings",
-      "he": {
-        "title": "חתונה במלון",
-        "place": "צפון"
-      },
-      "en": {
-        "title": "Hotel wedding",
-        "place": "North"
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-wedding-garden-bench.jpg",
-      "cat": "weddings",
-      "he": {
-        "title": "רגע שקט בגן",
-        "place": "חיפה"
-      },
-      "en": {
-        "title": "A quiet moment in the garden",
-        "place": "Haifa"
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-product-leather-wallet.jpg",
-      "cat": "business",
-      "he": {
-        "title": "צילום מוצר למותג עור",
-        "place": "קריית ביאליק"
-      },
-      "en": {
-        "title": "Product shoot for a leather brand",
-        "place": "Kiryat Bialik"
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-wedding-piano.jpg",
-      "cat": "weddings",
-      "he": {
-        "title": "זוגיות ליד הפסנתר",
-        "place": "חיפה"
-      },
-      "en": {
-        "title": "By the piano",
-        "place": "Haifa"
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-bat-mitzvah-flowers.jpg",
-      "cat": "weddings",
-      "he": {
-        "title": "בת מצווה בקיר פרחים",
-        "place": "הקריות"
-      },
-      "en": {
-        "title": "Bat Mitzvah flower wall",
-        "place": "Krayot"
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-product-gift-box.jpg",
-      "cat": "business",
-      "he": {
-        "title": "תוכן לחנות אונליין",
-        "place": "הקריות"
-      },
-      "en": {
-        "title": "Content for an online store",
-        "place": "Krayot"
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-product-wallet-hand.jpg",
-      "cat": "business",
-      "he": {
-        "title": "תוכן מוצר לסושיאל",
-        "place": "חיפה"
-      },
-      "en": {
-        "title": "Product content for social",
-        "place": "Haifa"
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-bat-mitzvah-garden.jpg",
-      "cat": "weddings",
-      "he": {
-        "title": "בת מצווה בגנים",
-        "place": "חיפה"
-      },
-      "en": {
-        "title": "Bat Mitzvah garden session",
-        "place": "Haifa"
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-bride-portrait.jpg",
-      "cat": "weddings",
-      "he": {
-        "title": "פורטרט כלה",
-        "place": "צפון"
-      },
-      "en": {
-        "title": "Bridal portrait",
-        "place": "North"
-      }
-    }
-  ],
-  "process": [
-    {
-      "img": "assets/portfolio/step-chat.jpg",
-      "chat": true,
-      "he": {
-        "title": "שיחה ראשונה",
-        "text": "שולחים הודעה בוואטסאפ עם התאריך, המקום והאווירה. חוזרים אליכם מהר עם זמינות ורעיונות."
-      },
-      "en": {
-        "title": "First chat",
-        "text": "Send a WhatsApp message with your date, venue and vibe. We reply quickly with availability and ideas."
-      }
-    },
-    {
-      "img": "assets/portfolio/step-shoot.jpg",
-      "he": {
-        "title": "תכנון וקונספט",
-        "text": "שיחת היכרות, לוח זמנים, לוקיישנים ורשימת הרגעים שאסור לפספס. לעסקים: מסר, קהל וסגנון תוכן."
-      },
-      "en": {
-        "title": "Plan & concept",
-        "text": "A meet-and-greet, timeline, locations and the moments not to miss. For businesses: message, audience and content style."
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-wedding-hotel-lobby.jpg",
-      "he": {
-        "title": "יום הצילום",
-        "text": "אתם חיים את הרגע ואני שם, בשקט ובחום, מהבוקר ועד הריקוד האחרון או עד הפריים האחרון בעסק."
-      },
-      "en": {
-        "title": "The shoot day",
-        "text": "You live the moment while I work quietly and warmly, from the morning to the last dance or the last frame at your business."
-      }
-    },
-    {
-      "img": "assets/portfolio/step-edit.jpg",
-      "he": {
-        "title": "עריכה קולנועית",
-        "text": "בחירה קפדנית ועריכת צבע בסגנון קולנועי. בסושיאל: כתוביות, טקסטים קופצים ומוזיקה."
-      },
-      "en": {
-        "title": "Cinematic editing",
-        "text": "Careful selection and cinematic colour grading. For social: captions, motion text and music."
-      }
-    },
-    {
-      "img": "assets/portfolio/step-delivery.jpg",
-      "he": {
-        "title": "מסירה",
-        "text": "גלריה דיגיטלית, סרט ואלבום מעוצב, או רילס מוכנים להעלאה, בזמנים שסיכמנו מראש."
-      },
-      "en": {
-        "title": "Delivery",
-        "text": "Digital gallery, film and a designed album, or Reels ready to post, on the timeline we agreed."
-      }
-    }
-  ],
-  "testimonials": [
-    {
-      "he": {
-        "name": "ענבל ואליהו",
-        "event": "חינה וחתונה",
-        "text": "בחרנו בהם בתור התחלה לצילומי חינה, ולאחר שראינו אותם בעבודה מיד סגרנו איתם גם על החתונה. עשינו את הבחירה הטובה ביותר! רמה גבוהה, מקצועיות ויחס מהטובים שראינו. ממליצים בחום ובאהבה!"
-      },
-      "en": {
-        "name": "Inbal & Eliyahu",
-        "event": "Henna & wedding",
-        "text": "We first booked them for our henna, and after seeing them at work we immediately booked our wedding too. Best choice we made! Top level, truly professional and the kindest service we've seen. Highly recommended!"
-      }
-    },
-    {
-      "he": {
-        "name": "מדלן",
-        "event": "בת מצווה",
-        "text": "צוות מדהים! עשו לנו צילומי בת מצווה מהחלומות, גם תמונות וגם קליפ שיצא פשוט מושלם. הילדה ראתה אותו כנראה 200 פעם ועדיין לא מפסיקה. מרוצים מעל השמיים."
-      },
-      "en": {
-        "name": "Madlen",
-        "event": "Bat Mitzvah",
-        "text": "An amazing team! Dream bat mitzvah photos, plus a clip that came out perfect. My daughter has watched it about 200 times and still can't stop. We're over the moon."
-      }
-    },
-    {
-      "he": {
-        "name": "שרון",
-        "event": "אירוע",
-        "text": "זיו והצוות שלו פשוט מושלמים! התמונות והווידאו יצאו מהממים ובלתי נשכחים. הם באמת יודעים לתפוס את הרגעים הנכונים. ממליצים בחום."
-      },
-      "en": {
-        "name": "Sharon",
-        "event": "Event",
-        "text": "Ziv and his team are simply perfect! The photos and video are stunning and unforgettable. They really know how to catch the right moments. Highly recommended."
-      }
-    },
-    {
-      "he": {
-        "name": "ילונה",
-        "event": "צילומים",
-        "text": "היה מושלם. זיו מקצועי בטירוף, עם המון סבלנות, ויודע איך להדריך כדי להוציא תמונות מושלמות מכל מצב. ממליצים עליו בחום ובאהבה."
-      },
-      "en": {
-        "name": "Yelona",
-        "event": "Photo session",
-        "text": "It was perfect. Ziv is incredibly professional, endlessly patient, and knows how to guide you to get perfect photos in any situation. Warmly recommended."
-      }
-    },
-    {
-      "he": {
-        "name": "לאוניד",
-        "event": "אירוע",
-        "text": "מהצלמים המוכשרים ביותר שפגשתי. המקצועיות, הסבלנות והיחס האישי והחם קונים אותך עוד לפני ששמעת מחיר, והיחס נשאר חם גם אחרי האירוע. מומלץ בחום."
-      },
-      "en": {
-        "name": "Leonid",
-        "event": "Event",
-        "text": "Some of the most talented photographers I've met. Their professionalism, patience and warm personal care win you over before you even hear a price, and the warmth stays after the event. Highly recommended."
-      }
-    },
-    {
-      "he": {
-        "name": "שלומית ראובן",
-        "event": "צילומים",
-        "text": "זיו היקר, תודה ענקית! תמונות מהממות באיכות של ליגה, והיחס החם והסבלנות שלך. נהנינו מכל רגע. ממליצה בחום בלי לחשוב פעמיים."
-      },
-      "en": {
-        "name": "Shlomit Reuven",
-        "event": "Photo session",
-        "text": "Dear Ziv, a huge thank you! Gorgeous, top-league photos, and your warmth and patience. We enjoyed every moment. I recommend you without a second thought."
-      }
-    },
-    {
-      "he": {
-        "name": "אוראל",
-        "event": "אירוע",
-        "text": "דאגו לכל מה שביקשנו על הצד הטוב ביותר. שירות מעבר למצופה ומקצועיות ללא פשרות. אין ספק שנבחר בכם שוב."
-      },
-      "en": {
-        "name": "Orel",
-        "event": "Event",
-        "text": "They took care of everything we asked, in the best possible way. Service beyond expectations and uncompromising professionalism. We'd choose them again, no doubt."
-      }
-    },
-    {
-      "he": {
-        "name": "רפאל בר מוחא",
-        "event": "אירוע",
-        "text": "לקחתי אותו לאירוע ולא התחרטתי לרגע. סבלני ומקצועי ברמות, התמונות והווידאו יצאו מושלמים, וגם בעריכת האלבום הדיגיטלי רואים ניסיון רב."
-      },
-      "en": {
-        "name": "Refael Bar Mocha",
-        "event": "Event",
-        "text": "I hired him for an event and didn't regret it for a second. Extremely patient and professional, the photos and video came out perfect, and the digital album design shows real experience."
-      }
-    }
-  ],
-  "he": {
-    "meta": {
-      "title": "Studio Image Photography | צילומי חתונות, אירועים וסושיאל לעסקים בחיפה והקריות",
-      "description": "סטודיו ימאג' – זיו טביב. צילומי חתונות ואירועים שמרגישים כמו סרט ותוכן סושיאל לעסקים. קריית ביאליק, חיפה, הקריות, עכו ונהריה."
-    },
-    "nav": {
-      "about": "אודות",
-      "services": "שירותים",
-      "portfolio": "עבודות",
-      "process": "תהליך",
-      "reviews": "המלצות",
-      "contact": "צור קשר",
-      "cta": "הצעת מחיר בוואטסאפ"
-    },
-    "hero": {
-      "kicker": "צילומי חתונות, אירועים ותוכן לעסקים · חיפה והצפון",
-      "tagline": "צילומי חתונה ואירועים שמרגישים כמו סרט — ותוכן סושיאל שגורם לעסקים לבלוט",
-      "badge": "5.0 בגוגל",
-      "stats": [
-        {
-          "n": "10+",
-          "l": "שנות ניסיון"
-        },
-        {
-          "n": "5.0",
-          "l": "דירוג בגוגל"
-        },
-        {
-          "n": "דור 2",
-          "l": "דור שני לצילום"
-        }
-      ]
-    },
-    "quote": {
-      "text": "אני לא רק מצלם רגעים. אני שומר את התחושה שלהם, כדי שתוכלו לחזור אליה גם בעוד עשרים שנה.",
-      "author": "זיו טביב, צלם"
-    },
-    "services": {
-      "kicker": "מה אנחנו עושים",
-      "title": "שני עולמות, עין אחת",
-      "text": "בלי מחירונים קבועים: כל הצעה נבנית במיוחד בשבילכם."
-    },
-    "about": {
-      "kicker": "נעים להכיר",
-      "title": "גדלתי מאחורי המצלמה",
-      "paras": [
-        "אני זיו טביב, צלם דור שני. הצילום עבר אליי מהבית, יחד עם ההבנה שתמונה טובה מתחילה הרבה לפני הלחיצה: בהקשבה, בסבלנות ובכבוד לאנשים שמולך.",
-        "כבר יותר מעשור אני מצלם חתונות, בר ובת מצווה, בריתות ואירועים, וגם יוצר תוכן סושיאל לעסקים. הסטודיו שלי בקריית ביאליק, ואני מצלם בחיפה, בקריות, בעכו ובנהריה.",
-        "הגישה שלי קולנועית ואמיתית: פחות פוזות, יותר רגעים. ובעסקים, תוכן שמספר את הסיפור שלכם ומביא לקוחות."
-      ],
-      "stats": [
-        {
-          "n": "10+",
-          "l": "שנות ניסיון"
-        },
-        {
-          "n": "5.0",
-          "l": "17 ביקורות בגוגל"
-        },
-        {
-          "n": "2",
-          "l": "דור שני לצילום"
-        },
-        {
-          "n": "4",
-          "l": "ערים באזור השירות"
-        }
-      ]
-    },
-    "camera": {
-      "kicker": "הציוד",
-      "title": "נבחר כדי לא לפספס אף רגע.",
-      "text": "זה הקיט המרכזי שלנו. כשהרגע דורש משהו אחר, מגיעים עם הציוד המתאים.",
-      "bodyLabel": "גוף",
-      "bodyTitle": "פוקוס שעוקב אחרי העין",
-      "bodySpec": "Nikon Z8 · Full Frame 45.7MP",
-      "lensLabel": "עדשה",
-      "lensTitle": "מהאולם כולו ועד הפרט הקטן, בלי להחליף עדשה",
-      "lensSpec": "NIKKOR Z 24-70mm f/2.8 S",
-      "zoom": [
-        "האולם כולו",
-        "הפורטרט",
-        "הפרט הקטן"
-      ],
-      "phrase1": "כל סיפור מתחיל בעינית.",
-      "phrase2": "עכשיו אתם בצד שלי של המצלמה.",
-      "sound": "צליל"
-    },
-    "portfolio": {
-      "kicker": "עבודות נבחרות",
-      "title": "חתונות, אירועים ועסקים",
-      "all": "הכל",
-      "weddings": "חתונות ואירועים",
-      "business": "סושיאל לעסקים"
-    },
-    "manifesto": {
-      "kicker": "צילום · עין של במאי",
-      "line1": "פחות פוזות.",
-      "line2": "יותר אמת.",
-      "sub": "קודם מרגישים. אחר כך מצלמים.",
-      "side": "צלם עם עין של קולנוען, לזוגות, למשפחות ולעסקים בצפון."
-    },
-    "process": {
-      "kicker": "איך זה עובד",
-      "title": "מההודעה הראשונה ועד הגלריה",
-      "chatName": "Studio Image",
-      "chatStatus": "מחובר",
-      "chat": [
-        {
-          "me": false,
-          "t": "היי זיו! מתחתנים בספטמבר בחיפה. התאריך פנוי?"
-        },
-        {
-          "me": true,
-          "t": "מזל טוב! כן, פנוי 🎉 ספרו לי קצת על הסגנון שאתם אוהבים?"
-        },
-        {
-          "me": false,
-          "t": "טבעי, שמרגיש כמו סרט 🎬"
-        },
-        {
-          "me": true,
-          "t": "אז אנחנו על אותו גל. נקבע שיחת היכרות?"
-        }
-      ]
-    },
-    "testimonials": {
-      "kicker": "המלצות",
-      "title": "מה הלקוחות מספרים",
-      "rating": "5.0 · 17 ביקורות בגוגל",
-      "read": "לכתיבת ביקורת בגוגל"
-    },
-    "contact": {
-      "kicker": "בואו נדבר",
-      "title1": "הסיפור שלכם ראוי",
-      "title2": "להיראות כמו סרט",
-      "text": "ספרו לנו על האירוע או העסק, ונחזור אליכם עם הצעה מותאמת אישית. בלי התחייבות.",
-      "wa": "שלחו הודעה בוואטסאפ",
-      "call": "התקשרו",
-      "hoursLabel": "שעות פעילות",
-      "hours": "א׳–ה׳ 9:00–18:00",
-      "areaLabel": "אזור שירות",
-      "area": "קריית ביאליק · חיפה · הקריות · עכו · נהריה",
-      "reply": "עונים מהר, בדרך כלל באותו יום.",
-      "form": {
-        "name": "שם מלא",
-        "phone": "טלפון",
-        "type": "סוג הפנייה",
-        "types": [
-          "חתונה",
-          "בר / בת מצווה",
-          "ברית / בריתה",
-          "אירוע עסקי",
-          "סושיאל לעסק",
-          "אחר"
-        ],
-        "date": "תאריך האירוע",
-        "place": "מיקום",
-        "message": "ספרו לנו עוד",
-        "send": "שליחה בוואטסאפ",
-        "mail": "או שלחו במייל",
-        "select": "בחרו",
-        "sent": "הוואטסאפ נפתח עם ההודעה שלכם. רק ללחוץ שליחה!"
-      }
-    },
-    "footer": {
-      "rights": "כל הזכויות שמורות",
-      "tag": "צילומי חתונות, אירועים וסושיאל לעסקים · קריית ביאליק"
-    }
-  },
-  "en": {
-    "meta": {
-      "title": "Studio Image Photography | Wedding, Event & Business Social Photography, Haifa",
-      "description": "Studio Image – Ziv Taviv. Cinematic wedding and event photography and social media content for businesses. Kiryat Bialik, Haifa, Krayot, Acre and Nahariya."
-    },
-    "nav": {
-      "about": "About",
-      "services": "Services",
-      "portfolio": "Portfolio",
-      "process": "Process",
-      "reviews": "Reviews",
-      "contact": "Contact",
-      "cta": "Get a quote"
-    },
-    "hero": {
-      "kicker": "Wedding, Event & Brand Visuals · Haifa & North",
-      "tagline": "Wedding and event photography that feels like a film — and social content that makes businesses stand out",
-      "badge": "5.0 on Google",
-      "stats": [
-        {
-          "n": "10+",
-          "l": "Years of experience"
-        },
-        {
-          "n": "5.0",
-          "l": "Google rating"
-        },
-        {
-          "n": "2nd",
-          "l": "Generation photographer"
-        }
-      ]
-    },
-    "quote": {
-      "text": "I don't just photograph moments. I keep the way they felt, so you can return to it twenty years from now.",
-      "author": "Ziv Taviv, Photographer"
-    },
-    "services": {
-      "kicker": "What we do",
-      "title": "Two worlds, one eye",
-      "text": "No fixed price lists: every quote is tailored to you."
-    },
-    "about": {
-      "kicker": "About the photographer",
-      "title": "I grew up behind the camera",
-      "paras": [
-        "I'm Ziv Taviv, a second-generation photographer. Photography came from home, together with the understanding that a great image starts long before the click: with listening, patience and respect for the people in front of you.",
-        "For more than a decade I've photographed weddings, bar and bat mitzvahs, brit ceremonies and events, and created social media content for businesses. My studio is in Kiryat Bialik, and I shoot across Haifa, the Krayot, Acre and Nahariya.",
-        "My approach is cinematic and honest: less posing, more real moments. For businesses, content that tells your story and brings in customers."
-      ],
-      "stats": [
-        {
-          "n": "10+",
-          "l": "Years of experience"
-        },
-        {
-          "n": "5.0",
-          "l": "17 Google reviews"
-        },
-        {
-          "n": "2",
-          "l": "Generations of photography"
-        },
-        {
-          "n": "4",
-          "l": "Cities served"
-        }
-      ]
-    },
-    "camera": {
-      "kicker": "The equipment",
-      "title": "Chosen so we never miss a moment.",
-      "text": "This is our main kit. Whenever a moment calls for something more specific, we bring the right gear.",
-      "bodyLabel": "Body",
-      "bodyTitle": "Focus that follows the eye",
-      "bodySpec": "Nikon Z8 · Full Frame 45.7MP",
-      "lensLabel": "Lens",
-      "lensTitle": "From the whole venue to the detail, without changing lenses",
-      "lensSpec": "NIKKOR Z 24-70mm f/2.8 S",
-      "zoom": [
-        "The whole venue",
-        "The portrait",
-        "Every detail"
-      ],
-      "phrase1": "Every story begins in the viewfinder.",
-      "phrase2": "Now you're on my side of the camera.",
-      "sound": "Sound"
-    },
-    "portfolio": {
-      "kicker": "Selected work",
-      "title": "Weddings, Events & Brands",
-      "all": "All",
-      "weddings": "Weddings & Events",
-      "business": "Business Social"
-    },
-    "manifesto": {
-      "kicker": "Photography · A filmmaker's eye",
-      "line1": "Less posing.",
-      "line2": "More truth.",
-      "sub": "Feel first. Photograph later.",
-      "side": "A photographer with a filmmaker's eye, for couples, families and businesses in the north."
-    },
-    "process": {
-      "kicker": "How it works",
-      "title": "From first hello to final gallery",
-      "chatName": "Studio Image",
-      "chatStatus": "online",
-      "chat": [
-        {
-          "me": false,
-          "t": "Hi Ziv! We're getting married in September in Haifa. Is the date open?"
-        },
-        {
-          "me": true,
-          "t": "Congratulations! Yes, it is 🎉 Tell me a bit about the style you love?"
-        },
-        {
-          "me": false,
-          "t": "Natural, something that feels like a movie 🎬"
-        },
-        {
-          "me": true,
-          "t": "Then we're on the same page. Shall we set up a call?"
-        }
-      ]
-    },
-    "testimonials": {
-      "kicker": "Testimonials",
-      "title": "What our clients say",
-      "rating": "5.0 · 17 Google reviews",
-      "read": "Leave a Google review"
-    },
-    "contact": {
-      "kicker": "Let's talk",
-      "title1": "Your story deserves",
-      "title2": "to be told with elegance",
-      "text": "Tell us about your event or business and we'll get back to you with a tailored quote. No obligation.",
-      "wa": "Message on WhatsApp",
-      "call": "Call",
-      "hoursLabel": "Hours",
-      "hours": "Sun–Thu 9:00–18:00",
-      "areaLabel": "Service area",
-      "area": "Kiryat Bialik · Haifa · Krayot · Acre · Nahariya",
-      "reply": "We reply fast, usually the same day.",
-      "form": {
-        "name": "Full name",
-        "phone": "Phone",
-        "type": "What do you need?",
-        "types": [
-          "Wedding",
-          "Bar / Bat Mitzvah",
-          "Brit ceremony",
-          "Corporate event",
-          "Business social media",
-          "Other"
-        ],
-        "date": "Event date",
-        "place": "Location",
-        "message": "Tell us more",
-        "send": "Send via WhatsApp",
-        "mail": "or send by email",
-        "select": "Select",
-        "sent": "WhatsApp opened with your message. Just hit send!"
-      }
-    },
-    "footer": {
-      "rights": "All rights reserved",
-      "tag": "Wedding, event & business social photography · Kiryat Bialik"
-    }
+  "footer": {
+   "rights": "כל הזכויות שמורות",
+   "tag": "צילומי חתונות, אירועים וסושיאל לעסקים · קריית ביאליק"
   }
+ },
+ "en": {
+  "meta": {
+   "title": "Studio Image Photography | Wedding, Event & Business Social Photography, Haifa",
+   "description": "Studio Image – Ziv Taviv. Cinematic wedding and event photography and social media content for businesses. Kiryat Bialik, Haifa, Krayot, Acre and Nahariya."
+  },
+  "nav": {
+   "about": "About",
+   "services": "Services",
+   "portfolio": "Portfolio",
+   "process": "Process",
+   "reviews": "Reviews",
+   "contact": "Contact",
+   "cta": "Get a quote"
+  },
+  "hero": {
+   "kicker": "Wedding, Event & Brand Visuals · Haifa & North",
+   "tagline": "Wedding and event photography that feels like a film — and social content that makes businesses stand out",
+   "badge": "5.0 on Google",
+   "stats": [
+    {
+     "n": "10+",
+     "l": "Years of experience"
+    },
+    {
+     "n": "5.0",
+     "l": "Google rating"
+    },
+    {
+     "n": "2nd",
+     "l": "Generation photographer"
+    }
+   ]
+  },
+  "quote": {
+   "text": "I don't just photograph moments. I keep the way they felt, so you can return to it twenty years from now.",
+   "author": "Ziv Taviv, Photographer"
+  },
+  "services": {
+   "kicker": "What we do",
+   "title": "Two worlds, one eye",
+   "text": "No fixed price lists: every quote is tailored to you."
+  },
+  "about": {
+   "kicker": "About the photographer",
+   "title": "I grew up behind the camera",
+   "paras": [
+    "I'm Ziv Taviv, a second-generation photographer. Photography came from home, together with the understanding that a great image starts long before the click: with listening, patience and respect for the people in front of you.",
+    "For more than a decade I've photographed weddings, bar and bat mitzvahs, brit ceremonies and events, and created social media content for businesses. My studio is in Kiryat Bialik, and I shoot across Haifa, the Krayot, Acre and Nahariya.",
+    "My approach is cinematic and honest: less posing, more real moments. For businesses, content that tells your story and brings in customers."
+   ],
+   "stats": [
+    {
+     "n": "10+",
+     "l": "Years of experience"
+    },
+    {
+     "n": "5.0",
+     "l": "17 Google reviews"
+    },
+    {
+     "n": "2",
+     "l": "Generations of photography"
+    },
+    {
+     "n": "4",
+     "l": "Cities served"
+    }
+   ]
+  },
+  "camera": {
+   "kicker": "The equipment",
+   "title": "Chosen so we never miss a moment.",
+   "text": "This is our main kit. Whenever a moment calls for something more specific, we bring the right gear.",
+   "bodyLabel": "Body",
+   "bodyTitle": "Focus that follows the eye",
+   "bodySpec": "Nikon Z8 · Full Frame 45.7MP",
+   "lensLabel": "Lens",
+   "lensTitle": "From the whole venue to the detail, without changing lenses",
+   "lensSpec": "NIKKOR Z 24-70mm f/2.8 S",
+   "zoom": [
+    "The whole venue",
+    "The portrait",
+    "Every detail"
+   ],
+   "phrase1": "Every story begins in the viewfinder.",
+   "phrase2": "Now you're on my side of the camera.",
+   "sound": "Sound"
+  },
+  "portfolio": {
+   "kicker": "Selected work",
+   "title": "Weddings, Events & Brands",
+   "all": "All",
+   "weddings": "Weddings & Events",
+   "business": "Business Social"
+  },
+  "manifesto": {
+   "kicker": "Photography · A filmmaker's eye",
+   "line1": "Less posing.",
+   "line2": "More truth.",
+   "sub": "Feel first. Photograph later.",
+   "side": "A photographer with a filmmaker's eye, for couples, families and businesses in the north."
+  },
+  "process": {
+   "kicker": "How it works",
+   "title": "From first hello to final gallery",
+   "chatName": "Studio Image",
+   "chatStatus": "online",
+   "chat": [
+    {
+     "me": false,
+     "t": "Hi Ziv! We're getting married in September in Haifa. Is the date open?"
+    },
+    {
+     "me": true,
+     "t": "Congratulations! Yes, it is 🎉 Tell me a bit about the style you love?"
+    },
+    {
+     "me": false,
+     "t": "Natural, something that feels like a movie 🎬"
+    },
+    {
+     "me": true,
+     "t": "Then we're on the same page. Shall we set up a call?"
+    }
+   ]
+  },
+  "testimonials": {
+   "kicker": "Testimonials",
+   "title": "What our clients say",
+   "rating": "5.0 · 17 Google reviews",
+   "read": "Leave a Google review"
+  },
+  "contact": {
+   "kicker": "Let's talk",
+   "title1": "Your story deserves",
+   "title2": "to be told with elegance",
+   "text": "Tell us about your event or business and we'll get back to you with a tailored quote. No obligation.",
+   "wa": "Message on WhatsApp",
+   "call": "Call",
+   "hoursLabel": "Hours",
+   "hours": "Sun–Thu 9:00–18:00",
+   "areaLabel": "Service area",
+   "area": "Kiryat Bialik · Haifa · Krayot · Acre · Nahariya",
+   "reply": "We reply fast, usually the same day.",
+   "form": {
+    "name": "Full name",
+    "phone": "Phone",
+    "type": "What do you need?",
+    "types": [
+     "Wedding",
+     "Bar / Bat Mitzvah",
+     "Brit ceremony",
+     "Corporate event",
+     "Business social media",
+     "Other"
+    ],
+    "date": "Event date",
+    "place": "Location",
+    "message": "Tell us more",
+    "send": "Send via WhatsApp",
+    "mail": "or send by email",
+    "select": "Select",
+    "sent": "WhatsApp opened with your message. Just hit send!"
+   }
+  },
+  "footer": {
+   "rights": "All rights reserved",
+   "tag": "Wedding, event & business social photography · Kiryat Bialik"
+  }
+ }
 }
