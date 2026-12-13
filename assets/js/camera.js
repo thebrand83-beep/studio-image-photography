@@ -1,5 +1,5 @@
 /* Nikon Z8 + NIKKOR Z 24-70mm f/2.8 S scroll scene (original code for Studio Image Photography)
- * 100 pre-rendered 3D frames (Three.js PBR) scrubbed by scroll on a 2D canvas.
+ * 100 photorealistic studio frames scrubbed by scroll on a 2D canvas.
  * Beats: profile + callouts -> zoom 24->70 -> orbit to rear -> flare to black -> dive into the EVF
  * -> Nikon-style HUD, focus lock (beep) + shutter (click) -> captured frame flies into the portfolio. */
 (function(){
@@ -70,13 +70,13 @@ function init(root,opts){
     var t=reduced?0:clamp(p/FR_END,0,1);
     var fi=Math.round(t*(meta.n-1)),f=meta.f[fi]||meta.f[0];
     // background: cream -> black through a flare
-    var dark=sm(seg(t,.80,.87));
-    var bg=mix(cream,[8,7,6],dark);
+    var L=(f[5]!=null)?f[5]:255;var dark=sm(seg(t,.9,.99));
+    var bg=mix([L,L,L],[0,0,0],dark);
     root.style.setProperty('--cam-bg',bg);
     ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle=bg;ctx.fillRect(0,0,cv.width,cv.height);
-    var fw=meta.w,fh=meta.h,base=Math.min(W/fw,H/fh)*(portrait()?1:.86);if(portrait())base=Math.max(base,W*1.35/fw);
+    var fw=meta.w,fh=meta.h,base=Math.min(W/fw,H/fh)*(portrait()?1:.8);if(portrait())base=Math.max(base,W*1.12/fw);
     var cover=Math.max(W/fw,H/fh),dive=sm(seg(t,.8,1));
-    var k=lerp(base,Math.max(cover,base),dive),dw=fw*k,dh=fh*k,ox=(W-dw)/2,oy=H*lerp(.55,.5,dive)-dh/2;
+    var k=lerp(base,Math.max(cover,base),dive),dw=fw*k,dh=fh*k,ox=(W-dw)/2,oy=H*lerp(portrait()?.55:.6,.5,dive)-dh/2;
     var j=nearest(fi);
     if(j>=0&&p<FR_END+.06){ctx.setTransform(R,0,0,R,0,0);ctx.globalAlpha=1-sm(seg(p,FR_END,FR_END+.04));ctx.drawImage(imgs[j],ox,oy,dw,dh);ctx.globalAlpha=1;}
     // lens flare
