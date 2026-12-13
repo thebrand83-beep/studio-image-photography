@@ -19,7 +19,8 @@
       "manifesto": true,
       "process": true,
       "testimonials": true,
-      "contact": true
+      "contact": true,
+      "booking": true
     }
   },
   "media": {
@@ -404,7 +405,8 @@
       "process": "תהליך",
       "reviews": "המלצות",
       "contact": "צור קשר",
-      "cta": "הצעת מחיר בוואטסאפ"
+      "cta": "הצעת מחיר בוואטסאפ",
+      "booking": "קביעת פגישה"
     },
     "hero": {
       "kicker": "צילומי חתונות, אירועים ותוכן לעסקים · חיפה והצפון",
@@ -560,6 +562,57 @@
     "footer": {
       "rights": "כל הזכויות שמורות",
       "tag": "צילומי חתונות, אירועים וסושיאל לעסקים · קריית ביאליק"
+    },
+    "booking": {
+      "kicker": "קביעת פגישה",
+      "title": "ספרו לנו על האירוע שלכם",
+      "text": "מלאו את הפרטים, והבקשה תישלח אלינו ישירות בוואטסאפ. נחזור אליכם בהקדם עם זמינות והצעה מותאמת אישית. בלי התחייבות.",
+      "heroCta": "קביעת פגישה",
+      "step1": "פרטים אישיים",
+      "step2": "פרטי האירוע",
+      "step3": "פגישת ייעוץ",
+      "step3hint": "לא חובה – אפשר לבחור מועד נוח לשיחת היכרות",
+      "name": "שם מלא",
+      "namePh": "הכניסו את השם המלא",
+      "phone": "טלפון",
+      "phonePh": "050-000-0000",
+      "email": "אימייל",
+      "emailPh": "your@email.com",
+      "optional": "לא חובה",
+      "eventType": "סוג אירוע",
+      "eventDate": "תאריך האירוע",
+      "consultDate": "תאריך פגישת ייעוץ",
+      "consultTime": "שעת פגישת ייעוץ",
+      "timeHint": "בחרו שעה נוחה · לחיצה נוספת מבטלת",
+      "location": "מיקום האירוע",
+      "locationPh": "חיפה / קריות / אולם...",
+      "guests": "מספר אורחים משוער",
+      "guestsPh": "לדוגמה 250",
+      "notes": "הערות נוספות",
+      "notesPh": "ספרו לנו על האירוע שלכם...",
+      "summary": "סיכום הבקשה",
+      "summaryEmpty": "הפרטים שתבחרו יופיעו כאן",
+      "sumEvent": "אירוע",
+      "sumConsult": "פגישת ייעוץ",
+      "send": "שלחו בקשה בוואטסאפ",
+      "note": "בלחיצה ייפתח וואטסאפ עם הבקשה מסודרת – נשאר רק ללחוץ שליחה.",
+      "doneTitle": "הבקשה שלכם מוכנה!",
+      "doneText": "אם וואטסאפ לא נפתח אוטומטית, לחצו על \"פתיחה בוואטסאפ\". אפשר גם לשלוח את הבקשה במייל או להעתיק את הפרטים.",
+      "openWa": "פתיחה בוואטסאפ",
+      "mail": "שליחה במייל",
+      "copy": "העתקת פרטי הבקשה",
+      "copied": "✓ הפרטים הועתקו",
+      "copyFail": "לא הצלחנו להעתיק – אפשר לסמן ולהעתיק ידנית",
+      "fixErrors": "נא להשלים את השדות המסומנים",
+      "errName": "נא להזין שם מלא",
+      "errPhone": "נא להזין מספר טלפון",
+      "errPhoneBad": "מספר הטלפון לא נראה תקין",
+      "errEmail": "כתובת האימייל לא תקינה",
+      "errType": "נא לבחור סוג אירוע",
+      "errDate": "נא לבחור את תאריך האירוע",
+      "errPast": "התאריך כבר עבר – נא לבחור תאריך עתידי",
+      "msgHeader": "שלום זיו, אשמח לקבוע פגישת ייעוץ / צילום דרך האתר:",
+      "mailSubject": "בקשת פגישה מהאתר"
     }
   },
   "en": {
@@ -574,7 +627,8 @@
       "process": "Process",
       "reviews": "Reviews",
       "contact": "Contact",
-      "cta": "Get a quote"
+      "cta": "Get a quote",
+      "booking": "Book a Meeting"
     },
     "hero": {
       "kicker": "Wedding, Event & Brand Visuals · Haifa & North",
@@ -730,6 +784,103 @@
     "footer": {
       "rights": "All rights reserved",
       "tag": "Wedding, event & business social photography · Kiryat Bialik"
+    },
+    "booking": {
+      "kicker": "Book a Meeting",
+      "title": "Tell us about your event",
+      "text": "Fill in the details and your request will be sent straight to us on WhatsApp. We'll get back to you soon with availability and a tailored offer. No obligation.",
+      "heroCta": "Book a Meeting",
+      "step1": "Your details",
+      "step2": "Event details",
+      "step3": "Consultation",
+      "step3hint": "Optional – pick a convenient time for a first conversation",
+      "name": "Full Name",
+      "namePh": "Enter your full name",
+      "phone": "Phone",
+      "phonePh": "050-000-0000",
+      "email": "Email",
+      "emailPh": "your@email.com",
+      "optional": "optional",
+      "eventType": "Event Type",
+      "eventDate": "Event Date",
+      "consultDate": "Consultation Date",
+      "consultTime": "Consultation Time",
+      "timeHint": "Choose a convenient time · tap again to clear",
+      "location": "Event Location",
+      "locationPh": "Haifa / Krayot / venue...",
+      "guests": "Estimated Guests",
+      "guestsPh": "e.g. 250",
+      "notes": "Additional Notes",
+      "notesPh": "Tell us about your event...",
+      "summary": "Booking Summary",
+      "summaryEmpty": "Your selections will appear here",
+      "sumEvent": "Event",
+      "sumConsult": "Consultation",
+      "send": "Send Booking Request via WhatsApp",
+      "note": "WhatsApp will open with your request neatly filled in – just press send.",
+      "doneTitle": "Your request is ready!",
+      "doneText": "If WhatsApp didn't open automatically, tap \"Open in WhatsApp\". You can also send the request by email or copy the details.",
+      "openWa": "Open in WhatsApp",
+      "mail": "Send by Email",
+      "copy": "Copy Request Details",
+      "copied": "✓ Details copied",
+      "copyFail": "Couldn't copy – please select and copy manually",
+      "fixErrors": "Please complete the highlighted fields",
+      "errName": "Please enter your full name",
+      "errPhone": "Please enter your phone number",
+      "errPhoneBad": "This phone number doesn't look valid",
+      "errEmail": "This email address isn't valid",
+      "errType": "Please choose an event type",
+      "errDate": "Please choose the event date",
+      "errPast": "This date has passed – please choose a future date",
+      "msgHeader": "Hello Ziv, I would like to book a consultation / photography meeting via the website:",
+      "mailSubject": "Booking request from the website"
     }
+  },
+  "booking": {
+    "slots": [
+      "10:00",
+      "11:00",
+      "12:00",
+      "14:00",
+      "16:00",
+      "18:00",
+      "19:30",
+      "20:30"
+    ],
+    "types": [
+      {
+        "he": "חתונה",
+        "en": "Wedding"
+      },
+      {
+        "he": "בר/בת מצווה",
+        "en": "Bar / Bat Mitzvah"
+      },
+      {
+        "he": "צילום סושיאל ותדמית לעסקים",
+        "en": "Business & Social Media"
+      },
+      {
+        "he": "ברית/בריתה",
+        "en": "Brit / Naming"
+      },
+      {
+        "he": "אירוע עסקי",
+        "en": "Corporate Event"
+      },
+      {
+        "he": "יום הולדת",
+        "en": "Birthday"
+      },
+      {
+        "he": "שיעור / קורס צילום",
+        "en": "Photography Lesson / Course"
+      },
+      {
+        "he": "אחר",
+        "en": "Other"
+      }
+    ]
   }
 }
