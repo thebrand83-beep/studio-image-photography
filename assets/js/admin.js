@@ -111,3 +111,5 @@ $('#publish').onclick=publish;
 $('#preview').onclick=function(){try{localStorage.setItem(KEY_DRAFT,JSON.stringify(data));}catch(e){}window.open('index.html?preview=1','sip_preview');};
 load();
 })();
+/* log out: clear the saved token from this browser and return to the site */
+(function(){var b=document.querySelector('#logout');if(!b)return;b.onclick=function(){try{var x=JSON.parse(localStorage.getItem('sip_gh_v1')||'{}');x.token='';localStorage.setItem('sip_gh_v1',JSON.stringify(x));}catch(e){localStorage.removeItem('sip_gh_v1');}location.href='index.html';};})();
