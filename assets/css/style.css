@@ -254,7 +254,20 @@ html[lang=he] .cf label{letter-spacing:.04em;font-size:.85rem}
 .wa-float{position:fixed;bottom:22px;inset-inline-end:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:.3s}
 .wa-float:hover{transform:scale(1.08);background:var(--gold-soft)}
 .wa-float svg{width:28px;height:28px;fill:#fff}
-.preview-bar{position:fixed;top:0;left:0;right:0;z-index:200;background:#a4813f;color:#fff;text-align:center;font-family:var(--f-ui);font-size:.85rem;padding:6px}
+.preview-bar{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:center;gap:8px 18px;flex-wrap:wrap;min-height:48px;padding:calc(7px + env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) 7px max(14px,env(safe-area-inset-left));background:rgba(16,14,12,.96);color:#efe9df;border-bottom:1px solid rgba(201,168,102,.55);box-shadow:0 8px 26px rgba(0,0,0,.35);font-family:var(--f-ui);font-size:.88rem;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.preview-bar .pb-t{display:inline-flex;align-items:center;gap:8px;color:#c9a866;letter-spacing:.04em}
+.preview-bar .pb-t b{font-weight:500}
+.preview-bar .pb-t small{color:#a49c8e;font-size:.76rem}
+.preview-bar .pb-a{display:inline-flex;align-items:center;gap:8px}
+.preview-bar a{display:inline-flex;align-items:center;min-height:36px;padding:6px 16px;border-radius:999px;text-decoration:none;white-space:nowrap;font-weight:500;transition:.2s;-webkit-tap-highlight-color:transparent}
+.preview-bar .pb-back{background:#c9a866;color:#141210;border:1px solid #c9a866}
+.preview-bar .pb-back:hover{background:#e0c488}
+.preview-bar .pb-exit{color:#cfc6b6;border:1px solid rgba(201,168,102,.35);font-weight:400}
+.preview-bar .pb-exit:hover{color:#c9a866;border-color:#c9a866}
+html.sip-preview{--pbh:48px}
+html.sip-preview .hdr{top:var(--pbb,calc(var(--pbh) + env(safe-area-inset-top)))}
+html.sip-preview .hdr nav.open{top:calc(var(--pbb,calc(var(--pbh) + env(safe-area-inset-top))) + var(--hdr) + env(safe-area-inset-top))}
+@media (max-width:560px){.preview-bar{gap:6px 10px;font-size:.82rem;padding-bottom:8px}.preview-bar .pb-t small{display:none}.preview-bar a{padding:6px 12px;min-height:34px}html.sip-preview{--pbh:88px}}
 /* reveal */
 .rv{opacity:0;transform:translateY(34px);transition:opacity 1s ease,transform 1s ease}
 .rv.in{opacity:1;transform:none}

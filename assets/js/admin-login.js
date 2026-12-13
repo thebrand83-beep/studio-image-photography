@@ -44,6 +44,6 @@ function open(){
       .catch(function(){msg.className='adm-msg err';msg.textContent=t.net;btn.disabled=false;});
   };
 }
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-admin-login]');if(b){e.preventDefault();open();}});
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-admin-login]');if(b){e.preventDefault();if(gh().token){location.href='admin.html';return;}open();}});
 window.SIPAdminLogin={open:open,close:close};
 })();

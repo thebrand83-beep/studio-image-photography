@@ -8,9 +8,12 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return
 function toast(m,ms){var t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(function(){t.style.display='none';},ms||3200);}
 function get(p){return p.split('.').reduce(function(o,k){return o==null?o:o[k];},data);}
 function set(p,v){var ks=p.split('.'),o=data;for(var i=0;i<ks.length-1;i++){if(o[ks[i]]==null)o[ks[i]]={};o=o[ks[i]];}o[ks[ks.length-1]]=v;save();}
-var saveT;function save(){clearTimeout(saveT);saveT=setTimeout(function(){try{localStorage.setItem(KEY_DRAFT,JSON.stringify(data));}catch(e){toast('⚠️ הזיכרון של הדפדפן מלא – כדאי לפרסם עכשיו או להקטין תמונות',6000);}},250);}
+var saveT;function saveNow(){clearTimeout(saveT);if(!data)return;try{localStorage.setItem(KEY_DRAFT,JSON.stringify(data));}catch(e){toast('⚠️ הזיכרון של הדפדפן מלא – כדאי לפרסם עכשיו או להקטין תמונות',6000);}}
+function save(){clearTimeout(saveT);saveT=setTimeout(saveNow,250);}
 function load(){
-  fetch('data/site-content.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){orig=j;var d=localStorage.getItem(KEY_DRAFT);data=d?JSON.parse(d):JSON.parse(JSON.stringify(j));render();})
+  fetch('data/site-content.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){orig=j;var d=localStorage.getItem(KEY_DRAFT);data=d?JSON.parse(d):JSON.parse(JSON.stringify(j));render();
+    var restored=false;try{restored=!!d&&JSON.stringify(JSON.parse(d))!==JSON.stringify(j);}catch(e){}
+    if(restored){var n=$('#draftNote');if(n)n.hidden=false;}})
   .catch(function(){toast('שגיאה בטעינת התוכן');});
 }
 /* ---------- field builders ---------- */
@@ -74,6 +77,9 @@ publish:function(){return card('חיבור ל-GitHub','<div class="help"><b>הג
   +card('פרסום','<p style="color:var(--mut)">"שמור ופרסם לאתר" מעלה תמונות חדשות לתיקייה <code>assets/portfolio/</code> ושומר את <code>data/site-content.json</code>. האתר מתעדכן אחרי כדקה–שתיים.</p><button class="pri" id="publish2">🚀 שמור ופרסם לאתר</button> <a class="b" target="_blank" rel="noopener" href="https://'+esc(gh.owner)+'.github.io/'+esc(gh.repo)+'/">פתיחת האתר החי</a><div class="log" id="log"></div>')
   +card('גיבוי ושחזור','<div style="display:flex;gap:10px;flex-wrap:wrap"><button id="exp">⬇ ייצוא JSON</button><label class="b">⬆ ייבוא JSON<input type="file" accept="application/json" id="imp" hidden></label><button id="revert">ביטול טיוטה (חזרה לגרסה שבאתר)</button><button class="dng" id="reset">איפוס לברירת המחדל</button></div>');}
 };
+function hideNote(){var n=$('#draftNote');if(n)n.hidden=true;}
+var _dh=$('#draftHide');if(_dh)_dh.onclick=hideNote;
+var _dd=$('#draftDiscard');if(_dd)_dd.onclick=function(){if(!confirm('לבטל את כל השינויים שלא פורסמו ולחזור לגרסה שבאתר?'))return;localStorage.removeItem(KEY_DRAFT);data=JSON.parse(JSON.stringify(orig));hideNote();render();toast('הטיוטה בוטלה');};
 function render(){
   $('#tabs').innerHTML=TABS.map(function(t){return '<button data-tab="'+t[0]+'" class="'+(t[0]===tab?'on':'')+'">'+t[1]+'</button>';}).join('');
   $('#main').innerHTML=R[tab]();
@@ -92,7 +98,7 @@ function wire(){
     $('#publish2').onclick=publish;
     $('#exp').onclick=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='site-content-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();};
     $('#imp').onchange=function(e){var f=e.target.files[0];if(!f)return;f.text().then(function(t){data=JSON.parse(t);save();render();toast('✓ יובא');}).catch(function(){toast('קובץ לא תקין');});};
-    $('#revert').onclick=function(){if(!confirm('לבטל את כל השינויים שלא פורסמו?'))return;localStorage.removeItem(KEY_DRAFT);data=JSON.parse(JSON.stringify(orig));render();toast('הטיוטה בוטלה');};
+    $('#revert').onclick=function(){if(!confirm('לבטל את כל השינויים שלא פורסמו?'))return;localStorage.removeItem(KEY_DRAFT);data=JSON.parse(JSON.stringify(orig));hideNote();render();toast('הטיוטה בוטלה');};
     $('#reset').onclick=function(){if(!confirm('לאפס לתוכן ברירת המחדל המקורי?'))return;fetch('data/default-content.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){data=j;save();render();toast('אופס לברירת המחדל (עדיין צריך לפרסם)');});};}
 }
 /* ---------- GitHub ---------- */
@@ -110,12 +116,15 @@ function publish(){
   ups.forEach(function(u,i){chain=chain.then(function(){L('מעלה תמונה '+(i+1)+'/'+ups.length+'…');return api('PUT',u.path,{message:'Admin: upload '+u.path,content:u.b64,branch:gh.branch});});});
   chain.then(function(){L('שומר תוכן…');return api('GET','data/site-content.json?ref='+gh.branch).catch(function(){return {};});})
   .then(function(cur){return api('PUT','data/site-content.json',{message:'Admin: update site content',content:b64utf8(JSON.stringify(copy,null,2)),branch:gh.branch,sha:cur.sha});})
-  .then(function(){data=copy;orig=JSON.parse(JSON.stringify(copy));localStorage.setItem(KEY_DRAFT,JSON.stringify(data));L('✓ פורסם! האתר יתעדכן תוך 1–2 דקות.');render();})
+  .then(function(){data=copy;orig=JSON.parse(JSON.stringify(copy));clearTimeout(saveT);localStorage.removeItem(KEY_DRAFT);hideNote();L('✓ פורסם! האתר יתעדכן תוך 1–2 דקות.');render();})
   .catch(function(e){L('✗ שגיאה: '+e.message);});
 }
 $('#publish').onclick=publish;
-$('#preview').onclick=function(){try{localStorage.setItem(KEY_DRAFT,JSON.stringify(data));}catch(e){}window.open('index.html?preview=1','sip_preview');};
+$('#preview').onclick=function(){saveNow();location.href='index.html?preview=1';};
+var _bs=$('#backSite');if(_bs)_bs.addEventListener('click',function(){saveNow();});
+window.addEventListener('pagehide',function(){if(data)saveNow();});
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'&&data)saveNow();});
 load();
 })();
 /* log out: clear the saved token from this browser and return to the site */
-(function(){var b=document.querySelector('#logout');if(!b)return;b.onclick=function(){try{var x=JSON.parse(localStorage.getItem('sip_gh_v1')||'{}');x.token='';localStorage.setItem('sip_gh_v1',JSON.stringify(x));}catch(e){localStorage.removeItem('sip_gh_v1');}location.href='index.html';};})();
+(function(){var b=document.querySelector('#logout');if(!b)return;b.onclick=function(){if(!confirm('להתנתק ולמחוק את הטוקן מהדפדפן?\n\nאם רק רוצים לחזור לאתר ולהישאר מחוברים – לחצו "ביטול" ואז על "← חזרה לאתר".'))return;try{var x=JSON.parse(localStorage.getItem('sip_gh_v1')||'{}');x.token='';localStorage.setItem('sip_gh_v1',JSON.stringify(x));}catch(e){localStorage.removeItem('sip_gh_v1');}location.href='index.html';};})();

@@ -44,12 +44,15 @@ function mp(k){return (C.media&&C.media.pos&&C.media.pos[k])||'';}
 function render(){
   var t=T(), c=C.contact, m=C.media;
   document.documentElement.lang=L; document.documentElement.dir=L==='he'?'rtl':'ltr';
+  document.documentElement.classList.toggle('sip-preview',PREVIEW);
   document.title=t.meta.title;
   var md=document.querySelector('meta[name=description]'); if(md)md.content=t.meta.description;
   applyTheme();
   var waMsg=L==='he'?'היי זיו, אשמח לקבל הצעת מחיר':'Hi Ziv, I would love to get a quote';
   var h='';
-  if(PREVIEW) h+='<div class="preview-bar">'+(L==='he'?'מצב תצוגה מקדימה – השינויים עדיין לא פורסמו':'Preview mode – changes are not published yet')+'</div>';
+  if(PREVIEW){var he=L!=='en';
+    h+='<div class="preview-bar" role="region" aria-label="'+(he?'מצב תצוגה מקדימה':'Preview Mode')+'"><span class="pb-t"><i aria-hidden="true">👁</i><b>'+(he?'מצב תצוגה מקדימה':'Preview Mode')+'</b><small>'+(he?'השינויים עדיין לא פורסמו':'changes not published yet')+'</small></span>'
+     +'<span class="pb-a"><a class="pb-back" href="admin.html">'+(he?'← חזרה לעריכה':'← Back to Editing')+'</a><a class="pb-exit" href="./">'+(he?'יציאה מתצוגה מקדימה':'Exit Preview')+'</a></span></div>';}
   h+='<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="#top" aria-label="Studio Image Photography"><img src="'+esc(m.logoLight)+'" alt="Studio Image Photography"></a>'
    +'<nav id="nav">'+[['about','about'],['services','services'],['portfolio','portfolio'],['process','process'],['reviews','testimonials'],['contact','contact']].filter(function(n){return show(n[1]);}).map(function(n){return '<a href="#'+n[1]+'">'+esc(t.nav[n[0]])+'</a>';}).join('')+'</nav>'
    +'<div class="lang"><button data-lang="he" class="'+(L==='he'?'on':'')+'">HE</button><span>|</span><button data-lang="en" class="'+(L==='en'?'on':'')+'">EN</button></div>'
@@ -111,6 +114,7 @@ function render(){
    +'<div class="lb" id="lb"><button class="x" aria-label="close">×</button><button class="p" aria-label="prev">‹</button><img alt=""><button class="n" aria-label="next">›</button><div class="c"></div></div>';
   if(window.CamScene) window.CamScene.destroy();
   document.getElementById('app').innerHTML=h;
+  if(PREVIEW){var pb=document.querySelector('.preview-bar');if(pb){var fit=function(){document.documentElement.style.setProperty('--pbb',Math.ceil(pb.getBoundingClientRect().bottom)+'px');};fit();if(window.__sipPB)window.removeEventListener('resize',window.__sipPB);window.__sipPB=fit;window.addEventListener('resize',fit);if(window.ResizeObserver){if(window.__sipPBO)window.__sipPBO.disconnect();window.__sipPBO=new ResizeObserver(fit);window.__sipPBO.observe(pb);}}}
   init();
 }
 
