@@ -1,0 +1,113 @@
+(function(){
+'use strict';
+var KEY_DRAFT='sip_draft_v1',KEY_GH='sip_gh_v1';
+var data=null,orig=null,tab=localStorage.getItem('sip_admin_tab')||'design';
+var gh=Object.assign({owner:'thebrand83-beep',repo:'studio-image-photography',branch:'main',token:''},JSON.parse(localStorage.getItem(KEY_GH)||'{}'));
+var $=function(s,r){return (r||document).querySelector(s);};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function toast(m,ms){var t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(function(){t.style.display='none';},ms||3200);}
+function get(p){return p.split('.').reduce(function(o,k){return o==null?o:o[k];},data);}
+function set(p,v){var ks=p.split('.'),o=data;for(var i=0;i<ks.length-1;i++){if(o[ks[i]]==null)o[ks[i]]={};o=o[ks[i]];}o[ks[ks.length-1]]=v;save();}
+var saveT;function save(){clearTimeout(saveT);saveT=setTimeout(function(){try{localStorage.setItem(KEY_DRAFT,JSON.stringify(data));}catch(e){toast('⚠️ הזיכרון של הדפדפן מלא – כדאי לפרסם עכשיו או להקטין תמונות',6000);}},250);}
+function load(){
+  fetch('data/site-content.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){orig=j;var d=localStorage.getItem(KEY_DRAFT);data=d?JSON.parse(d):JSON.parse(JSON.stringify(j));render();})
+  .catch(function(){toast('שגיאה בטעינת התוכן');});
+}
+/* ---------- field builders ---------- */
+function text(p,label,opt){opt=opt||{};var id='f'+Math.random().toString(36).slice(2);var v=get(p);var tag=opt.area?'textarea':'input';
+  setTimeout(function(){var el=document.getElementById(id);if(el)el.addEventListener('input',function(){set(p,opt.lines?el.value.split('\n').map(function(s){return s.trim();}).filter(Boolean):el.value);});});
+  var val=opt.lines?(v||[]).join('\n'):(v==null?'':v);
+  return '<label class="f'+(opt.cls?' '+opt.cls:'')+'"><span>'+esc(label)+'</span><'+tag+' id="'+id+'"'+(tag==='input'?' value="'+esc(val)+'"':'')+(opt.ltr?' dir="ltr"':'')+'>'+(tag==='textarea'?esc(val)+'</textarea>':'')+'</label>';}
+function bi(base,key,label,opt){opt=opt||{};return '<div class="bi"><div class="he">'+text(('he.'+base+'.'+key).replace(/\.\./g,'.').replace(/^he\.\./,'he.'),label+' · עברית',opt)+'</div><div class="en">'+text('en.'+base+'.'+key,label+' · English',Object.assign({},opt,{ltr:true}))+'</div></div>';}
+function biItem(arrP,i,key,label,opt){opt=opt||{};return '<div class="bi"><div class="he">'+text(arrP+'.'+i+'.he.'+key,label+' · עברית',opt)+'</div><div class="en">'+text(arrP+'.'+i+'.en.'+key,label+' · English',Object.assign({},opt,{ltr:true}))+'</div></div>';}
+function color(p,label){var id='c'+Math.random().toString(36).slice(2);setTimeout(function(){var el=document.getElementById(id),tx=document.getElementById(id+'t');el.oninput=function(){tx.value=el.value;set(p,el.value);};tx.oninput=function(){if(/^#[0-9a-f]{6}$/i.test(tx.value)){el.value=tx.value;set(p,tx.value);}};});
+  return '<label class="f"><span>'+esc(label)+'</span><div class="col"><input type="color" id="'+id+'" value="'+esc(get(p))+'"><input id="'+id+'t" value="'+esc(get(p))+'" dir="ltr"></div></label>';}
+function toggle(p,label){var id='t'+Math.random().toString(36).slice(2);setTimeout(function(){document.getElementById(id).onchange=function(e){set(p,e.target.checked);};});return '<label class="tog"><input type="checkbox" id="'+id+'"'+(get(p)!==false?' checked':'')+'> '+esc(label)+'</label>';}
+function image(p,label){var id='i'+Math.random().toString(36).slice(2);
+  setTimeout(function(){var f=document.getElementById(id+'f'),u=document.getElementById(id+'u');
+    f.onchange=function(){var file=f.files[0];if(!file)return;compress(file,function(d){set(p,d);document.getElementById(id+'p').src=d;u.value='(תמונה חדשה – תועלה בפרסום)';toast('✓ התמונה נוספה ודוחסה');});};
+    u.oninput=function(){if(u.value&&u.value.indexOf('(')!==0){set(p,u.value);document.getElementById(id+'p').src=u.value;}};});
+  var v=get(p)||'';return '<div class="f"><span>'+esc(label)+'</span><div class="img"><img id="'+id+'p" src="'+esc(v)+'" alt=""><div class="c"><input type="file" accept="image/*" id="'+id+'f"><input id="'+id+'u" dir="ltr" value="'+esc(v.indexOf('data:')===0?'(תמונה חדשה – תועלה בפרסום)':v)+'" placeholder="assets/portfolio/..."></div></div></div>';}
+function compress(file,cb){var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var max=2000,w=im.width,h=im.height,s=Math.min(1,max/Math.max(w,h));var c=document.createElement('canvas');c.width=Math.round(w*s);c.height=Math.round(h*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+  var d=c.toDataURL('image/webp',.82);if(d.indexOf('data:image/webp')!==0)d=c.toDataURL('image/jpeg',.84);cb(d);};im.src=r.result;};r.readAsDataURL(file);}
+function list(arrP,title,itemFn,tpl){var arr=get(arrP)||[];
+  var h=arr.map(function(it,i){return '<div class="item"><div class="item-h"><b>'+esc(title)+' '+(i+1)+'</b><button class="sm" data-mv="'+arrP+'|'+i+'|-1">▲</button><button class="sm" data-mv="'+arrP+'|'+i+'|1">▼</button><button class="sm dng" data-del="'+arrP+'|'+i+'">מחיקה</button></div>'+itemFn(i,it)+'</div>';}).join('');
+  return h+'<button data-add="'+arrP+'" data-tpl="'+esc(JSON.stringify(tpl))+'">+ הוספת '+esc(title)+'</button>';}
+function card(t,body){return '<div class="card"><h2>'+esc(t)+'</h2>'+body+'</div>';}
+/* ---------- tabs ---------- */
+var TABS=[['design','עיצוב ונראות'],['main','ראשי ואודות'],['gallery','גלריה'],['services','שירותים ותהליך'],['reviews','המלצות'],['contact','פרטי קשר ורשתות'],['publish','הגדרות פרסום']];
+var SECTIONS=[['heroStats','מספרים בפתיחה'],['quote','ציטוט'],['services','שירותים'],['about','אודות'],['camera','סצנת מצלמת Nikon Z8'],['portfolio','גלריה'],['manifesto','מניפסט'],['process','תהליך העבודה'],['testimonials','המלצות'],['contact','צור קשר']];
+function stats(base,label){return ['he','en'].map(function(l){return '<h3>'+label+' · '+(l==='he'?'עברית':'English')+'</h3>'+list(l+'.'+base,'נתון',function(i){return '<div class="bi"><div>'+text(l+'.'+base+'.'+i+'.n','מספר',{ltr:true})+'</div><div>'+text(l+'.'+base+'.'+i+'.l','תיאור',l==='en'?{ltr:true}:{})+'</div></div>';},{n:'',l:''});}).join('');}
+var R={
+design:function(){return card('צבעים',['cream:רקע שמנת','cream2:שמנת חם','ink:צבע טקסט','grey:טקסט משני','gold:זהב','goldSoft:זהב רך','black:רקע כהה'].map(function(x){x=x.split(':');return color('theme.'+x[0],x[1]);}).join('').replace(/^/,'<div class="grid2">')+'</div>')
+  +card('גודל טקסט','<label class="f"><span>קנה מידה לגופנים: <b id="fsv">'+(get('theme.fontScale')||1)+'</b></span><input type="range" min="0.85" max="1.25" step="0.01" value="'+(get('theme.fontScale')||1)+'" id="fs"></label>')
+  +card('הצגה / הסתרה של חלקים באתר','<div class="grid2">'+SECTIONS.map(function(s){return toggle('theme.sections.'+s[0],s[1]);}).join('')+'</div>')
+  +card('לוגו','<div class="grid2">'+image('media.logoLight','לוגו לרקע כהה')+image('media.logoDark','לוגו לרקע בהיר')+image('media.icon','אייקון')+'</div>');},
+main:function(){return card('תמונות ראשיות','<div class="grid2">'+image('media.hero','תמונת פתיחה (Hero)')+image('media.about','תמונת אודות')+image('media.evf','התמונה בעינית המצלמה')+image('media.manifesto','תמונת המניפסט')+'</div>')
+  +card('פתיחה (Hero)',bi('hero','kicker','כותרת קטנה')+bi('hero','tagline','משפט פתיחה',{area:true})+bi('hero','badge','תג גוגל')+stats('hero.stats','מספרים'))
+  +card('ציטוט',bi('quote','text','ציטוט',{area:true})+bi('quote','author','חתימה'))
+  +card('אודות',bi('about','kicker','כותרת קטנה')+bi('about','title','כותרת')+'<div class="bi"><div>'+text('he.about.paras','פסקאות · עברית (שורה = פסקה)',{area:true,lines:true})+'</div><div class="en">'+text('en.about.paras','Paragraphs · English (one per line)',{area:true,lines:true,ltr:true})+'</div></div>'+stats('about.stats','נתוני אודות'))
+  +card('סצנת המצלמה (Nikon Z8)',['kicker:כותרת קטנה','title:כותרת','text:טקסט','bodyLabel:תווית גוף','bodyTitle:כותרת גוף','bodySpec:מפרט גוף','lensLabel:תווית עדשה','lensTitle:כותרת עדשה','lensSpec:מפרט עדשה','phrase1:משפט 1','phrase2:משפט 2 (בעינית)'].map(function(x){x=x.split(':');return bi('camera',x[0],x[1]);}).join('')+'<div class="bi"><div>'+text('he.camera.zoom','כיתובי זום (3 שורות) · עברית',{area:true,lines:true})+'</div><div class="en">'+text('en.camera.zoom','Zoom captions (3 lines) · English',{area:true,lines:true,ltr:true})+'</div></div>')
+  +card('מניפסט',['kicker:כותרת קטנה','line1:שורה 1 (קו מתאר)','line2:שורה 2','sub:תת-כותרת','side:טקסט צד'].map(function(x){x=x.split(':');return bi('manifesto',x[0],x[1]);}).join(''));},
+gallery:function(){return card('כותרות הגלריה',bi('portfolio','kicker','כותרת קטנה')+bi('portfolio','title','כותרת')+bi('portfolio','weddings','שם קטגוריה: חתונות')+bi('portfolio','business','שם קטגוריה: עסקים'))
+  +card('תמונות בגלריה',list('portfolio','תמונה',function(i){var cid='cat'+i;setTimeout(function(){var s=document.getElementById(cid);s.onchange=function(){set('portfolio.'+i+'.cat',s.value);};});
+    return image('portfolio.'+i+'.img','תמונה')+'<label class="f"><span>קטגוריה</span><select id="'+cid+'"><option value="weddings"'+(get('portfolio.'+i+'.cat')==='weddings'?' selected':'')+'>חתונות ואירועים</option><option value="business"'+(get('portfolio.'+i+'.cat')==='business'?' selected':'')+'>סושיאל לעסקים</option></select></label>'+biItem('portfolio',i,'title','כותרת')+biItem('portfolio',i,'place','מקום');},{img:'',cat:'weddings',he:{title:'',place:''},en:{title:'',place:''}}));},
+services:function(){return card('כותרות השירותים',bi('services','kicker','כותרת קטנה')+bi('services','title','כותרת')+bi('services','text','טקסט'))
+  +card('שירותים',list('services','שירות',function(i){return image('services.'+i+'.img','תמונה')+biItem('services',i,'kicker','כותרת קטנה')+biItem('services',i,'title','כותרת')+biItem('services',i,'text','תיאור',{area:true})+biItem('services',i,'items','רשימה (שורה = פריט)',{area:true,lines:true})+biItem('services',i,'cta','טקסט כפתור');},{img:'',he:{kicker:'',title:'',text:'',items:[],cta:'לפרטים בוואטסאפ'},en:{kicker:'',title:'',text:'',items:[],cta:'Ask on WhatsApp'}}))
+  +card('תהליך העבודה',bi('process','kicker','כותרת קטנה')+bi('process','title','כותרת')+list('process','שלב',function(i){return image('process.'+i+'.img','תמונה')+toggle('process.'+i+'.chat','להציג הדמיית וואטסאפ (רק בשלב הראשון)')+biItem('process',i,'title','כותרת')+biItem('process',i,'text','תיאור',{area:true});},{img:'',he:{title:'',text:''},en:{title:'',text:''}}))
+  +card('הדמיית הוואטסאפ',['he','en'].map(function(l){return '<h3>'+(l==='he'?'עברית':'English')+'</h3>'+list(l+'.process.chat','הודעה',function(i){return toggle(l+'.process.chat.'+i+'.me','הודעה שלי (ירוקה)')+text(l+'.process.chat.'+i+'.t','טקסט',l==='en'?{ltr:true}:{});},{me:false,t:''});}).join(''));},
+reviews:function(){return card('כותרות',bi('testimonials','kicker','כותרת קטנה')+bi('testimonials','title','כותרת')+bi('testimonials','rating','שורת דירוג')+bi('testimonials','read','כפתור גוגל'))
+  +card('המלצות',list('testimonials','המלצה',function(i){return biItem('testimonials',i,'name','שם')+biItem('testimonials',i,'event','סוג אירוע')+biItem('testimonials',i,'text','המלצה',{area:true});},{he:{name:'',event:'',text:''},en:{name:'',event:'',text:''}}));},
+contact:function(){return card('פרטי קשר','<div class="grid2">'+[['phone','טלפון לתצוגה'],['phoneIntl','טלפון בינלאומי (+972...)'],['whatsapp','וואטסאפ (972...)'],['email','אימייל'],['rating','דירוג גוגל'],['reviews','מספר ביקורות']].map(function(x){return text('contact.'+x[0],x[1],{ltr:true});}).join('')+'</div>')
+  +card('רשתות חברתיות','<div class="grid2">'+[['instagram','Instagram'],['facebook','Facebook'],['tiktok','TikTok'],['x','X'],['google','קישור ביקורות גוגל']].map(function(x){return text('contact.'+x[0],x[1],{ltr:true});}).join('')+'</div>')
+  +card('טקסטים בצור קשר',['kicker:כותרת קטנה','title1:כותרת שורה 1','title2:כותרת שורה 2','text:טקסט','wa:כפתור וואטסאפ','call:כפתור טלפון','hoursLabel:תווית שעות','hours:שעות פעילות','areaLabel:תווית אזור','area:אזור שירות','reply:זמן מענה'].map(function(x){x=x.split(':');return bi('contact',x[0],x[1]);}).join(''))
+  +card('תפריט ו-SEO',['about:אודות','services:שירותים','portfolio:עבודות','process:תהליך','reviews:המלצות','contact:צור קשר','cta:כפתור עליון'].map(function(x){x=x.split(':');return bi('nav',x[0],'תפריט: '+x[1]);}).join('')+bi('meta','title','כותרת הדף (גוגל)')+bi('meta','description','תיאור (גוגל)',{area:true})+bi('footer','tag','שורת פוטר'));},
+publish:function(){return card('חיבור ל-GitHub','<div class="help"><b>הגדרה חד-פעמית (3 שלבים):</b><br>1. נכנסים ל-<a style="color:var(--gold)" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> (מחוברים לחשבון <code>thebrand83-beep</code>).<br>2. נותנים שם (למשל "ניהול אתר"), תוקף לבחירתכם, ובחלק <b>Repository access</b> בוחרים <b>Only select repositories</b> ← <code>studio-image-photography</code>. בחלק <b>Permissions → Repository permissions</b> מגדירים <b>Contents: Read and write</b>.<br>3. לוחצים <b>Generate token</b>, מעתיקים את הקוד (מתחיל ב-<code>github_pat_</code>) ומדביקים כאן למטה. הקוד נשמר רק בדפדפן הזה ולא נשמר באתר.</div><br>'
+   +'<div class="grid2"><label class="f"><span>Token</span><input type="password" id="ghTok" dir="ltr" value="'+esc(gh.token)+'" placeholder="github_pat_..."></label><label class="f"><span>בעלים</span><input id="ghOwner" dir="ltr" value="'+esc(gh.owner)+'"></label><label class="f"><span>ריפו</span><input id="ghRepo" dir="ltr" value="'+esc(gh.repo)+'"></label><label class="f"><span>ענף</span><input id="ghBranch" dir="ltr" value="'+esc(gh.branch)+'"></label></div>'
+   +'<div style="display:flex;gap:10px;flex-wrap:wrap"><button id="ghSave">שמירת החיבור</button><button id="ghTest">בדיקת חיבור</button><button class="dng" id="ghForget">מחיקת הטוקן מהדפדפן</button></div>')
+  +card('פרסום','<p style="color:var(--mut)">"שמור ופרסם לאתר" מעלה תמונות חדשות לתיקייה <code>assets/portfolio/</code> ושומר את <code>data/site-content.json</code>. האתר מתעדכן אחרי כדקה–שתיים.</p><button class="pri" id="publish2">🚀 שמור ופרסם לאתר</button> <a class="b" target="_blank" rel="noopener" href="https://'+esc(gh.owner)+'.github.io/'+esc(gh.repo)+'/">פתיחת האתר החי</a><div class="log" id="log"></div>')
+  +card('גיבוי ושחזור','<div style="display:flex;gap:10px;flex-wrap:wrap"><button id="exp">⬇ ייצוא JSON</button><label class="b">⬆ ייבוא JSON<input type="file" accept="application/json" id="imp" hidden></label><button id="revert">ביטול טיוטה (חזרה לגרסה שבאתר)</button><button class="dng" id="reset">איפוס לברירת המחדל</button></div>');}
+};
+function render(){
+  $('#tabs').innerHTML=TABS.map(function(t){return '<button data-tab="'+t[0]+'" class="'+(t[0]===tab?'on':'')+'">'+t[1]+'</button>';}).join('');
+  $('#main').innerHTML=R[tab]();
+  wire();
+}
+function wire(){
+  document.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){tab=b.dataset.tab;localStorage.setItem('sip_admin_tab',tab);render();scrollTo(0,0);};});
+  document.querySelectorAll('[data-del]').forEach(function(b){b.onclick=function(){var x=b.dataset.del.split('|');if(!confirm('למחוק?'))return;var a=get(x[0]);a.splice(+x[1],1);save();render();};});
+  document.querySelectorAll('[data-mv]').forEach(function(b){b.onclick=function(){var x=b.dataset.mv.split('|'),a=get(x[0]),i=+x[1],j=i+(+x[2]);if(j<0||j>=a.length)return;var t=a[i];a[i]=a[j];a[j]=t;save();render();};});
+  document.querySelectorAll('[data-add]').forEach(function(b){b.onclick=function(){var a=get(b.dataset.add);if(!a){set(b.dataset.add,[]);a=get(b.dataset.add);}a.push(JSON.parse(b.dataset.tpl));save();render();};});
+  var fs=$('#fs');if(fs)fs.oninput=function(){$('#fsv').textContent=fs.value;set('theme.fontScale',+fs.value);};
+  var s=$('#ghSave');if(s){var read=function(){gh={token:$('#ghTok').value.trim(),owner:$('#ghOwner').value.trim(),repo:$('#ghRepo').value.trim(),branch:$('#ghBranch').value.trim()||'main'};localStorage.setItem(KEY_GH,JSON.stringify(gh));};
+    s.onclick=function(){read();toast('✓ החיבור נשמר בדפדפן');};
+    $('#ghTest').onclick=function(){read();api('GET','').then(function(r){toast(r.permissions&&r.permissions.push?'✓ החיבור תקין – יש הרשאת כתיבה':'⚠️ מחובר, אבל אין הרשאת כתיבה');}).catch(function(e){toast('✗ '+e.message,6000);});};
+    $('#ghForget').onclick=function(){gh.token='';localStorage.setItem(KEY_GH,JSON.stringify(gh));render();toast('הטוקן נמחק');};
+    $('#publish2').onclick=publish;
+    $('#exp').onclick=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='site-content-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();};
+    $('#imp').onchange=function(e){var f=e.target.files[0];if(!f)return;f.text().then(function(t){data=JSON.parse(t);save();render();toast('✓ יובא');}).catch(function(){toast('קובץ לא תקין');});};
+    $('#revert').onclick=function(){if(!confirm('לבטל את כל השינויים שלא פורסמו?'))return;localStorage.removeItem(KEY_DRAFT);data=JSON.parse(JSON.stringify(orig));render();toast('הטיוטה בוטלה');};
+    $('#reset').onclick=function(){if(!confirm('לאפס לתוכן ברירת המחדל המקורי?'))return;fetch('data/default-content.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){data=j;save();render();toast('אופס לברירת המחדל (עדיין צריך לפרסם)');});};}
+}
+/* ---------- GitHub ---------- */
+function api(method,path,body){if(!gh.token)return Promise.reject(new Error('חסר טוקן – הגדירו בלשונית הגדרות פרסום'));
+  return fetch('https://api.github.com/repos/'+gh.owner+'/'+gh.repo+(path?'/contents/'+path:''),{method:method,headers:{'Authorization':'Bearer '+gh.token,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:body?JSON.stringify(body):undefined})
+  .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error((j&&j.message)||('HTTP '+r.status));return j;});});}
+function b64utf8(s){var bytes=new TextEncoder().encode(s),bin='';for(var i=0;i<bytes.length;i+=8192)bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+8192));return btoa(bin);}
+function publish(){
+  if(!gh.token){tab='publish';render();toast('קודם מדביקים טוקן GitHub בלשונית "הגדרות פרסום"',6000);return;}
+  if(!confirm('לפרסם את כל השינויים לאתר החי?'))return;
+  var log=$('#log');var L=function(m){if(log){log.style.display='block';log.textContent+=m+'\n';}toast(m);};
+  var copy=JSON.parse(JSON.stringify(data)),ups=[],n=0,stamp=Date.now();
+  (function walk(o){for(var k in o){var v=o[k];if(typeof v==='string'&&v.indexOf('data:image/')===0){(function(obj,key,val){var ext=val.slice(11,val.indexOf(';')).replace('jpeg','jpg');var path='assets/portfolio/upload-'+stamp+'-'+(++n)+'.'+ext;ups.push({path:path,b64:val.split(',')[1]});obj[key]=path;})(o,k,v);}else if(v&&typeof v==='object')walk(v);}})(copy);
+  var chain=Promise.resolve();
+  ups.forEach(function(u,i){chain=chain.then(function(){L('מעלה תמונה '+(i+1)+'/'+ups.length+'…');return api('PUT',u.path,{message:'Admin: upload '+u.path,content:u.b64,branch:gh.branch});});});
+  chain.then(function(){L('שומר תוכן…');return api('GET','data/site-content.json?ref='+gh.branch).catch(function(){return {};});})
+  .then(function(cur){return api('PUT','data/site-content.json',{message:'Admin: update site content',content:b64utf8(JSON.stringify(copy,null,2)),branch:gh.branch,sha:cur.sha});})
+  .then(function(){data=copy;orig=JSON.parse(JSON.stringify(copy));localStorage.setItem(KEY_DRAFT,JSON.stringify(data));L('✓ פורסם! האתר יתעדכן תוך 1–2 דקות.');render();})
+  .catch(function(e){L('✗ שגיאה: '+e.message);});
+}
+$('#publish').onclick=publish;
+$('#preview').onclick=function(){try{localStorage.setItem(KEY_DRAFT,JSON.stringify(data));}catch(e){}window.open('index.html?preview=1','sip_preview');};
+load();
+})();
