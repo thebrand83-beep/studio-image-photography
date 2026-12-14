@@ -709,3 +709,12 @@ html.lb-open .wa-float{display:none}
 
 @media (max-width:560px){.hero-logo{display:none}.hero-tag{font-size:.98rem;line-height:1.6;margin:10px auto 20px}.hero-c .label{margin-bottom:10px}.hero-trust{margin-top:22px;padding-top:14px}}
 
+
+/* ===== v14 process images: whole image visible, contained in a uniform refined frame ===== */
+.step-media{display:flex;align-items:center;justify-content:center;min-width:0}
+.step-media:has(>picture),.step-media:has(>img){height:440px;padding:18px;background:rgba(255,253,249,.7);border:1px solid rgba(164,129,63,.22);box-shadow:0 18px 44px rgba(28,26,23,.06)}
+.step-media picture{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-width:0}
+.step-media img{width:auto;height:auto;max-width:100%;max-height:100%;aspect-ratio:auto;object-fit:contain;box-shadow:0 14px 34px rgba(28,26,23,.16)}
+@media (max-width:900px){.step-media:has(>picture),.step-media:has(>img){height:400px;padding:14px}}
+@media (max-width:560px){.step-media:has(>picture),.step-media:has(>img){height:340px;padding:10px}}
+

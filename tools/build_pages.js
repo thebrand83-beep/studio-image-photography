@@ -8,7 +8,7 @@
 'use strict';
 const fs=require('fs'),path=require('path');
 const ROOT=path.resolve(__dirname,'..');
-const V='13';
+const V='14';
 const P=require(path.join(ROOT,'assets/js/page.js'));
 const C=JSON.parse(fs.readFileSync(path.join(ROOT,'data/site-content.json'),'utf8'));
 const IM=JSON.parse(fs.readFileSync(path.join(ROOT,'data/images.json'),'utf8'));
