@@ -39,7 +39,8 @@ function unlockHtml(){if(audio.htmlOk)return;makePool();var pend=0,ok=0;NAMES.fo
   if(pr&&pr.then)pr.then(function(){fin(true);}).catch(function(){fin(false);});else fin(true);});});}
 var unlockAt=0;function unlocked(){var u=audio.ctxOk||audio.htmlOk;if(u&&!unlockAt)unlockAt=Date.now();return u;}
 function gesture(){unlockCtx();unlockHtml();notify();}
-['touchend','pointerup','click','keydown','touchstart','pointerdown'].forEach(function(e){document.addEventListener(e,gesture,{capture:true,passive:true});});
+/* sound is off by default: only touch audio APIs after the visitor turns sound on (the sound button itself is a gesture) */
+['touchend','pointerup','click','keydown','touchstart','pointerdown'].forEach(function(e){document.addEventListener(e,function(){if(audio.on)gesture();},{capture:true,passive:true});});
 document.addEventListener('visibilitychange',function(){if(!document.hidden&&audio.ctx&&audio.ctx.state!=='running'){audio.ctxOk=false;notify();}});
 function play(n){
   if(!audio.on)return false;
