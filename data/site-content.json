@@ -26,7 +26,7 @@
   "media": {
     "hero": "assets/portfolio/ziv-hero-garden-bw.jpg",
     "about": "assets/portfolio/about-ziv-2.jpg",
-    "evf": "assets/portfolio/ziv-bat-mitzvah-fountain.jpg",
+    "evf": "assets/portfolio/ziv-bride-mirror-camera.jpg",
     "manifesto": "assets/portfolio/ziv-wedding-mirror-bw.jpg",
     "logoLight": "assets/img/logo-light.png",
     "logoDark": "assets/img/logo-dark.png",
@@ -34,7 +34,7 @@
     "pos": {
       "hero": "56% 35%",
       "about": "50% 0%",
-      "evf": "50% 25%",
+      "evf": "50% 35%",
       "manifesto": "45% 35%"
     }
   },
@@ -115,27 +115,27 @@
   ],
   "portfolio": [
     {
-      "img": "assets/portfolio/ziv-wedding-hotel-lobby.jpg",
+      "img": "assets/portfolio/ziv-bride-mirror-camera.jpg",
       "cat": "weddings",
       "he": {
-        "title": "חתונה במלון",
+        "title": "כלה מול המראה",
         "place": "צפון"
       },
       "en": {
-        "title": "Hotel wedding",
+        "title": "Bride at the mirror",
         "place": "North"
       },
-      "pos": "60% 30%"
+      "pos": "50% 35%"
     },
     {
-      "img": "assets/portfolio/ziv-family-celebration.jpg",
+      "img": "assets/portfolio/ziv-bat-mitzvah-fountain.jpg",
       "cat": "weddings",
       "he": {
-        "title": "חגיגה משפחתית",
+        "title": "בת מצווה ליד המזרקה",
         "place": "חיפה"
       },
       "en": {
-        "title": "Family celebration",
+        "title": "Bat Mitzvah by the fountain",
         "place": "Haifa"
       },
       "pos": "50% 25%"
@@ -259,7 +259,7 @@
       "pos": "50% 40%"
     },
     {
-      "img": "assets/portfolio/ziv-family-celebration.jpg",
+      "img": "assets/portfolio/ziv-event-guitarist.jpg",
       "he": {
         "title": "יום הצילום",
         "text": "אתם חיים את הרגע ואני שם, בשקט ובחום, מהבוקר ועד הריקוד האחרון או עד הפריים האחרון בעסק."
@@ -268,7 +268,7 @@
         "title": "The shoot day",
         "text": "You live the moment while I work quietly and warmly, from the morning to the last dance or the last frame at your business."
       },
-      "pos": "50% 25%"
+      "pos": "50% 35%"
     },
     {
       "img": "assets/portfolio/step-edit.jpg",
