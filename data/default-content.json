@@ -20,7 +20,11 @@
    "process": true,
    "testimonials": true,
    "contact": true,
-   "booking": true
+   "booking": true,
+   "video": true,
+   "stories": true,
+   "packages": true,
+   "faq": true
   }
  },
  "media": {
@@ -49,7 +53,9 @@
   "x": "https://x.com/studioimage1983",
   "google": "https://g.page/r/CRzNOJw8v3FpEAE/review",
   "rating": "5.0",
-  "reviews": "17"
+  "reviews": "17",
+  "placeId": "ChIJBXAH1xS3HRURHM04nDy_cWk",
+  "reviewsUrl": "https://search.google.com/local/reviews?placeid=ChIJBXAH1xS3HRURHM04nDy_cWk"
  },
  "services": [
   {
@@ -61,7 +67,7 @@
     "items": [
      "חתונות",
      "בר ובת מצווה",
-     "בריתות ובריתות",
+     "ברית ובריתה",
      "חינות ואירועים משפחתיים",
      "אירועים עסקיים וכנסים"
     ],
@@ -74,43 +80,45 @@
     "items": [
      "Weddings",
      "Bar & Bat Mitzvahs",
-     "Brit ceremonies",
+     "Brit & naming ceremonies",
      "Henna & family celebrations",
      "Corporate events & conferences"
     ],
     "cta": "Check your date on WhatsApp"
    },
-   "pos": "45% 35%"
+   "pos": "45% 35%",
+   "page": "weddings-events/"
   },
   {
-   "img": "assets/portfolio/restaurant-plating.jpg",
+   "img": "assets/portfolio/ziv-product-vodka.jpg",
    "he": {
-    "kicker": "סושיאל לעסקים",
+    "kicker": "צילום וסושיאל לעסקים",
     "title": "תוכן שעוצר את הגלילה",
     "text": "צילום ווידאו לעסקים ברמה של הפקה: רילס וטיקטוק אנכיים עם כתוביות, מוזיקה וקצב, וצילומי סטילס שמוכרים. אפשר גם בריטיינר חודשי.",
     "items": [
+     "צילומי תדמית לבעלי עסקים",
+     "צילום מוצרים",
      "מסעדות ובתי קפה",
-     "חנויות ועסקים קטנים",
      "רילס וטיקטוק ערוכים",
-     "צילומי מנות ומוצרים",
      "ריטיינר חודשי קבוע"
     ],
     "cta": "לשיחת היכרות בוואטסאפ"
    },
    "en": {
-    "kicker": "Social Media for Business",
+    "kicker": "Social Media Content Production",
     "title": "Content that stops the scroll",
     "text": "Production-grade photo and video for businesses: vertical Reels and TikToks with captions, music and rhythm, plus stills that sell. Available as a monthly retainer.",
     "items": [
+     "Business portraits",
+     "Product photography",
      "Restaurants & cafés",
-     "Shops & small businesses",
      "Edited Reels & TikToks",
-     "Food & product photography",
      "Monthly content retainer"
     ],
     "cta": "Let's talk on WhatsApp"
    },
-   "pos": "50% 45%"
+   "pos": "50% 50%",
+   "page": "business-social/"
   }
  ],
  "portfolio": [
@@ -128,8 +136,56 @@
    "pos": "50% 35%"
   },
   {
-   "img": "assets/portfolio/ziv-bat-mitzvah-fountain.jpg",
+   "img": "assets/portfolio/ziv-wedding-lobby-couple.jpg",
    "cat": "weddings",
+   "he": {
+    "title": "חתן וכלה, פורטרט זוגי",
+    "place": ""
+   },
+   "en": {
+    "title": "Bride & groom portrait",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-bat-mitzvah-garden-twirl.jpg",
+   "cat": "mitzvah",
+   "he": {
+    "title": "בת מצווה בגנים",
+    "place": ""
+   },
+   "en": {
+    "title": "Bat Mitzvah in the gardens",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-wedding-bw-fountain-kiss.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "נשיקה ליד המזרקה",
+    "place": ""
+   },
+   "en": {
+    "title": "A kiss by the fountain",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-portrait-studio-1.jpg",
+   "cat": "portrait",
+   "he": {
+    "title": "פורטרט סטודיו",
+    "place": ""
+   },
+   "en": {
+    "title": "Studio portrait",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-bat-mitzvah-fountain.jpg",
+   "cat": "mitzvah",
    "he": {
     "title": "בת מצווה ליד המזרקה",
     "place": "חיפה"
@@ -141,21 +197,104 @@
    "pos": "50% 25%"
   },
   {
-   "img": "assets/portfolio/brit-family.jpg",
+   "img": "assets/portfolio/ziv-wedding-garden-embrace.jpg",
    "cat": "weddings",
    "he": {
-    "title": "ברית משפחתית",
-    "place": "הצפון"
+    "title": "חיבוק בגן",
+    "place": ""
    },
    "en": {
-    "title": "Brit celebration",
-    "place": "North"
+    "title": "An embrace in the garden",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-product-vodka.jpg",
+   "cat": "product",
+   "he": {
+    "title": "צילום מוצר בשחור-לבן",
+    "place": ""
    },
-   "pos": "50% 20%"
+   "en": {
+    "title": "Black & white product shot",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-brit-grandfather.jpg",
+   "cat": "brit",
+   "he": {
+    "title": "רגע עם סבא",
+    "place": ""
+   },
+   "en": {
+    "title": "A moment with grandpa",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-bat-mitzvah-terrace.jpg",
+   "cat": "mitzvah",
+   "he": {
+    "title": "בת מצווה על המרפסת",
+    "place": ""
+   },
+   "en": {
+    "title": "Bat Mitzvah on the terrace",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-wedding-veil-kiss.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "מתחת להינומה",
+    "place": ""
+   },
+   "en": {
+    "title": "Beneath the veil",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-couple-underwater.jpg",
+   "cat": "couples",
+   "he": {
+    "title": "צילומי זוגיות מתחת למים",
+    "place": ""
+   },
+   "en": {
+    "title": "Underwater couple session",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-portrait-studio-2.jpg",
+   "cat": "portrait",
+   "he": {
+    "title": "פורטרט סטודיו",
+    "place": ""
+   },
+   "en": {
+    "title": "Studio portrait",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-bar-mitzvah-tefillin.jpg",
+   "cat": "mitzvah",
+   "he": {
+    "title": "הנחת תפילין לבר מצווה",
+    "place": ""
+   },
+   "en": {
+    "title": "Laying tefillin for a Bar Mitzvah",
+    "place": ""
+   }
   },
   {
    "img": "assets/portfolio/ziv-bat-mitzvah-stairs.jpg",
-   "cat": "weddings",
+   "cat": "mitzvah",
    "he": {
     "title": "בת מצווה על המדרגות",
     "place": "חיפה"
@@ -167,8 +306,80 @@
    "pos": "50% 40%"
   },
   {
-   "img": "assets/portfolio/ziv-bat-mitzvah-flowers.jpg",
+   "img": "assets/portfolio/ziv-product-watch.jpg",
+   "cat": "product",
+   "he": {
+    "title": "צילום מוצר: שעון",
+    "place": ""
+   },
+   "en": {
+    "title": "Product shot: watch",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-wedding-garden-arch.jpg",
    "cat": "weddings",
+   "he": {
+    "title": "מתחת לקשת האבן",
+    "place": ""
+   },
+   "en": {
+    "title": "Under the stone arch",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-brit-mother.jpg",
+   "cat": "brit",
+   "he": {
+    "title": "אמא והתינוק",
+    "place": ""
+   },
+   "en": {
+    "title": "Mother and baby",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-bat-mitzvah-flower-wall.jpg",
+   "cat": "mitzvah",
+   "he": {
+    "title": "רגע מתוק בין הפרחים",
+    "place": ""
+   },
+   "en": {
+    "title": "A sweet moment among the flowers",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-portrait-studio-3.jpg",
+   "cat": "portrait",
+   "he": {
+    "title": "פורטרט בתאורה דרמטית",
+    "place": ""
+   },
+   "en": {
+    "title": "Portrait in dramatic light",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-wedding-bride-portrait.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "פורטרט כלה",
+    "place": ""
+   },
+   "en": {
+    "title": "Bridal portrait",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-bat-mitzvah-flowers.jpg",
+   "cat": "mitzvah",
    "he": {
     "title": "בת מצווה בקיר פרחים",
     "place": "הקריות"
@@ -180,8 +391,71 @@
    "pos": "90% 40%"
   },
   {
+   "img": "assets/portfolio/ziv-product-sunglasses.jpg",
+   "cat": "product",
+   "he": {
+    "title": "צילום מוצר: משקפי שמש",
+    "place": ""
+   },
+   "en": {
+    "title": "Product shot: sunglasses",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-wedding-bw-getting-ready.jpg",
+   "cat": "weddings",
+   "he": {
+    "title": "ההתארגנות של הכלה",
+    "place": ""
+   },
+   "en": {
+    "title": "The bride getting ready",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-bat-mitzvah-sea.jpg",
+   "cat": "mitzvah",
+   "he": {
+    "title": "בת מצווה בחוף הים",
+    "place": ""
+   },
+   "en": {
+    "title": "Bat Mitzvah by the sea",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/ziv-portrait-studio-4.jpg",
+   "cat": "portrait",
+   "he": {
+    "title": "פורטרט סטודיו",
+    "place": ""
+   },
+   "en": {
+    "title": "Studio portrait",
+    "place": ""
+   }
+  },
+  {
+   "img": "assets/portfolio/brit-family.jpg",
+   "cat": "brit",
+   "he": {
+    "title": "ברית משפחתית",
+    "place": "הצפון"
+   },
+   "en": {
+    "title": "Brit celebration",
+    "place": "North"
+   },
+   "pos": "50% 20%",
+   "hidden": true,
+   "note": "תמונה שנוצרה להמחשה (AI), לא צילום אמיתי של הסטודיו. מוסתרת מהאתר. כדאי להחליף בצילום אמיתי ואז לבטל את ההסתרה."
+  },
+  {
    "img": "assets/portfolio/cafe-barista.jpg",
-   "cat": "business",
+   "cat": "social",
    "he": {
     "title": "תוכן לבית קפה",
     "place": "הקריות"
@@ -190,11 +464,13 @@
     "title": "Café content for social",
     "place": "Krayot"
    },
-   "pos": "50% 30%"
+   "pos": "50% 30%",
+   "hidden": true,
+   "note": "תמונה שנוצרה להמחשה (AI), לא צילום אמיתי של הסטודיו. מוסתרת מהאתר. כדאי להחליף בצילום אמיתי ואז לבטל את ההסתרה."
   },
   {
    "img": "assets/portfolio/reels-shoot.jpg",
-   "cat": "business",
+   "cat": "social",
    "he": {
     "title": "אווירת מסעדה לסושיאל",
     "place": "חיפה"
@@ -203,7 +479,9 @@
     "title": "Restaurant atmosphere for social",
     "place": "Haifa"
    },
-   "pos": "50% 40%"
+   "pos": "50% 40%",
+   "hidden": true,
+   "note": "תמונה שנוצרה להמחשה (AI), לא צילום אמיתי של הסטודיו. מוסתרת מהאתר. כדאי להחליף בצילום אמיתי ואז לבטל את ההסתרה."
   },
   {
    "img": "assets/portfolio/wedding-sea.jpg",
@@ -216,11 +494,13 @@
     "title": "Seaside wedding at sunset",
     "place": "The coast"
    },
-   "pos": "50% 30%"
+   "pos": "50% 30%",
+   "hidden": true,
+   "note": "תמונה שנוצרה להמחשה (AI), לא צילום אמיתי של הסטודיו. מוסתרת מהאתר. כדאי להחליף בצילום אמיתי ואז לבטל את ההסתרה."
   },
   {
    "img": "assets/portfolio/corporate-event.jpg",
-   "cat": "business",
+   "cat": "corporate",
    "he": {
     "title": "אירוע עסקי וכנס",
     "place": "חיפה"
@@ -229,7 +509,9 @@
     "title": "Corporate event & conference",
     "place": "Haifa"
    },
-   "pos": "50% 40%"
+   "pos": "50% 40%",
+   "hidden": true,
+   "note": "תמונה שנוצרה להמחשה (AI), לא צילום אמיתי של הסטודיו. מוסתרת מהאתר. כדאי להחליף בצילום אמיתי ואז לבטל את ההסתרה."
   }
  ],
  "process": [
@@ -395,8 +677,8 @@
  ],
  "he": {
   "meta": {
-   "title": "Studio Image Photography | צילומי חתונות, אירועים וסושיאל לעסקים בחיפה והקריות",
-   "description": "סטודיו ימאג' – זיו טביב. צילומי חתונות ואירועים שמרגישים כמו סרט ותוכן סושיאל לעסקים. קריית ביאליק, חיפה, הקריות, עכו ונהריה."
+   "title": "Studio Image Photography | צלם חתונות, אירועים ותוכן לעסקים בחיפה ובצפון",
+   "description": "סטודיו ימאג' – זיו טביב, דור שני לצילום עם מעל 15 שנות ניסיון. צילומי חתונות ואירועים בסגנון טבעי וקולנועי ותוכן סושיאל לעסקים. קריית ביאליק, חיפה, הקריות והצפון."
   },
   "nav": {
    "about": "אודות",
@@ -410,20 +692,18 @@
   },
   "hero": {
    "kicker": "צילומי חתונות, אירועים ותוכן לעסקים · חיפה והצפון",
-   "tagline": "צילומי חתונה ואירועים שמרגישים כמו סרט — ותוכן סושיאל שגורם לעסקים לבלוט",
-   "badge": "5.0 בגוגל",
    "stats": [
     {
-     "n": "10+",
+     "n": "15+",
      "l": "שנות ניסיון"
     },
     {
      "n": "5.0",
-     "l": "דירוג בגוגל"
+     "l": "17 ביקורות בגוגל"
     },
     {
-     "n": "דור 2",
-     "l": "דור שני לצילום"
+     "n": "דור שני",
+     "l": "לצילום"
     }
    ]
   },
@@ -441,7 +721,7 @@
    "title": "גדלתי מאחורי המצלמה",
    "paras": [
     "אני זיו טביב, צלם דור שני. הצילום עבר אליי מהבית, יחד עם ההבנה שתמונה טובה מתחילה הרבה לפני הלחיצה: בהקשבה, בסבלנות ובכבוד לאנשים שמולך.",
-    "כבר יותר מעשור אני מצלם חתונות, בר ובת מצווה, בריתות ואירועים, וגם יוצר תוכן סושיאל לעסקים. הסטודיו שלי בקריית ביאליק, ואני מצלם בחיפה, בקריות, בעכו ובנהריה.",
+    "מעל 15 שנות ניסיון בצילום חתונות, בר ובת מצווה, ברית ובריתה ואירועים, וגם ביצירת תוכן סושיאל לעסקים. הסטודיו שלי בקריית ביאליק, ואני מצלם בחיפה, בקריות ובכל הצפון.",
     "הגישה שלי קולנועית ואמיתית: פחות פוזות, יותר רגעים. ובעסקים, תוכן שמספר את הסיפור שלכם ומביא לקוחות."
    ],
    "stats": [
@@ -458,8 +738,8 @@
      "l": "דור שני לצילום"
     },
     {
-     "n": "4",
-     "l": "ערים באזור השירות"
+     "n": "חיפה",
+     "l": "והצפון"
     }
    ]
   },
@@ -523,8 +803,7 @@
   "testimonials": {
    "kicker": "המלצות",
    "title": "מה הלקוחות מספרים",
-   "rating": "5.0 · 17 ביקורות בגוגל",
-   "read": "לכתיבת ביקורת בגוגל"
+   "rating": "5.0 · 17 ביקורות בגוגל"
   },
   "contact": {
    "kicker": "בואו נדבר",
@@ -562,63 +841,12 @@
   "footer": {
    "rights": "כל הזכויות שמורות",
    "tag": "צילומי חתונות, אירועים וסושיאל לעסקים · קריית ביאליק"
-  },
-  "booking": {
-   "kicker": "קביעת פגישה",
-   "title": "ספרו לנו על האירוע שלכם",
-   "text": "מלאו את הפרטים, והבקשה תישלח אלינו ישירות בוואטסאפ. נחזור אליכם בהקדם עם זמינות והצעה מותאמת אישית. בלי התחייבות.",
-   "heroCta": "קביעת פגישה",
-   "step1": "פרטים אישיים",
-   "step2": "פרטי האירוע",
-   "step3": "פגישת ייעוץ",
-   "step3hint": "לא חובה – אפשר לבחור מועד נוח לשיחת היכרות",
-   "name": "שם מלא",
-   "namePh": "הכניסו את השם המלא",
-   "phone": "טלפון",
-   "phonePh": "050-000-0000",
-   "email": "אימייל",
-   "emailPh": "your@email.com",
-   "optional": "לא חובה",
-   "eventType": "סוג אירוע",
-   "eventDate": "תאריך האירוע",
-   "consultDate": "תאריך פגישת ייעוץ",
-   "consultTime": "שעת פגישת ייעוץ",
-   "timeHint": "בחרו שעה נוחה · לחיצה נוספת מבטלת",
-   "location": "מיקום האירוע",
-   "locationPh": "חיפה / קריות / אולם...",
-   "guests": "מספר אורחים משוער",
-   "guestsPh": "לדוגמה 250",
-   "notes": "הערות נוספות",
-   "notesPh": "ספרו לנו על האירוע שלכם...",
-   "summary": "סיכום הבקשה",
-   "summaryEmpty": "הפרטים שתבחרו יופיעו כאן",
-   "sumEvent": "אירוע",
-   "sumConsult": "פגישת ייעוץ",
-   "send": "שלחו בקשה בוואטסאפ",
-   "note": "בלחיצה ייפתח וואטסאפ עם הבקשה מסודרת – נשאר רק ללחוץ שליחה.",
-   "doneTitle": "הבקשה שלכם מוכנה!",
-   "doneText": "אם וואטסאפ לא נפתח אוטומטית, לחצו על \"פתיחה בוואטסאפ\". אפשר גם לשלוח את הבקשה במייל או להעתיק את הפרטים.",
-   "openWa": "פתיחה בוואטסאפ",
-   "mail": "שליחה במייל",
-   "copy": "העתקת פרטי הבקשה",
-   "copied": "✓ הפרטים הועתקו",
-   "copyFail": "לא הצלחנו להעתיק – אפשר לסמן ולהעתיק ידנית",
-   "fixErrors": "נא להשלים את השדות המסומנים",
-   "errName": "נא להזין שם מלא",
-   "errPhone": "נא להזין מספר טלפון",
-   "errPhoneBad": "מספר הטלפון לא נראה תקין",
-   "errEmail": "כתובת האימייל לא תקינה",
-   "errType": "נא לבחור סוג אירוע",
-   "errDate": "נא לבחור את תאריך האירוע",
-   "errPast": "התאריך כבר עבר – נא לבחור תאריך עתידי",
-   "msgHeader": "שלום זיו, אשמח לקבוע פגישת ייעוץ / צילום דרך האתר:",
-   "mailSubject": "בקשת פגישה מהאתר"
   }
  },
  "en": {
   "meta": {
-   "title": "Studio Image Photography | Wedding, Event & Business Social Photography, Haifa",
-   "description": "Studio Image – Ziv Taviv. Cinematic wedding and event photography and social media content for businesses. Kiryat Bialik, Haifa, Krayot, Acre and Nahariya."
+   "title": "Studio Image Photography | Wedding, Event & Business Photographer in Haifa",
+   "description": "Studio Image – Ziv Taviv, a second-generation photographer with 15+ years of experience. Natural, cinematic wedding and event photography and social media content production. Kiryat Bialik, Haifa and the North."
   },
   "nav": {
    "about": "About",
@@ -632,20 +860,18 @@
   },
   "hero": {
    "kicker": "Wedding, Event & Brand Visuals · Haifa & North",
-   "tagline": "Wedding and event photography that feels like a film — and social content that makes businesses stand out",
-   "badge": "5.0 on Google",
    "stats": [
     {
-     "n": "10+",
+     "n": "15+",
      "l": "Years of experience"
     },
     {
      "n": "5.0",
-     "l": "Google rating"
+     "l": "17 Google reviews"
     },
     {
      "n": "2nd",
-     "l": "Generation photographer"
+     "l": "generation photographer"
     }
    ]
   },
@@ -663,7 +889,7 @@
    "title": "I grew up behind the camera",
    "paras": [
     "I'm Ziv Taviv, a second-generation photographer. Photography came from home, together with the understanding that a great image starts long before the click: with listening, patience and respect for the people in front of you.",
-    "For more than a decade I've photographed weddings, bar and bat mitzvahs, brit ceremonies and events, and created social media content for businesses. My studio is in Kiryat Bialik, and I shoot across Haifa, the Krayot, Acre and Nahariya.",
+    "For over 15 years I've photographed weddings, bar and bat mitzvahs, brit ceremonies and events, and created social media content for businesses. My studio is in Kiryat Bialik, and I shoot across Haifa, the Krayot and all of Northern Israel.",
     "My approach is cinematic and honest: less posing, more real moments. For businesses, content that tells your story and brings in customers."
    ],
    "stats": [
@@ -680,8 +906,8 @@
      "l": "Generations of photography"
     },
     {
-     "n": "4",
-     "l": "Cities served"
+     "n": "Haifa",
+     "l": "& the North"
     }
    ]
   },
@@ -709,7 +935,7 @@
    "title": "Weddings, Events & Brands",
    "all": "All",
    "weddings": "Weddings & Events",
-   "business": "Business Social"
+   "business": "Business & Social Media"
   },
   "manifesto": {
    "kicker": "Photography · A filmmaker's eye",
@@ -745,8 +971,7 @@
   "testimonials": {
    "kicker": "Testimonials",
    "title": "What our clients say",
-   "rating": "5.0 · 17 Google reviews",
-   "read": "Leave a Google review"
+   "rating": "5.0 · 17 Google reviews"
   },
   "contact": {
    "kicker": "Let's talk",
@@ -783,58 +1008,7 @@
   },
   "footer": {
    "rights": "All rights reserved",
-   "tag": "Wedding, event & business social photography · Kiryat Bialik"
-  },
-  "booking": {
-   "kicker": "Book a Meeting",
-   "title": "Tell us about your event",
-   "text": "Fill in the details and your request will be sent straight to us on WhatsApp. We'll get back to you soon with availability and a tailored offer. No obligation.",
-   "heroCta": "Book a Meeting",
-   "step1": "Your details",
-   "step2": "Event details",
-   "step3": "Consultation",
-   "step3hint": "Optional – pick a convenient time for a first conversation",
-   "name": "Full Name",
-   "namePh": "Enter your full name",
-   "phone": "Phone",
-   "phonePh": "050-000-0000",
-   "email": "Email",
-   "emailPh": "your@email.com",
-   "optional": "optional",
-   "eventType": "Event Type",
-   "eventDate": "Event Date",
-   "consultDate": "Consultation Date",
-   "consultTime": "Consultation Time",
-   "timeHint": "Choose a convenient time · tap again to clear",
-   "location": "Event Location",
-   "locationPh": "Haifa / Krayot / venue...",
-   "guests": "Estimated Guests",
-   "guestsPh": "e.g. 250",
-   "notes": "Additional Notes",
-   "notesPh": "Tell us about your event...",
-   "summary": "Booking Summary",
-   "summaryEmpty": "Your selections will appear here",
-   "sumEvent": "Event",
-   "sumConsult": "Consultation",
-   "send": "Send Booking Request via WhatsApp",
-   "note": "WhatsApp will open with your request neatly filled in – just press send.",
-   "doneTitle": "Your request is ready!",
-   "doneText": "If WhatsApp didn't open automatically, tap \"Open in WhatsApp\". You can also send the request by email or copy the details.",
-   "openWa": "Open in WhatsApp",
-   "mail": "Send by Email",
-   "copy": "Copy Request Details",
-   "copied": "✓ Details copied",
-   "copyFail": "Couldn't copy – please select and copy manually",
-   "fixErrors": "Please complete the highlighted fields",
-   "errName": "Please enter your full name",
-   "errPhone": "Please enter your phone number",
-   "errPhoneBad": "This phone number doesn't look valid",
-   "errEmail": "This email address isn't valid",
-   "errType": "Please choose an event type",
-   "errDate": "Please choose the event date",
-   "errPast": "This date has passed – please choose a future date",
-   "msgHeader": "Hello Ziv, I would like to book a consultation / photography meeting via the website:",
-   "mailSubject": "Booking request from the website"
+   "tag": "Wedding, event & social media content production · Kiryat Bialik"
   }
  },
  "booking": {
@@ -851,36 +1025,1163 @@
   "types": [
    {
     "he": "חתונה",
-    "en": "Wedding"
+    "en": "Wedding",
+    "j": "private"
    },
    {
     "he": "בר/בת מצווה",
-    "en": "Bar / Bat Mitzvah"
-   },
-   {
-    "he": "צילום סושיאל ותדמית לעסקים",
-    "en": "Business & Social Media"
+    "en": "Bar / Bat Mitzvah",
+    "j": "private"
    },
    {
     "he": "ברית/בריתה",
-    "en": "Brit / Naming"
+    "en": "Brit / Naming Ceremony",
+    "j": "private"
    },
    {
-    "he": "אירוע עסקי",
-    "en": "Corporate Event"
+    "he": "חינה",
+    "en": "Henna",
+    "j": "private"
    },
    {
-    "he": "יום הולדת",
-    "en": "Birthday"
+    "he": "צילומי זוגיות",
+    "en": "Couple Session",
+    "j": "private"
    },
    {
-    "he": "שיעור / קורס צילום",
-    "en": "Photography Lesson / Course"
+    "he": "יום הולדת או אירוע משפחתי",
+    "en": "Birthday / Family Event",
+    "j": "private"
+   },
+   {
+    "he": "אחר",
+    "en": "Other",
+    "j": "private"
+   }
+  ],
+  "biz": [
+   {
+    "he": "צילומי תדמית",
+    "en": "Portrait & Branding Photos"
+   },
+   {
+    "he": "תוכן לרשתות (רילס וטיקטוק)",
+    "en": "Social Media Content (Reels & TikTok)"
+   },
+   {
+    "he": "צילום מוצרים",
+    "en": "Product Photography"
+   },
+   {
+    "he": "צילום מסעדה ואוכל",
+    "en": "Restaurant & Food Photography"
+   },
+   {
+    "he": "צילום אירוע עסקי",
+    "en": "Corporate Event Coverage"
+   },
+   {
+    "he": "ריטיינר תוכן חודשי",
+    "en": "Monthly Content Retainer"
    },
    {
     "he": "אחר",
     "en": "Other"
    }
   ]
+ },
+ "categories": [
+  {
+   "key": "weddings",
+   "he": "חתונות",
+   "en": "Weddings"
+  },
+  {
+   "key": "couples",
+   "he": "צילומי זוגיות",
+   "en": "Couples"
+  },
+  {
+   "key": "mitzvah",
+   "he": "בר ובת מצווה",
+   "en": "Bar & Bat Mitzvah"
+  },
+  {
+   "key": "brit",
+   "he": "ברית ובריתה",
+   "en": "Brit & Naming Ceremonies"
+  },
+  {
+   "key": "corporate",
+   "he": "אירועים עסקיים",
+   "en": "Corporate Events"
+  },
+  {
+   "key": "portrait",
+   "he": "צילומי תדמית",
+   "en": "Portraits & Branding"
+  },
+  {
+   "key": "product",
+   "he": "צילום מוצרים",
+   "en": "Product Photography"
+  },
+  {
+   "key": "food",
+   "he": "מסעדות ואוכל",
+   "en": "Restaurants & Food"
+  },
+  {
+   "key": "social",
+   "he": "סושיאל לעסקים",
+   "en": "Social Media for Business"
+  }
+ ],
+ "videos": [],
+ "stories": [
+  {
+   "id": "wedding-1",
+   "published": false,
+   "note": "טיוטה: לא מוצג באתר. יש להשלים שמות אמיתיים (באישור הזוג), מיקום ותיאור, ואז לסמן \"פרסום\".",
+   "cover": "assets/portfolio/ziv-wedding-garden-embrace.jpg",
+   "date": "",
+   "video": "",
+   "gallery": [
+    "assets/portfolio/ziv-wedding-lobby-couple.jpg",
+    "assets/portfolio/ziv-wedding-bride-portrait.jpg",
+    "assets/portfolio/ziv-wedding-garden-embrace.jpg",
+    "assets/portfolio/story-w1-01.jpg",
+    "assets/portfolio/story-w1-02.jpg",
+    "assets/portfolio/story-w1-03.jpg",
+    "assets/portfolio/story-w1-04.jpg",
+    "assets/portfolio/story-w1-05.jpg",
+    "assets/portfolio/story-w1-06.jpg",
+    "assets/portfolio/story-w1-07.jpg",
+    "assets/portfolio/story-w1-08.jpg",
+    "assets/portfolio/story-w1-09.jpg"
+   ],
+   "he": {
+    "names": "",
+    "location": "",
+    "text": ""
+   },
+   "en": {
+    "names": "",
+    "location": "",
+    "text": ""
+   }
+  },
+  {
+   "id": "bat-mitzvah-1",
+   "published": false,
+   "note": "טיוטה: לא מוצג באתר. יש להשלים שמות אמיתיים (באישור המשפחה), מיקום ותיאור, ואז לסמן \"פרסום\".",
+   "cover": "assets/portfolio/ziv-bat-mitzvah-garden-twirl.jpg",
+   "date": "",
+   "video": "",
+   "gallery": [
+    "assets/portfolio/ziv-bat-mitzvah-garden-twirl.jpg",
+    "assets/portfolio/ziv-bat-mitzvah-flower-wall.jpg",
+    "assets/portfolio/ziv-bat-mitzvah-terrace.jpg",
+    "assets/portfolio/story-bm1-01.jpg",
+    "assets/portfolio/story-bm1-02.jpg",
+    "assets/portfolio/story-bm1-03.jpg",
+    "assets/portfolio/story-bm1-04.jpg",
+    "assets/portfolio/story-bm1-05.jpg",
+    "assets/portfolio/story-bm1-06.jpg"
+   ],
+   "he": {
+    "names": "",
+    "location": "",
+    "text": ""
+   },
+   "en": {
+    "names": "",
+    "location": "",
+    "text": ""
+   }
+  }
+ ],
+ "packages": [
+  {
+   "key": "essential",
+   "published": false,
+   "featured": false,
+   "price": "",
+   "showPrice": false,
+   "he": {
+    "name": "Essential",
+    "tagline": "",
+    "items": [],
+    "duration": "",
+    "photographers": "",
+    "video": "",
+    "album": "",
+    "extras": ""
+   },
+   "en": {
+    "name": "Essential",
+    "tagline": "",
+    "items": [],
+    "duration": "",
+    "photographers": "",
+    "video": "",
+    "album": "",
+    "extras": ""
+   }
+  },
+  {
+   "key": "signature",
+   "published": false,
+   "featured": true,
+   "price": "",
+   "showPrice": false,
+   "he": {
+    "name": "Signature",
+    "tagline": "",
+    "items": [],
+    "duration": "",
+    "photographers": "",
+    "video": "",
+    "album": "",
+    "extras": ""
+   },
+   "en": {
+    "name": "Signature",
+    "tagline": "",
+    "items": [],
+    "duration": "",
+    "photographers": "",
+    "video": "",
+    "album": "",
+    "extras": ""
+   }
+  },
+  {
+   "key": "prestige",
+   "published": false,
+   "featured": false,
+   "price": "",
+   "showPrice": false,
+   "he": {
+    "name": "Prestige",
+    "tagline": "",
+    "items": [],
+    "duration": "",
+    "photographers": "",
+    "video": "",
+    "album": "",
+    "extras": ""
+   },
+   "en": {
+    "name": "Prestige",
+    "tagline": "",
+    "items": [],
+    "duration": "",
+    "photographers": "",
+    "video": "",
+    "album": "",
+    "extras": ""
+   }
+  }
+ ],
+ "faq": [
+  {
+   "he": {
+    "q": "כמה זמן מראש מומלץ להזמין צלם?",
+    "a": "ככל שמקדימים, כך גדל הסיכוי שהתאריך שלכם עדיין פנוי, במיוחד בעונת החתונות ובסופי שבוע. הכי פשוט לשלוח לנו את התאריך בוואטסאפ, ונבדוק זמינות."
+   },
+   "en": {
+    "q": "How far in advance should we book a photographer?",
+    "a": "The earlier you reach out, the better the chance your date is still available, especially in wedding season and on weekends. The easiest way is to send us your date on WhatsApp and we will check availability."
+   }
+  },
+  {
+   "he": {
+    "q": "האם אתם מגיעים לכל הארץ?",
+    "a": "הסטודיו נמצא בקריית ביאליק, ואנחנו מצלמים בעיקר בחיפה, בקריות, בעכו, בנהריה ובכל הצפון. לאירוע באזור אחר, ספרו לנו עליו ונבדוק יחד."
+   },
+   "en": {
+    "q": "Do you travel across Israel?",
+    "a": "Our studio is in Kiryat Bialik, and we mainly photograph in Haifa, the Krayot, Acre, Nahariya and all of Northern Israel. If your event is elsewhere, tell us about it and we will check together."
+   }
+  },
+  {
+   "he": {
+    "q": "כמה זמן לוקח לקבל את התמונות?",
+    "a": "זמן המסירה תלוי בסוג הצילום ובהיקף העבודה. אנחנו מתאמים אותו מראש ומפרטים אותו בהצעה האישית שלכם."
+   },
+   "en": {
+    "q": "How long does it take to receive the photos?",
+    "a": "Delivery time depends on the type of shoot and the scope of work. We agree on it in advance and include it in your personal quote."
+   }
+  },
+  {
+   "he": {
+    "q": "האם כל התמונות עוברות עריכה?",
+    "a": "התמונות הנבחרות עוברות עריכה וצביעה בסגנון טבעי וקולנועי. היקף העריכה המדויק מפורט בהצעה, בהתאם לסוג הצילום."
+   },
+   "en": {
+    "q": "Are all the photos edited?",
+    "a": "The selected photos are edited and color graded in a natural, cinematic style. The exact scope of editing is detailed in your quote, according to the type of shoot."
+   }
+  },
+  {
+   "he": {
+    "q": "האם ניתן להזמין צילום סטילס בלבד?",
+    "a": "כן. אפשר לבנות הצעה לפי מה שחשוב לכם: סטילס, וידאו או שילוב של שניהם."
+   },
+   "en": {
+    "q": "Can we book stills photography only?",
+    "a": "Yes. We can build a quote around what matters to you: stills, video, or a combination of both."
+   }
+  },
+  {
+   "he": {
+    "q": "האם אתם מספקים אלבומים מעוצבים?",
+    "a": "כן. אנחנו מעצבים אלבומים לאירועים. סוג האלבום, הגודל ומספר העמודים נקבעים בהצעה האישית."
+   },
+   "en": {
+    "q": "Do you offer designed albums?",
+    "a": "Yes. We design event albums. The album type, size and number of pages are set in your personal quote."
+   }
+  },
+  {
+   "he": {
+    "q": "האם יש ציוד גיבוי ביום האירוע?",
+    "a": "אנחנו נערכים מראש לכל יום צילום ומגיעים עם ציוד מקצועי. נשמח לפרט על הציוד ועל ההיערכות בשיחת ההיכרות."
+   },
+   "en": {
+    "q": "Do you bring backup equipment on the day?",
+    "a": "We prepare in advance for every shoot and arrive with professional equipment. We are happy to go over the gear and our preparation during the intro call."
+   }
+  },
+  {
+   "he": {
+    "q": "מה קורה במקרה של דחיית האירוע?",
+    "a": "אם האירוע נדחה, דברו איתנו כמה שיותר מוקדם ונבדוק יחד את הזמינות לתאריך החדש. התנאים המדויקים מפורטים בהסכם שנחתם בינינו."
+   },
+   "en": {
+    "q": "What happens if the event is postponed?",
+    "a": "If your event is postponed, talk to us as early as possible and we will check availability for the new date together. The exact terms are set out in the agreement we sign."
+   }
+  },
+  {
+   "he": {
+    "q": "האם ניתן לקבל הצעת מחיר מותאמת אישית?",
+    "a": "כן. אין מחירון קבוע: כל הצעה נבנית לפי סוג האירוע, משך הצילום והשירותים שתבחרו."
+   },
+   "en": {
+    "q": "Can we get a personalized quote?",
+    "a": "Yes. There is no fixed price list: every quote is built around your event type, the coverage time and the services you choose."
+   }
+  },
+  {
+   "he": {
+    "q": "האם ניתן להזמין חבילת תוכן חודשית לעסק?",
+    "a": "כן. לעסקים אפשר לבנות ריטיינר חודשי של צילום ותוכן לרשתות החברתיות, בהיקף שמתאים לעסק."
+   },
+   "en": {
+    "q": "Can a business book a monthly content package?",
+    "a": "Yes. Businesses can set up a monthly photo and social media content retainer, scaled to what the business needs."
+   }
+  },
+  {
+   "he": {
+    "q": "האם אתם עוזרים בהכוונה מול המצלמה?",
+    "a": "כן. רוב האנשים לא רגילים לעמוד מול מצלמה, ולכן אנחנו מכוונים בעדינות ובלי פוזות מאולצות, כדי שתרגישו בנוח והתמונות ייראו טבעיות."
+   },
+   "en": {
+    "q": "Do you help with posing in front of the camera?",
+    "a": "Yes. Most people are not used to being in front of a camera, so we guide you gently, without forced poses, so you feel comfortable and the photos look natural."
+   }
+  },
+  {
+   "he": {
+    "q": "איך מתבצע תהליך הזמנת הצילום?",
+    "a": "שולחים לנו פרטים בטופס באתר או בוואטסאפ, מתאמים שיחת היכרות, מקבלים הצעה אישית, ואחרי האישור שומרים לכם את התאריך."
+   },
+   "en": {
+    "q": "How does booking work?",
+    "a": "Send us your details through the website form or on WhatsApp, we schedule an intro call, you receive a personal quote, and once approved we reserve your date."
+   }
+  }
+ ],
+ "pages": [
+  {
+   "slug": "weddings-events",
+   "type": "journey",
+   "j": "private",
+   "cats": [
+    "weddings",
+    "couples",
+    "mitzvah",
+    "brit"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "חתונות ואירועים",
+    "title": "צילום חתונות ואירועים בחיפה ובצפון | Studio Image Photography",
+    "description": "צילום חתונות, בר ובת מצווה, ברית ובריתה ואירועים משפחתיים בסגנון טבעי וקולנועי. זיו טביב, דור שני לצילום, מעל 15 שנות ניסיון בחיפה, בקריות ובצפון.",
+    "h1": "צילום חתונות ואירועים",
+    "kicker": "לזוגות ולמשפחות",
+    "intro": "יום אחד, הרבה רגעים קטנים שלא חוזרים. אנחנו מצלמים חתונות, בר ובת מצווה, ברית ובריתה ואירועים משפחתיים בסגנון טבעי וקולנועי: פחות פוזות, יותר רגעים אמיתיים, וליווי אישי מהשיחה הראשונה ועד הגלריה והאלבום.",
+    "sections": [
+     {
+      "h": "מה כולל הליווי",
+      "p": "שיחת היכרות לתיאום ציפיות, תכנון לוח הזמנים של יום הצילום, צילום לאורך האירוע, עריכה וצביעה בסגנון קולנועי, גלריה דיגיטלית ואלבום מעוצב לפי ההצעה שתבחרו. כל הצעה נבנית במיוחד בשבילכם."
+     },
+     {
+      "h": "הסגנון שלנו",
+      "p": "אנחנו מאמינים שתמונה טובה מתחילה בהקשבה. אנחנו עובדים בשקט ובעדינות, מכוונים כשצריך ונותנים לרגעים לקרות. התוצאה היא תמונות שמרגישות כמו היום עצמו, גם בעוד עשרים שנה."
+     },
+     {
+      "h": "אזורי שירות",
+      "p": "הסטודיו נמצא בקריית ביאליק, ואנחנו מצלמים בחיפה, בקריות, בעכו, בנהריה ובכל הצפון. לאירועים מחוץ לאזור, ספרו לנו ונבדוק יחד."
+     }
+    ],
+    "cta": "בדיקת זמינות לתאריך שלכם",
+    "wa": "היי זיו, הגעתי מהאתר ואשמח לבדוק זמינות לצילום אירוע"
+   },
+   "en": {
+    "nav": "Weddings & Events",
+    "title": "Wedding & Event Photography in Haifa & Northern Israel | Studio Image",
+    "description": "Natural, cinematic photography for weddings, bar and bat mitzvahs, brit ceremonies and family events. Ziv Taviv, second-generation photographer with 15+ years in Haifa and the North.",
+    "h1": "Wedding & Event Photography",
+    "kicker": "For couples and families",
+    "intro": "One day, countless small moments that never come back. We photograph weddings, bar and bat mitzvahs, brit ceremonies and family celebrations in a natural, cinematic style: less posing, more real moments, with personal care from the first call to the final gallery and album.",
+    "sections": [
+     {
+      "h": "What's included",
+      "p": "An intro call to align expectations, planning the timeline of the day, coverage throughout the event, cinematic editing and color grading, an online gallery and a designed album according to the package you choose. Every quote is built around you."
+     },
+     {
+      "h": "Our style",
+      "p": "We believe a great photo starts with listening. We work quietly and gently, guide when needed, and let moments happen. The result is photos that feel like the day itself, even twenty years from now."
+     },
+     {
+      "h": "Service area",
+      "p": "Our studio is in Kiryat Bialik, and we photograph in Haifa, the Krayot, Acre, Nahariya and all of Northern Israel. For events elsewhere, tell us and we will check together."
+     }
+    ],
+    "cta": "Check availability for your date",
+    "wa": "Hi Ziv, I found you on the website and would like to check availability for an event"
+   }
+  },
+  {
+   "slug": "business-social",
+   "type": "journey",
+   "j": "business",
+   "cats": [
+    "portrait",
+    "product",
+    "food",
+    "social",
+    "corporate"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צילום וסושיאל לעסקים",
+    "title": "צילום תדמית, מוצרים ותוכן סושיאל לעסקים בצפון | Studio Image",
+    "description": "הפקת תוכן לרשתות חברתיות לעסקים: צילומי תדמית, צילום מוצרים, רילס וטיקטוק ערוכים וריטיינר חודשי. חיפה, הקריות והצפון.",
+    "h1": "צילום ותוכן סושיאל לעסקים",
+    "kicker": "לעסקים ומותגים",
+    "intro": "תוכן טוב גורם לאנשים לעצור את הגלילה. אנחנו מצלמים ומפיקים תוכן לעסקים: צילומי תדמית, צילום מוצרים ומנות, רילס וטיקטוק אנכיים ערוכים עם קצב, כתוביות ומוזיקה, וגם ריטיינר חודשי קבוע.",
+    "sections": [
+     {
+      "h": "מה אפשר להזמין",
+      "p": "צילומי תדמית לבעלי עסקים ולצוות, צילום מוצרים לחנות ולרשתות, צילום מנות ואווירה למסעדות ובתי קפה, סרטונים קצרים לרילס ולטיקטוק, וצילום אירועים עסקיים."
+     },
+     {
+      "h": "איך עובדים",
+      "p": "מתחילים בשיחה קצרה על העסק, הקהל והמטרה. בונים יחד תוכנית צילום, מצלמים, ומקבלים חומרים ערוכים ומוכנים לפרסום. לעסקים שרוצים נוכחות קבועה אפשר לבנות ריטיינר חודשי."
+     },
+     {
+      "h": "לעסקים בצפון",
+      "p": "אנחנו עובדים עם עסקים בחיפה, בקריות, בעכו, בנהריה ובכל הצפון, ומגיעים לצלם אצלכם בעסק."
+     }
+    ],
+    "cta": "לשיחת היכרות על העסק",
+    "wa": "היי זיו, הגעתי מהאתר ואשמח לשמוע על צילום ותוכן לעסק שלי"
+   },
+   "en": {
+    "nav": "Business & Social Media",
+    "title": "Business Portraits, Product & Social Media Content in Northern Israel | Studio Image",
+    "description": "Social media content production for businesses: portrait and branding photography, product photography, edited Reels and TikToks, and monthly retainers. Haifa, the Krayot and the North.",
+    "h1": "Business Photography & Social Media Content Production",
+    "kicker": "For businesses and brands",
+    "intro": "Good content makes people stop scrolling. We photograph and produce content for businesses: portrait and branding photos, product and food photography, edited vertical Reels and TikToks with rhythm, captions and music, and ongoing monthly retainers.",
+    "sections": [
+     {
+      "h": "What you can book",
+      "p": "Portraits for business owners and teams, product photography for your store and social channels, food and atmosphere photography for restaurants and cafés, short videos for Reels and TikTok, and corporate event coverage."
+     },
+     {
+      "h": "How it works",
+      "p": "We start with a short conversation about your business, audience and goals, build a shoot plan together, photograph, and deliver edited content ready to publish. For businesses that want a steady presence, we can set up a monthly retainer."
+     },
+     {
+      "h": "For businesses in the North",
+      "p": "We work with businesses in Haifa, the Krayot, Acre, Nahariya and across Northern Israel, and come to shoot at your location."
+     }
+    ],
+    "cta": "Book an intro call about your business",
+    "wa": "Hi Ziv, I found you on the website and would like to hear about photography and content for my business"
+   }
+  },
+  {
+   "slug": "wedding-photographer-haifa",
+   "type": "local",
+   "j": "private",
+   "cats": [
+    "weddings",
+    "couples"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צלם חתונות בחיפה",
+    "title": "צלם חתונות בחיפה | צילום חתונה טבעי וקולנועי | Studio Image",
+    "description": "מחפשים צלם חתונות בחיפה? זיו טביב, דור שני לצילום עם מעל 15 שנות ניסיון, מצלם חתונות בחיפה בסגנון טבעי וקולנועי. בדקו זמינות לתאריך שלכם.",
+    "h1": "צלם חתונות בחיפה",
+    "kicker": "חיפה · כרמל · מפרץ",
+    "intro": "חיפה היא אחת הערים היפות לצילומי חתונה: הים, הכרמל, הנוף מלמעלה והסמטאות הישנות. כצלם חתונות מהאזור, אנחנו מכירים את האור של העיר ויודעים לתכנן את היום כך שהתמונות ייראו הכי טוב.",
+    "sections": [
+     {
+      "h": "לתכנן את צילומי הזוגיות",
+      "p": "בחיפה יש מגוון מקומות לצילומי זוגיות, מנופי הכרמל ועד חוף הים. בשיחת ההיכרות נבחר יחד מקום שמתאים לסגנון שלכם, למיקום האולם ולשעת השקיעה, כדי לא לבזבז זמן בנסיעות ביום עצמו."
+     },
+     {
+      "h": "צילום טבעי, בלי להפריע",
+      "p": "אנחנו מצלמים בשקט ומכוונים רק כשצריך, כדי שתוכלו ליהנות מהאירוע. התמונות עוברות עריכה וצביעה בסגנון קולנועי, ומגיעות בגלריה דיגיטלית ובאלבום לפי ההצעה."
+     },
+     {
+      "h": "מה הצעד הבא?",
+      "p": "שלחו לנו את התאריך ואת שם האולם, ונחזור אליכם עם זמינות והצעה אישית. בלי מחירון קבוע: כל הצעה נבנית לפי מה שחשוב לכם."
+     }
+    ],
+    "cta": "בדיקת זמינות לחתונה בחיפה",
+    "wa": "היי זיו, אנחנו מתחתנים בחיפה ואשמח לבדוק זמינות"
+   },
+   "en": {
+    "nav": "Wedding photographer in Haifa",
+    "title": "Wedding Photographer in Haifa | Natural, Cinematic Wedding Photography | Studio Image",
+    "description": "Looking for a wedding photographer in Haifa? Ziv Taviv, a second-generation photographer with 15+ years of experience, photographs Haifa weddings in a natural, cinematic style.",
+    "h1": "Wedding Photographer in Haifa",
+    "kicker": "Haifa · Carmel · Bay",
+    "intro": "Haifa is one of the most beautiful cities for wedding photography: the sea, the Carmel, the views from above and the old streets. As a local wedding photographer, we know the city's light and plan the day so your photos look their best.",
+    "sections": [
+     {
+      "h": "Planning your couple session",
+      "p": "Haifa offers many places for couple photos, from Carmel viewpoints to the beach. During the intro call we choose a spot that fits your style, your venue and the sunset time, so no time is wasted traveling on the day."
+     },
+     {
+      "h": "Natural photography, never intrusive",
+      "p": "We work quietly and guide only when needed, so you can enjoy your celebration. Photos are edited and color graded in a cinematic style and delivered in an online gallery and album according to your quote."
+     },
+     {
+      "h": "Next step",
+      "p": "Send us your date and venue, and we will get back to you with availability and a personal quote. No fixed price list: every quote is built around what matters to you."
+     }
+    ],
+    "cta": "Check availability for a Haifa wedding",
+    "wa": "Hi Ziv, we are getting married in Haifa and would like to check availability"
+   }
+  },
+  {
+   "slug": "wedding-photographer-north",
+   "type": "local",
+   "j": "private",
+   "cats": [
+    "weddings",
+    "couples"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צלם חתונות בצפון",
+    "title": "צלם חתונות בצפון | חתונות בגליל, בקריות ובחיפה | Studio Image",
+    "description": "צלם חתונות בצפון בסגנון טבעי וקולנועי: חתונות בגליל, בעמקים, בקריות ובחיפה. זיו טביב, מעל 15 שנות ניסיון. בדקו זמינות לתאריך שלכם.",
+    "h1": "צלם חתונות בצפון",
+    "kicker": "גליל · עמקים · חוף",
+    "intro": "חתונות בצפון מגיעות עם נוף, אוויר פתוח ואור מיוחד, וגם עם אתגרים: מרחקים, שינויי מזג אוויר ומקומות פתוחים. אנחנו מצלמים חתונות בצפון ומתכננים את היום מראש כדי שתוכלו פשוט ליהנות.",
+    "sections": [
+     {
+      "h": "חתונה בטבע או באולם",
+      "p": "בין אם החתונה במתחם פתוח בגליל או באולם בקריות, אנחנו מתאימים את הציוד ואת לוח הזמנים למקום: מתי לצלם את צילומי הזוגיות, איפה האור הכי יפה ואיך לא לפספס את הרגעים החשובים."
+     },
+     {
+      "h": "ליווי אישי מההתחלה",
+      "p": "מתחילים בשיחת היכרות, ממשיכים בתכנון יום הצילום, וממשיכים יחד גם אחרי האירוע: עריכה קולנועית, גלריה דיגיטלית ועיצוב אלבום לפי ההצעה שתבחרו."
+     },
+     {
+      "h": "אזורי שירות בצפון",
+      "p": "חיפה, הקריות, עכו, נהריה והסביבה, וגם אירועים ברחבי הצפון. ספרו לנו על המקום ונבדוק יחד."
+     }
+    ],
+    "cta": "בדיקת זמינות לחתונה בצפון",
+    "wa": "היי זיו, אנחנו מתחתנים בצפון ואשמח לבדוק זמינות"
+   },
+   "en": {
+    "nav": "Wedding photographer in the North",
+    "title": "Wedding Photographer in Northern Israel | Galilee, Krayot & Haifa | Studio Image",
+    "description": "Natural, cinematic wedding photography in Northern Israel: weddings in the Galilee, the valleys, the Krayot and Haifa. Ziv Taviv, 15+ years of experience.",
+    "h1": "Wedding Photographer in Northern Israel",
+    "kicker": "Galilee · Valleys · Coast",
+    "intro": "Weddings in the North come with views, open air and special light, and also with challenges: distances, changing weather and outdoor venues. We photograph weddings across the North and plan the day ahead so you can simply enjoy it.",
+    "sections": [
+     {
+      "h": "Outdoor venue or banquet hall",
+      "p": "Whether your wedding is at an open-air venue in the Galilee or a hall in the Krayot, we adapt our gear and timeline to the location: when to do couple photos, where the light is best, and how not to miss the important moments."
+     },
+     {
+      "h": "Personal care from the start",
+      "p": "We start with an intro call, plan the shoot day together, and continue after the event: cinematic editing, an online gallery and album design according to your quote."
+     },
+     {
+      "h": "Service area in the North",
+      "p": "Haifa, the Krayot, Acre, Nahariya and the surrounding area, as well as events across the North. Tell us about your venue and we will check together."
+     }
+    ],
+    "cta": "Check availability for a wedding in the North",
+    "wa": "Hi Ziv, we are getting married in the North and would like to check availability"
+   }
+  },
+  {
+   "slug": "event-photographer-krayot",
+   "type": "local",
+   "j": "private",
+   "cats": [
+    "mitzvah",
+    "brit",
+    "weddings"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צלם אירועים בקריות",
+    "title": "צלם אירועים בקריות | בר מצווה, ברית ואירועים משפחתיים | Studio Image",
+    "description": "צלם אירועים בקריות: בר ובת מצווה, ברית ובריתה, ימי הולדת ואירועים משפחתיים. סטודיו בקריית ביאליק, צילום טבעי וקולנועי.",
+    "h1": "צלם אירועים בקריות",
+    "kicker": "קריית ביאליק · מוצקין · ים · אתא",
+    "intro": "הסטודיו שלנו נמצא בקריית ביאליק, כך שאירועים בקריות הם ממש בבית. אנחנו מצלמים בר ובת מצווה, ברית ובריתה, ימי הולדת ואירועים משפחתיים, באולמות, בגנים ובבית.",
+    "sections": [
+     {
+      "h": "אירוע קטן או גדול",
+      "p": "מאירוע משפחתי אינטימי ועד אירוע גדול באולם, אנחנו מתאימים את אופי הצילום לאירוע: צילומי משפחה מסודרים כשצריך, ורגעים טבעיים לאורך כל הערב."
+     },
+     {
+      "h": "קרוב, זמין וגמיש",
+      "p": "בזכות הקרבה לסטודיו קל לתאם שיחת היכרות, להגיע לצלם בזמן ולהתאים את לוח הזמנים לאירוע שלכם."
+     },
+     {
+      "h": "איך מתחילים",
+      "p": "שלחו לנו את סוג האירוע, התאריך והמקום, ונחזור אליכם עם זמינות והצעה אישית."
+     }
+    ],
+    "cta": "בדיקת זמינות לאירוע בקריות",
+    "wa": "היי זיו, יש לנו אירוע בקריות ואשמח לבדוק זמינות"
+   },
+   "en": {
+    "nav": "Event photographer in the Krayot",
+    "title": "Event Photographer in the Krayot | Bar Mitzvahs, Brit & Family Events | Studio Image",
+    "description": "Event photography in the Krayot: bar and bat mitzvahs, brit ceremonies, birthdays and family events. Studio in Kiryat Bialik, natural and cinematic photography.",
+    "h1": "Event Photographer in the Krayot",
+    "kicker": "Kiryat Bialik · Motzkin · Yam · Ata",
+    "intro": "Our studio is in Kiryat Bialik, so events in the Krayot are right at home for us. We photograph bar and bat mitzvahs, brit ceremonies, birthdays and family celebrations, in halls, gardens and at home.",
+    "sections": [
+     {
+      "h": "Small or large events",
+      "p": "From an intimate family gathering to a large celebration in a hall, we adapt the photography to the event: organized family photos when needed, and natural moments throughout the evening."
+     },
+     {
+      "h": "Close, available and flexible",
+      "p": "Being close to the studio makes it easy to schedule an intro call, arrive on time and adapt the timeline to your event."
+     },
+     {
+      "h": "How to start",
+      "p": "Send us the type of event, the date and the place, and we will get back to you with availability and a personal quote."
+     }
+    ],
+    "cta": "Check availability for an event in the Krayot",
+    "wa": "Hi Ziv, we have an event in the Krayot and would like to check availability"
+   }
+  },
+  {
+   "slug": "bat-mitzvah-photographer-north",
+   "type": "local",
+   "j": "private",
+   "cats": [
+    "mitzvah"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צלם בת מצווה בצפון",
+    "title": "צלם בת מצווה ובר מצווה בצפון | צילומי חוץ ואירוע | Studio Image",
+    "description": "צילומי בת מצווה ובר מצווה בצפון: צילומי חוץ לפני האירוע, צילום האירוע עצמו ועליה לתורה. צילום טבעי שמרגיש כמו מגזין. חיפה, הקריות והצפון.",
+    "h1": "צלם בת מצווה בצפון",
+    "kicker": "בר ובת מצווה",
+    "intro": "בת מצווה היא רגע של התבגרות, וצילום טוב צריך להראות את האישיות של מי שחוגגת. אנחנו מצלמים צילומי חוץ לפני האירוע, את האירוע עצמו ועליה לתורה, בסגנון טבעי וצבעוני.",
+    "sections": [
+     {
+      "h": "צילומי חוץ שנראים כמו מגזין",
+      "p": "מתאמים מראש מקום, שעה ותלבושות, ומכוונים בעדינות כדי שגם מי שמתביישת מול המצלמה תרגיש בנוח. אפשר לצלם בגנים, בחוף, בעיר או בסטודיו."
+     },
+     {
+      "h": "האירוע עצמו",
+      "p": "מהכניסה לאולם ועד הרחבה: המשפחה, החברות, ההדלקה והרגעים המרגשים. התמונות עוברות עריכה וצביעה ומגיעות בגלריה ובאלבום לפי ההצעה."
+     },
+     {
+      "h": "בר מצווה ועליה לתורה",
+      "p": "מצלמים גם בר מצווה, הנחת תפילין ועליה לתורה, בבית הכנסת, בתיאום מראש."
+     }
+    ],
+    "cta": "בדיקת זמינות לבת מצווה",
+    "wa": "היי זיו, אשמח לשמוע על צילומי בת מצווה"
+   },
+   "en": {
+    "nav": "Bat Mitzvah photographer in the North",
+    "title": "Bat & Bar Mitzvah Photographer in Northern Israel | Studio Image",
+    "description": "Bat and bar mitzvah photography in Northern Israel: outdoor sessions before the event, event coverage and Torah reading ceremonies. Haifa, the Krayot and the North.",
+    "h1": "Bat Mitzvah Photographer in Northern Israel",
+    "kicker": "Bar & Bat Mitzvah",
+    "intro": "A bat mitzvah marks growing up, and good photography should show the personality of the girl celebrating. We photograph outdoor sessions before the event, the celebration itself and Torah reading ceremonies, in a natural, colorful style.",
+    "sections": [
+     {
+      "h": "Outdoor sessions that look like a magazine",
+      "p": "We plan the location, time and outfits in advance and guide gently, so even someone shy in front of the camera feels at ease. We can shoot in gardens, at the beach, in the city or in the studio."
+     },
+     {
+      "h": "The celebration",
+      "p": "From the entrance to the dance floor: family, friends, the candle lighting and the emotional moments. Photos are edited and color graded and delivered in a gallery and album according to your quote."
+     },
+     {
+      "h": "Bar mitzvah and Torah reading",
+      "p": "We also photograph bar mitzvahs, tefillin ceremonies and Torah readings, at the synagogue, by prior arrangement."
+     }
+    ],
+    "cta": "Check availability for a bat mitzvah",
+    "wa": "Hi Ziv, I would like to hear about bat mitzvah photography"
+   }
+  },
+  {
+   "slug": "brit-photographer-haifa",
+   "type": "local",
+   "j": "private",
+   "cats": [
+    "brit"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צלם לברית בחיפה",
+    "title": "צלם לברית ובריתה בחיפה ובקריות | Studio Image",
+    "description": "צילום ברית ובריתה בחיפה ובקריות: צילום רגיש ודיסקרטי של הטקס, המשפחה והרגעים הקטנים. סטודיו בקריית ביאליק.",
+    "h1": "צלם לברית ובריתה בחיפה",
+    "kicker": "ברית ובריתה",
+    "intro": "ברית ובריתה הם אירועים קצרים ומרגשים, עם הרבה משפחה ומעט זמן. אנחנו מצלמים את הטקס ואת הרגעים סביבו ברגישות ובדיסקרטיות, בלי להפריע להורים ולתינוק.",
+    "sections": [
+     {
+      "h": "רגישות בטקס",
+      "p": "אנחנו מתאמים מראש עם ההורים מה חשוב לצלם ומה לא, ומצלמים בשקט ובמרחק מכבד, כדי שהרגעים יישמרו בלי להפריע."
+     },
+     {
+      "h": "המשפחה כולה",
+      "p": "סבא וסבתא, האחים והחברים: מקפידים על צילומי משפחה מסודרים לצד רגעים טבעיים לאורך האירוע."
+     },
+     {
+      "h": "בחיפה, בקריות ובסביבה",
+      "p": "בבית הכנסת, באולם, במסעדה או בבית. ספרו לנו מתי ואיפה, ונחזור אליכם עם זמינות."
+     }
+    ],
+    "cta": "בדיקת זמינות לברית או בריתה",
+    "wa": "היי זיו, אשמח לבדוק זמינות לצילום ברית/בריתה"
+   },
+   "en": {
+    "nav": "Brit photographer in Haifa",
+    "title": "Brit & Naming Ceremony Photographer in Haifa & the Krayot | Studio Image",
+    "description": "Brit and naming ceremony photography in Haifa and the Krayot: sensitive, discreet coverage of the ceremony, the family and the small moments.",
+    "h1": "Brit & Naming Ceremony Photographer in Haifa",
+    "kicker": "Brit & Naming Ceremonies",
+    "intro": "A brit or naming ceremony is short and emotional, with lots of family and little time. We photograph the ceremony and the moments around it with sensitivity and discretion, without disturbing the parents or the baby.",
+    "sections": [
+     {
+      "h": "Sensitivity during the ceremony",
+      "p": "We agree with the parents in advance on what to photograph and what not to, and we shoot quietly from a respectful distance."
+     },
+     {
+      "h": "The whole family",
+      "p": "Grandparents, siblings and friends: organized family photos alongside natural moments throughout the event."
+     },
+     {
+      "h": "In Haifa, the Krayot and nearby",
+      "p": "At the synagogue, a hall, a restaurant or at home. Tell us when and where, and we will get back to you with availability."
+     }
+    ],
+    "cta": "Check availability for a brit or naming ceremony",
+    "wa": "Hi Ziv, I would like to check availability for a brit / naming ceremony"
+   }
+  },
+  {
+   "slug": "business-portraits-haifa",
+   "type": "local",
+   "j": "business",
+   "cats": [
+    "portrait"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צילום תדמית לעסקים בחיפה",
+    "title": "צילום תדמית לעסקים בחיפה | פורטרט לבעלי עסקים וצוותים | Studio Image",
+    "description": "צילומי תדמית לעסקים בחיפה ובקריות: פורטרטים לבעלי עסקים, צוותים ונותני שירות, לאתר, ללינקדאין ולרשתות. בסטודיו או אצלכם בעסק.",
+    "h1": "צילום תדמית לעסקים בחיפה",
+    "kicker": "פורטרט ומיתוג אישי",
+    "intro": "תמונת תדמית טובה היא הרושם הראשון של העסק שלכם באתר, בלינקדאין וברשתות. אנחנו מצלמים פורטרטים לבעלי עסקים, לצוותים ולנותני שירות, בסטודיו או במקום העבודה.",
+    "sections": [
+     {
+      "h": "תדמית שמרגישה כמוכם",
+      "p": "מתחילים בשיחה קצרה על העסק ועל הקהל, ובוחרים יחד סגנון: נקי ומקצועי, חם ואישי או דרמטי ואמנותי. אנחנו מכוונים בעדינות כדי שתיראו טבעיים."
+     },
+     {
+      "h": "לאתר, ללינקדאין ולרשתות",
+      "p": "מקבלים תמונות ערוכות בפורמטים שמתאימים לשימוש: תמונות פרופיל, תמונות לאתר ותמונות לפוסטים."
+     },
+     {
+      "h": "בחיפה ובקריות",
+      "p": "הסטודיו בקריית ביאליק, ואפשר גם לצלם אצלכם בעסק בחיפה ובסביבה."
+     }
+    ],
+    "cta": "לתיאום צילומי תדמית",
+    "wa": "היי זיו, אשמח לשמוע על צילומי תדמית לעסק"
+   },
+   "en": {
+    "nav": "Business portraits in Haifa",
+    "title": "Business Portrait Photography in Haifa | Headshots for Owners & Teams | Studio Image",
+    "description": "Business portrait photography in Haifa and the Krayot: portraits for business owners, teams and professionals, for your website, LinkedIn and social media.",
+    "h1": "Business Portrait Photography in Haifa",
+    "kicker": "Portraits & personal branding",
+    "intro": "A good portrait is the first impression of your business on your website, LinkedIn and social media. We photograph business owners, teams and professionals, in the studio or at your workplace.",
+    "sections": [
+     {
+      "h": "Portraits that feel like you",
+      "p": "We start with a short conversation about your business and audience, then choose a style together: clean and professional, warm and personal, or dramatic and artistic. We guide gently so you look natural."
+     },
+     {
+      "h": "For your website, LinkedIn and social media",
+      "p": "You receive edited photos in formats that fit how you will use them: profile photos, website images and images for posts."
+     },
+     {
+      "h": "In Haifa and the Krayot",
+      "p": "Our studio is in Kiryat Bialik, and we can also shoot at your business in Haifa and the surrounding area."
+     }
+    ],
+    "cta": "Book a portrait session",
+    "wa": "Hi Ziv, I would like to hear about business portrait photography"
+   }
+  },
+  {
+   "slug": "social-media-content-north",
+   "type": "local",
+   "j": "business",
+   "cats": [
+    "social",
+    "food",
+    "product"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צילום סושיאל לעסקים בצפון",
+    "title": "צילום סושיאל לעסקים בצפון | רילס, טיקטוק וריטיינר חודשי | Studio Image",
+    "description": "צילום והפקת תוכן לרשתות חברתיות לעסקים בצפון: רילס וטיקטוק ערוכים, צילומי מנות ומוצרים וריטיינר תוכן חודשי. חיפה, הקריות, עכו ונהריה.",
+    "h1": "צילום סושיאל לעסקים בצפון",
+    "kicker": "רילס · טיקטוק · אינסטגרם",
+    "intro": "ברשתות החברתיות יש לעסק שלכם שנייה אחת לתפוס תשומת לב. אנחנו מצלמים ועורכים תוכן אנכי לרילס ולטיקטוק, עם קצב, כתוביות ומוזיקה, לצד צילומי סטילס שמראים את העסק במיטבו.",
+    "sections": [
+     {
+      "h": "תוכן שבנוי לרשתות",
+      "p": "מצלמים מראש לפורמט אנכי, חושבים על ההוק של השניות הראשונות, ועורכים לפי הקצב של כל פלטפורמה. מתאים למסעדות, לבתי קפה, לחנויות ולעסקים קטנים."
+     },
+     {
+      "h": "ריטיינר חודשי",
+      "p": "לעסקים שרוצים נוכחות קבועה, אפשר לבנות ריטיינר חודשי: ימי צילום קבועים וחבילת תוכן חודשית בהיקף שמתאים לעסק."
+     },
+     {
+      "h": "בכל הצפון",
+      "p": "חיפה, הקריות, עכו, נהריה והסביבה. אנחנו מגיעים לצלם אצלכם בעסק."
+     }
+    ],
+    "cta": "לשיחה על תוכן לעסק",
+    "wa": "היי זיו, אשמח לשמוע על תוכן סושיאל לעסק שלי"
+   },
+   "en": {
+    "nav": "Social media content in the North",
+    "title": "Social Media Content Production for Businesses in Northern Israel | Studio Image",
+    "description": "Social media content production for businesses in Northern Israel: edited Reels and TikToks, food and product photography, and monthly content retainers. Haifa, the Krayot, Acre and Nahariya.",
+    "h1": "Social Media Content Production in Northern Israel",
+    "kicker": "Reels · TikTok · Instagram",
+    "intro": "On social media your business has one second to catch attention. We shoot and edit vertical content for Reels and TikTok with rhythm, captions and music, alongside stills that show your business at its best.",
+    "sections": [
+     {
+      "h": "Content built for social",
+      "p": "We shoot for vertical formats from the start, think about the hook in the first seconds, and edit to each platform's pace. Ideal for restaurants, cafés, shops and small businesses."
+     },
+     {
+      "h": "Monthly retainer",
+      "p": "For businesses that want a steady presence, we can set up a monthly retainer: regular shoot days and a monthly content package scaled to your needs."
+     },
+     {
+      "h": "Across the North",
+      "p": "Haifa, the Krayot, Acre, Nahariya and the surrounding area. We come to shoot at your business."
+     }
+    ],
+    "cta": "Talk to us about content for your business",
+    "wa": "Hi Ziv, I would like to hear about social media content for my business"
+   }
+  },
+  {
+   "slug": "product-photography-haifa",
+   "type": "local",
+   "j": "business",
+   "cats": [
+    "product",
+    "food"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צילום מוצרים בחיפה",
+    "title": "צילום מוצרים בחיפה | צילום לחנויות אונליין ולרשתות | Studio Image",
+    "description": "צילום מוצרים בחיפה ובקריות לחנויות אונליין, לקטלוגים ולרשתות חברתיות: רקע נקי, תאורה מדויקת וצילומי אווירה. סטודיו בקריית ביאליק.",
+    "h1": "צילום מוצרים בחיפה",
+    "kicker": "מוצרים · קטלוג · אונליין",
+    "intro": "בחנות אונליין, התמונה היא המוצר. אנחנו מצלמים מוצרים לחנויות, לקטלוגים ולרשתות החברתיות, עם תאורה מדויקת שמראה חומרים, צבעים ופרטים כמו שהם.",
+    "sections": [
+     {
+      "h": "רקע נקי וצילומי אווירה",
+      "p": "צילומי מוצר על רקע נקי לחנות ולמרקטפלייס, לצד צילומי אווירה ושימוש שמספרים את הסיפור של המותג ומתאימים לרשתות."
+     },
+     {
+      "h": "תאורה וצבע מדויקים",
+      "p": "זכוכית, מתכת, טקסטיל ותכשיטים דורשים תאורה שונה. אנחנו מתאימים את התאורה לכל מוצר ומקפידים על צבע נאמן למקור."
+     },
+     {
+      "h": "בסטודיו בקריית ביאליק",
+      "p": "מביאים את המוצרים לסטודיו, או שאנחנו מגיעים אליכם לחיפה והסביבה."
+     }
+    ],
+    "cta": "לקבלת הצעה לצילום מוצרים",
+    "wa": "היי זיו, אשמח לקבל הצעה לצילום מוצרים"
+   },
+   "en": {
+    "nav": "Product photography in Haifa",
+    "title": "Product Photography in Haifa | For Online Stores & Social Media | Studio Image",
+    "description": "Product photography in Haifa and the Krayot for online stores, catalogs and social media: clean backgrounds, precise lighting and lifestyle images. Studio in Kiryat Bialik.",
+    "h1": "Product Photography in Haifa",
+    "kicker": "Products · Catalog · E-commerce",
+    "intro": "In an online store, the photo is the product. We photograph products for stores, catalogs and social media, with precise lighting that shows materials, colors and details as they really are.",
+    "sections": [
+     {
+      "h": "Clean backgrounds and lifestyle images",
+      "p": "Clean-background product shots for your store and marketplaces, alongside lifestyle and in-use images that tell your brand's story and work on social media."
+     },
+     {
+      "h": "Accurate light and color",
+      "p": "Glass, metal, fabric and jewelry each need different lighting. We adapt the light to every product and keep colors true to the original."
+     },
+     {
+      "h": "At our Kiryat Bialik studio",
+      "p": "Bring your products to the studio, or we come to you in Haifa and the surrounding area."
+     }
+    ],
+    "cta": "Get a quote for product photography",
+    "wa": "Hi Ziv, I would like a quote for product photography"
+   }
+  },
+  {
+   "slug": "photographer-kiryat-bialik",
+   "type": "local",
+   "j": "private",
+   "cats": [
+    "weddings",
+    "mitzvah",
+    "brit",
+    "portrait",
+    "product"
+   ],
+   "footer": true,
+   "he": {
+    "nav": "צלם בקריית ביאליק",
+    "title": "צלם בקריית ביאליק | סטודיו לצילום חתונות, אירועים ועסקים | Studio Image",
+    "description": "סטודיו לצילום בקריית ביאליק: צילום חתונות, בר ובת מצווה, ברית ובריתה, צילומי תדמית, צילום מוצרים ותוכן לעסקים. זיו טביב, דור שני לצילום.",
+    "h1": "צלם בקריית ביאליק",
+    "kicker": "הסטודיו שלנו",
+    "intro": "Studio Image Photography נמצא בקריית ביאליק. מכאן אנחנו יוצאים לצלם חתונות ואירועים בכל הצפון, ובסטודיו אנחנו מצלמים צילומי תדמית, מוצרים ותוכן לעסקים.",
+    "sections": [
+     {
+      "h": "צלם מקומי, מכיר את האזור",
+      "p": "בתור צלם מהקריות אנחנו מכירים את האולמות, הגנים והמקומות היפים באזור, וקל לתאם איתנו פגישה בסטודיו או שיחת היכרות."
+     },
+     {
+      "h": "מגוון שירותים במקום אחד",
+      "p": "חתונות, בר ובת מצווה, ברית ובריתה ואירועים משפחתיים, לצד צילומי תדמית, צילום מוצרים ותוכן לרשתות לעסקים מקומיים."
+     },
+     {
+      "h": "בואו נכיר",
+      "p": "שלחו לנו מה תרצו לצלם, ונחזור אליכם עם זמינות והצעה אישית."
+     }
+    ],
+    "cta": "דברו איתנו",
+    "wa": "היי זיו, הגעתי מהאתר ואשמח לשמוע פרטים"
+   },
+   "en": {
+    "nav": "Photographer in Kiryat Bialik",
+    "title": "Photographer in Kiryat Bialik | Wedding, Event & Business Photography Studio | Studio Image",
+    "description": "Photography studio in Kiryat Bialik: weddings, bar and bat mitzvahs, brit ceremonies, business portraits, product photography and business content. Ziv Taviv, second-generation photographer.",
+    "h1": "Photographer in Kiryat Bialik",
+    "kicker": "Our studio",
+    "intro": "Studio Image Photography is based in Kiryat Bialik. From here we head out to photograph weddings and events across the North, and in the studio we shoot portraits, products and content for businesses.",
+    "sections": [
+     {
+      "h": "A local photographer who knows the area",
+      "p": "As photographers from the Krayot, we know the venues, gardens and beautiful spots in the area, and it is easy to schedule a studio meeting or an intro call."
+     },
+     {
+      "h": "Many services in one place",
+      "p": "Weddings, bar and bat mitzvahs, brit ceremonies and family events, alongside business portraits, product photography and social media content for local businesses."
+     },
+     {
+      "h": "Let's meet",
+      "p": "Tell us what you would like to photograph, and we will get back to you with availability and a personal quote."
+     }
+    ],
+    "cta": "Talk to us",
+    "wa": "Hi Ziv, I found you on the website and would like more details"
+   }
+  }
+ ],
+ "legal": {
+  "accessibility": {
+   "updated": "2026-12-14",
+   "note": "נוסח בסיסי לעריכה. מומלץ לבדוק מול יועץ נגישות ולעדכן את פרטי נגישות הסטודיו הפיזי.",
+   "he": {
+    "title": "הצהרת נגישות",
+    "description": "הצהרת הנגישות של אתר Studio Image Photography: התאמות הנגישות באתר, מגבלות ידועות ופרטי יצירת קשר בנושא נגישות.",
+    "sections": [
+     {
+      "h": "מחויבות לנגישות",
+      "p": "אנחנו ב-Studio Image Photography רוצים שכל אחד ואחת יוכלו לגלוש באתר בנוחות, לצפות בעבודות וליצור איתנו קשר. האתר נבנה בהתאם להנחיות WCAG 2.2 ברמה AA ובהתחשב בתקן הישראלי 5568, ככל שהדבר אפשרי."
+     },
+     {
+      "h": "מה עשינו באתר",
+      "p": "קישור לדילוג לתוכן הראשי; ניווט מלא במקלדת עם סימון פוקוס ברור; תפריט, שאלות נפוצות וגלריה שנגישים לקוראי מסך; טקסט חלופי לתמונות; ניגודיות צבעים מותאמת; כיבוד הגדרת הפחתת תנועה במכשיר; טופס עם תוויות, הודעות שגיאה ברורות ושדות חובה מסומנים; תמיכה בעברית ובאנגלית; התאמה לטלפונים, טאבלטים ומחשבים."
+     },
+     {
+      "h": "מגבלות ידועות",
+      "p": "ייתכן שחלק מהתכנים, כמו סרטונים מוטמעים משירותים חיצוניים (YouTube או Vimeo), אינם נגישים במלואם. אנחנו ממשיכים לבדוק ולשפר את האתר."
+     },
+     {
+      "h": "נגישות הסטודיו",
+      "p": "לפרטים על נגישות הסטודיו בקריית ביאליק ועל התאמות ביום הצילום, צרו איתנו קשר ונשמח לעזור."
+     },
+     {
+      "h": "נתקלתם בבעיה?",
+      "p": "אם נתקלתם בקושי בגלישה באתר, נשמח לשמוע ולתקן. פנו לזיו טביב בטלפון 050-7888160, בוואטסאפ או במייל studioimage1983@gmail.com. נשתדל לחזור אליכם בהקדם."
+     }
+    ]
+   },
+   "en": {
+    "title": "Accessibility Statement",
+    "description": "The accessibility statement of the Studio Image Photography website: accessibility features, known limitations and how to contact us about accessibility.",
+    "sections": [
+     {
+      "h": "Our commitment",
+      "p": "At Studio Image Photography we want everyone to be able to browse the site comfortably, view our work and contact us. The site was built to follow WCAG 2.2 level AA and the Israeli Standard IS 5568 as far as possible."
+     },
+     {
+      "h": "What we have done",
+      "p": "A skip-to-content link; full keyboard navigation with clear focus indicators; a menu, FAQ and gallery accessible to screen readers; alternative text for images; adjusted color contrast; respect for the reduced-motion setting on your device; a form with labels, clear error messages and marked required fields; Hebrew and English support; layouts adapted to phones, tablets and computers."
+     },
+     {
+      "h": "Known limitations",
+      "p": "Some content, such as videos embedded from external services (YouTube or Vimeo), may not be fully accessible. We continue to review and improve the site."
+     },
+     {
+      "h": "Studio accessibility",
+      "p": "For details about the accessibility of our studio in Kiryat Bialik and adjustments on the shoot day, contact us and we will be happy to help."
+     },
+     {
+      "h": "Found a problem?",
+      "p": "If you had difficulty using the site, we would like to hear about it and fix it. Contact Ziv Taviv at 050-7888160, on WhatsApp or by email at studioimage1983@gmail.com. We will try to get back to you as soon as possible."
+     }
+    ]
+   }
+  },
+  "privacy": {
+   "updated": "2026-12-14",
+   "note": "נוסח בסיסי לעריכה. מומלץ לבדוק מול עורך דין, במיוחד לפני הפעלת Google Analytics או Meta Pixel.",
+   "he": {
+    "title": "מדיניות פרטיות",
+    "description": "מדיניות הפרטיות של אתר Studio Image Photography: איזה מידע נאסף, איך משתמשים בו ואילו שירותים חיצוניים פועלים באתר.",
+    "sections": [
+     {
+      "h": "כללי",
+      "p": "האתר מופעל על ידי זיו טביב, Studio Image Photography, קריית ביאליק. אנחנו מכבדים את פרטיותכם ואוספים רק את המידע הדרוש כדי לחזור אליכם."
+     },
+     {
+      "h": "טופס הפנייה",
+      "p": "הטופס באתר לא שומר את הפרטים שלכם בשרת. הפרטים שתמלאו משמשים רק כדי להכין הודעה בוואטסאפ או במייל, והיא נשלחת רק אחרי שתלחצו על שליחה באפליקציה. מרגע השליחה, ההודעה כפופה גם לתנאים של WhatsApp או של ספק המייל."
+     },
+     {
+      "h": "איך משתמשים במידע",
+      "p": "אנחנו משתמשים בפרטים שתשלחו רק כדי לחזור אליכם, לתאם צילום ולשלוח הצעה. איננו מוכרים מידע אישי ואיננו מעבירים אותו לצד שלישי לצורכי שיווק."
+     },
+     {
+      "h": "אחסון מקומי ועוגיות",
+      "p": "האתר שומר במכשיר שלכם רק העדפות בסיסיות, כמו השפה ובחירת ההסכמה לסטטיסטיקה. כלי מדידה כמו Google Analytics או Meta Pixel יופעלו רק אם הוגדרו באתר ורק אחרי שתאשרו זאת בהודעת ההסכמה."
+     },
+     {
+      "h": "שירותים חיצוניים",
+      "p": "האתר מאוחסן ב-GitHub Pages, הגופנים נטענים מ-Google Fonts, וסרטונים עשויים להיטען מ-YouTube או מ-Vimeo רק כשתלחצו על הפעלה. לשירותים אלה מדיניות פרטיות משלהם, והם עשויים לקבל נתונים טכניים כמו כתובת IP."
+     },
+     {
+      "h": "הזכויות שלכם",
+      "p": "אפשר לבקש לעיין במידע ששלחתם אלינו, לתקן אותו או למחוק אותו. פנו אלינו בטלפון 050-7888160 או במייל studioimage1983@gmail.com."
+     }
+    ]
+   },
+   "en": {
+    "title": "Privacy Policy",
+    "description": "The privacy policy of the Studio Image Photography website: what information is collected, how it is used and which external services run on the site.",
+    "sections": [
+     {
+      "h": "General",
+      "p": "This site is operated by Ziv Taviv, Studio Image Photography, Kiryat Bialik, Israel. We respect your privacy and collect only the information needed to get back to you."
+     },
+     {
+      "h": "The inquiry form",
+      "p": "The form on this site does not store your details on a server. The details you enter are only used to prepare a WhatsApp or email message, which is sent only after you press send in the app. Once sent, the message is also subject to the terms of WhatsApp or your email provider."
+     },
+     {
+      "h": "How we use information",
+      "p": "We use the details you send only to get back to you, schedule a shoot and send a quote. We do not sell personal information or share it with third parties for marketing."
+     },
+     {
+      "h": "Local storage and cookies",
+      "p": "The site stores only basic preferences on your device, such as your language and your analytics consent choice. Measurement tools such as Google Analytics or Meta Pixel run only if they have been configured on the site and only after you agree in the consent notice."
+     },
+     {
+      "h": "External services",
+      "p": "The site is hosted on GitHub Pages, fonts load from Google Fonts, and videos may load from YouTube or Vimeo only when you press play. These services have their own privacy policies and may receive technical data such as your IP address."
+     },
+     {
+      "h": "Your rights",
+      "p": "You can ask to review, correct or delete information you sent us. Contact us at 050-7888160 or studioimage1983@gmail.com."
+     }
+    ]
+   }
+  }
+ },
+ "seo": {
+  "siteUrl": "https://thebrand83-beep.github.io/studio-image-photography/",
+  "ogImage": "assets/img/og-image.jpg"
+ },
+ "analytics": {
+  "ga4": "",
+  "pixel": "",
+  "consent": true
  }
 }

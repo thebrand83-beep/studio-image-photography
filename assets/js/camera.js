@@ -21,7 +21,7 @@ function mix(a,b,u){return 'rgb('+[0,1,2].map(function(i){return Math.round(lerp
  * context (app switch, Home Screen relaunch, phone call) is resumed on the next tap. */
 var AUD_BASE='assets/audio/',NAMES=['af-beep','shutter','zoom-tick'];
 var IOS=/iP(hone|ad|od)/.test(navigator.platform||'')||(/Mac/.test(navigator.platform||'')&&navigator.maxTouchPoints>1)||/iPhone|iPad|iPod/.test(navigator.userAgent);
-var audio={on:true,ctx:null,buf:{},pool:{},htmlOk:false,ctxOk:false,listeners:[]};
+var audio={on:false,ctx:null,buf:{},pool:{},htmlOk:false,ctxOk:false,listeners:[]};
 var LOG=window.__sipAudioLog=window.__sipAudioLog||[];
 try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch(e){}
 function ext(){var t=document.createElement('audio');return t.canPlayType&&t.canPlayType('audio/mpeg')?'.mp3':'.wav';}
@@ -59,28 +59,29 @@ function init(root,opts){
   S={root:root,alive:true};
   var stage=root.querySelector('.cam-stage'),cv=root.querySelector('canvas'),ctx=cv.getContext('2d');
   var q=function(s){return root.querySelector(s);};
-  var co={body:q('.co-body'),lens:q('.co-lens'),zoom:q('.co-zoom')},intro=q('.cam-intro'),p1=q('.p1'),p2=q('.p2'),evf=q('.evf'),scr=q('.evf-screen'),af=q('.af'),sh=q('.shutter'),cnt=q('.cnt'),mmEl=q('.co-zoom .mm'),zc=q('.co-zoom .zc'),fly=q('.fly'),snd=q('.snd');
+  var skip=q('.cam-skip'),target=opts.target||'#cam-land .mf-shot';var co={body:q('.co-body'),lens:q('.co-lens'),zoom:q('.co-zoom')},intro=q('.cam-intro'),p1=q('.p1'),p2=q('.p2'),evf=q('.evf'),scr=q('.evf-screen'),af=q('.af'),sh=q('.shutter'),cnt=q('.cnt'),mmEl=q('.co-zoom .mm'),zc=q('.co-zoom .zc'),fly=q('.fly'),snd=q('.snd');
   var zoomTxt=(window.SIP_ZOOM||null);
   var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var meta=null,imgs=[],ok=[],R=1,W=0,H=0,top=0,len=1,started=false,prevP=null,count=1248;
   var cream=hex(getComputedStyle(document.documentElement).getPropertyValue('--cream').trim()||'#f7f3ec');
   var SL={he:['הפעל סאונד','סאונד פעיל','סאונד כבוי'],en:['Tap for Sound','Sound On','Sound Off']};
   var sndL=snd.querySelector('.snd-l');
-  function sndUI(){var L=(document.documentElement.lang||'he').slice(0,2)==='en'?'en':'he',st=!audio.on?2:(unlocked()?1:0);
-    if(sndL)sndL.textContent=SL[L][st];snd.setAttribute('aria-pressed',audio.on&&st===1?'true':'false');snd.dataset.state=['locked','on','off'][st];}
+  function sndUI(){var L=(document.documentElement.lang||'he').slice(0,2)==='en'?'en':'he',st=!audio.on?0:(unlocked()?1:0);
+    if(sndL)sndL.textContent=SL[L][st];snd.setAttribute('aria-pressed',audio.on?'true':'false');snd.dataset.state=audio.on?(st===1?'on':'locked'):'off';}
   audio.listeners=[sndUI];sndUI();
-  snd.onclick=function(){var was=unlocked()&&(Date.now()-unlockAt>1200);gesture();if(!audio.on||!was){audio.on=true;}else{audio.on=false;}sndUI();if(audio.on)setTimeout(click,30);};
+  snd.onclick=function(){gesture();audio.on=!audio.on;sndUI();if(audio.on)setTimeout(click,60);};
+  if(skip)skip.onclick=function(e){e.preventDefault();var t=document.getElementById('cam-land')||root.nextElementSibling;if(t){var y=t.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hdr'))||70);scrollTo({top:y,behavior:reduced?'auto':'smooth'});setTimeout(function(){try{t.setAttribute('tabindex','-1');t.focus({preventScroll:true});}catch(_){}} ,reduced?0:700);}};
   fly.src=opts.evf;if(opts.evfPos)fly.style.objectPosition=opts.evfPos;
   function portrait(){return innerWidth/innerHeight<.9;}
   function size(){
     if(reduced){root.classList.add('static');}
-    else root.style.height=((portrait()?3.6:4.4)*innerHeight+innerHeight)+'px';
+    else root.style.height=((portrait()?1.6:2.0)*innerHeight+innerHeight)+'px'; /* v11: scroll distance cut ~55% (was 3.6/4.4) */
     R=Math.min(devicePixelRatio||1,2);W=stage.clientWidth;H=stage.clientHeight;cv.width=Math.round(W*R);cv.height=Math.round(H*R);
     var r=root.getBoundingClientRect();top=r.top+scrollY;len=Math.max(1,root.offsetHeight-H);
   }
   function load(){
     if(started||!meta)return;started=true;
-    var n=meta.n,order=[],seen={};[12,6,3,1].forEach(function(st){for(var i=0;i<n;i+=st)if(!seen[i]){seen[i]=1;order.push(i);}});
+    var n=meta.n,order=[],seen={};var lite=innerWidth<820||(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||'')));[12,6,3,lite?2:1].forEach(function(st){for(var i=0;i<n;i+=st)if(!seen[i]){seen[i]=1;order.push(i);}}); /* v11: light mobile version loads every 2nd frame */
     var act=0,pos=0;
     function next(){while(act<6&&pos<order.length){(function(i){var im=new Image();act++;im.decoding='async';im.onload=function(){ok[i]=true;act--;if(S.alive){draw(true);next();}};im.onerror=function(){act--;next();};im.src=BASE+'d/'+String(i).padStart(3,'0')+'.webp';imgs[i]=im;})(order[pos++]);}}
     next();
@@ -100,7 +101,7 @@ function init(root,opts){
   function draw(force){
     if(!meta||!S.alive)return;
     var vh=innerHeight,rr=root.getBoundingClientRect();top=rr.top+scrollY;len=Math.max(1,rr.height-H);var raw=-rr.top/len,p=clamp(raw,0,1);
-    if(!force&&(raw<-1.5||raw>1.8)){fly.style.display='none';scr.style.visibility='';var cc=document.querySelector('#pf a:not(.hide) .ph');if(cc)cc.style.visibility='';return;}
+    if(!force&&(raw<-1.5||raw>1.8)){fly.style.display='none';scr.style.visibility='';var cc=document.querySelector(target);if(cc)cc.style.visibility='';return;}
     var t=reduced?0:clamp(p/FR_END,0,1);
     var fi=Math.round(t*(meta.n-1)),f=meta.f[fi]||meta.f[0];
     // background: cream -> black through a flare
@@ -146,7 +147,7 @@ function init(root,opts){
     }else if(prevP===null&&p>=.785){S.didBeep=true;S.didClick=true;}
     prevP=p;
     // fly into portfolio
-    var card=document.querySelector('#pf a:not(.hide) .ph');
+    var card=document.querySelector(target);
     if(card&&raw>=.9){var rc=card.getBoundingClientRect(),u=clamp((vh-rc.top)/(vh*.7),0,1);
       if(u>0&&u<1&&p>=.8){var rs=scr.getBoundingClientRect();var e=sm(u);fly.style.display='block';
         var x=lerp(rs.left,rc.left,e),y=lerp(rs.top,rc.top,e),w=lerp(rs.width,rc.width,e),h=lerp(rs.height,rc.height,e);

@@ -123,6 +123,96 @@ publish:function(){return card('חיבור ל-GitHub','<div class="help"><b>הג
   +card('פרסום','<p style="color:var(--mut)">"שמור ופרסם לאתר" מעלה תמונות חדשות לתיקייה <code>assets/portfolio/</code> ושומר את <code>data/site-content.json</code>. האתר מתעדכן אחרי כדקה–שתיים.</p><button class="pri" id="publish2">🚀 שמור ופרסם לאתר</button> <a class="b" target="_blank" rel="noopener" href="https://'+esc(gh.owner)+'.github.io/'+esc(gh.repo)+'/">פתיחת האתר החי</a><div class="log" id="log"></div>')
   +card('גיבוי ושחזור','<div style="display:flex;gap:10px;flex-wrap:wrap"><button id="exp">⬇ ייצוא JSON</button><label class="b">⬆ ייבוא JSON<input type="file" accept="application/json" id="imp" hidden></label><button id="revert">ביטול טיוטה (חזרה לגרסה שבאתר)</button><button class="dng" id="reset">איפוס לברירת המחדל</button></div>');}
 };
+
+/* ================= v11 admin additions ================= */
+function DF(){return (window.SIP&&window.SIP.defaults)||{DEF:{he:{},en:{}},BK_HE:{},BK_EN:{},BK_DEF:{types:[],biz:[]},CATS:[]};}
+function dget(o,path){return String(path).split('.').reduce(function(a,k){return a==null?a:a[k];},o);}
+function text(p,label,opt){opt=opt||{};var id='f'+Math.random().toString(36).slice(2);var v=get(p);var tag=opt.area?'textarea':'input';
+  setTimeout(function(){var el=document.getElementById(id);if(el)el.addEventListener('input',function(){set(p,opt.lines?el.value.split('\n').map(function(s){return s.trim();}).filter(Boolean):el.value);});});
+  var val=opt.lines?(v||[]).join('\n'):(v==null?'':v);
+  return '<label class="f'+(opt.cls?' '+opt.cls:'')+'"><span>'+esc(label)+'</span><'+tag+' id="'+id+'"'+(tag==='input'?' value="'+esc(val)+'"':'')+(opt.ph?' placeholder="'+esc(opt.ph)+'"':'')+(opt.type?' type="'+opt.type+'"':'')+(opt.ltr?' dir="ltr"':'')+(opt.rows?' rows="'+opt.rows+'"':'')+'>'+(tag==='textarea'?esc(val)+'</textarea>':'')+'</label>';}
+function phOf(l,base,key){var d=DF();var v=base==='booking'?(l==='he'?d.BK_HE:d.BK_EN)[key]:dget(d.DEF[l]||{},base+'.'+key);return typeof v==='string'?v:'';}
+function bi(base,key,label,opt){opt=opt||{};return '<div class="bi"><div class="he">'+text('he.'+base+'.'+key,label+' · עברית',Object.assign({ph:phOf('he',base,key)},opt))+'</div><div class="en">'+text('en.'+base+'.'+key,label+' · English',Object.assign({ph:phOf('en',base,key)},opt,{ltr:true}))+'</div></div>';}
+function biItem(arrP,i,key,label,opt){opt=opt||{};return '<div class="bi"><div class="he">'+text(arrP+'.'+i+'.he.'+key,label+' · עברית',opt)+'</div><div class="en">'+text(arrP+'.'+i+'.en.'+key,label+' · English',Object.assign({},opt,{ltr:true}))+'</div></div>';}
+function sel(p,label,opts){var id='s'+Math.random().toString(36).slice(2),v=get(p);setTimeout(function(){var el=document.getElementById(id);if(el)el.onchange=function(){set(p,el.value);};});
+  return '<label class="f"><span>'+esc(label)+'</span><select id="'+id+'">'+opts.map(function(o){return '<option value="'+esc(o[0])+'"'+(String(v==null?'':v)===o[0]?' selected':'')+'>'+esc(o[1])+'</option>';}).join('')+'</select></label>';}
+function help(h){return '<div class="help">'+h+'</div>';}
+function ensure(p,def){if(get(p)==null){var ks=p.split('.'),o=data;for(var i=0;i<ks.length-1;i++){if(o[ks[i]]==null)o[ks[i]]={};o=o[ks[i]];}o[ks[ks.length-1]]=def;}return get(p);}
+function catOpts(){var a=Array.isArray(data.categories)&&data.categories.length?data.categories:DF().CATS;return a.filter(function(c){return c&&c.key;}).map(function(c){return [c.key,c.he||c.key];});}
+var DEFAULT_HINT='שדה ריק = הטקסט שמופיע כרגע באתר (מוצג באפור).';
+TABS.splice(3,0,['stories','סיפורי חתונה'],['video','סרטים']);
+TABS.splice(TABS.length-1,0,['packages','חבילות'],['faq','שאלות נפוצות'],['pages','עמודי שירות ואזורים'],['legal','נגישות ופרטיות'],['seo','SEO ומדידה']);
+SECTIONS.push(['video','סרטים (מוצג רק כשיש סרטון)'],['stories','סיפורי חתונה (מוצג רק כשיש סיפור מפורסם)'],['packages','חבילות (מוצג רק כשיש חבילה מוגדרת ומפורסמת)'],['faq','שאלות נפוצות']);
+(function(){
+var _main=R.main;R.main=function(){return _main()+card('כפתורים בסצנת המצלמה',help(DEFAULT_HINT)+bi('camera','skip','כפתור "דלג להמשך"'));};
+var _contact=R.contact;R.contact=function(){return _contact()+card('ביקורות בגוגל',help('<b>קישור לכתיבת ביקורת</b> הוא שדה "קישור ביקורות גוגל" למעלה (g.page). כאן מגדירים את הקישור ל<b>קריאת כל הביקורות</b>, שאליו מפנים תג הדירוג וכפתור "לקריאת כל הביקורות בגוגל".')
+  +'<div class="grid2">'+text('contact.reviewsUrl','קישור לקריאת כל הביקורות',{ltr:true})+text('contact.placeId','Google Place ID',{ltr:true})+'</div>');};
+var _svc=R.services;R.services=function(){return _svc()+card('קישור מכרטיסי השירות לעמוד ייעודי',(data.services||[]).map(function(s,i){return '<h3>'+esc((s.he&&s.he.kicker)||('שירות '+(i+1)))+'</h3><div class="grid2">'+sel('services.'+i+'.page','עמוד ייעודי',[['','ללא']].concat((data.pages||[]).map(function(p){return [p.slug+'/',(p.he&&p.he.nav)||p.slug];})))+'</div>'+biItem('services',i,'more','טקסט כפתור לעמוד',{ph:'לפרטים נוספים'});}).join(''));};
+})();
+R.main=(function(m){return function(){return m().replace(/<div class="card"><h2>פתיחה \(Hero\)<\/h2>[\s\S]*?(?=<div class="card"><h2>ציטוט)/,function(){return card('פתיחה (Hero)',help(DEFAULT_HINT)+bi('hero','kicker','כותרת קטנה')+bi('hero','title','כותרת ראשית')+bi('hero','text','טקסט פתיחה',{area:true})+bi('hero','cta1','כפתור ראשי (זהב)')+bi('hero','cta2','כפתור משני')+stats('hero.stats','מספרים'));});};})(R.main);
+R.gallery=function(){ensure('categories',JSON.parse(JSON.stringify(DF().CATS)));
+  var hiddenN=(data.portfolio||[]).filter(function(p){return p&&p.hidden;}).length;
+  return card('כותרות הגלריה',help(DEFAULT_HINT)+bi('portfolio','kicker','כותרת קטנה')+bi('portfolio','title','כותרת')+bi('portfolio','all','כפתור "הכל"')+bi('portfolio','more','כפתור "טעינת עוד"'))
+  +card('קטגוריות',help('קטגוריה בלי תמונות גלויות לא מוצגת באתר. המפתח (באנגלית) משמש בקישורים, למשל <code>#portfolio/weddings</code>.')+list('categories','קטגוריה',function(i){return '<div class="grid2">'+text('categories.'+i+'.key','מפתח (אנגלית, בלי רווחים)',{ltr:true})+'</div><div class="bi"><div>'+text('categories.'+i+'.he','שם בעברית')+'</div><div class="en">'+text('categories.'+i+'.en','English name',{ltr:true})+'</div></div>';},{key:'',he:'',en:''}))
+  +card('תמונות בגלריה',(hiddenN?help('👁 '+hiddenN+' תמונות מוסתרות מהאתר (מסומנות). תמונות שנוצרו בבינה מלאכותית מוסתרות כי הן לא צילום אמיתי של הסטודיו. אפשר להחליף אותן בצילום אמיתי ולבטל את ההסתרה.'):'')
+   +list('portfolio','תמונה',function(i,it){return (it&&it.note?'<div class="help" style="border-color:#c9a866">⚠️ '+esc(it.note)+'</div>':'')+image('portfolio.'+i+'.img','תמונה')+'<div class="grid2">'+sel('portfolio.'+i+'.cat','קטגוריה',catOpts())+toggle('portfolio.'+i+'.hidden','הסתרה מהאתר')+'</div>'+biItem('portfolio',i,'title','כותרת (משמשת גם כטקסט חלופי לנגישות)')+biItem('portfolio',i,'place','מקום (לא חובה)');},{img:'',cat:'weddings',he:{title:'',place:''},en:{title:'',place:''}}));};
+R.reviews=(function(m){return function(){return m().replace(/<div class="bi">(?:(?!<div class="bi">)[\s\S])*?he\.testimonials\.read[\s\S]*?<\/div><\/div><\/div>/,'')
+  .replace(/(<div class="card"><h2>כותרות<\/h2>)/,'$1'+help(DEFAULT_HINT)+bi('testimonials','readAll','כפתור "לקריאת כל הביקורות"')+bi('testimonials','write','כפתור "לכתיבת ביקורת"'));};})(R.reviews);
+R.booking=function(){
+  if(!data.booking||typeof data.booking!=='object')data.booking={};
+  var D=DF();
+  if(!Array.isArray(data.booking.types))data.booking.types=JSON.parse(JSON.stringify(D.BK_DEF.types||[]));
+  if(!Array.isArray(data.booking.biz))data.booking.biz=JSON.parse(JSON.stringify(D.BK_DEF.biz||[]));
+  if(!Array.isArray(data.booking.slots))data.booking.slots=(D.BK_DEF.slots||[]).slice();
+  var keys=Object.keys(D.BK_HE||{}).filter(function(k){return typeof D.BK_HE[k]==='string';});
+  return card('טופס "ספרו לנו מה תרצו לצלם"',help('הטופס מכין הודעה מסודרת בוואטסאפ ('+esc((data.contact&&data.contact.phone)||'')+'). הגולש צריך ללחוץ שליחה בוואטסאפ, ולכן הטופס לא מציג אישור כאילו הבקשה כבר נשלחה. '+DEFAULT_HINT))
+   +card('טקסטים בטופס','<details><summary style="cursor:pointer;color:var(--gold)">הצגת כל '+keys.length+' הטקסטים</summary>'+keys.map(function(k){var long=String(D.BK_HE[k]).length>70;return bi('booking',k,k,long?{area:true}:{});}).join('')+'</details>')
+   +card('סוגי אירוע פרטי (כפתורי בחירה)',list('booking.types','סוג אירוע',function(i){return '<div class="bi"><div>'+text('booking.types.'+i+'.he','שם בעברית')+'</div><div class="en">'+text('booking.types.'+i+'.en','English',{ltr:true})+'</div></div>';},{he:'',en:'',j:'private'}))
+   +card('שירותים לעסקים (כפתורי בחירה)',list('booking.biz','שירות',function(i){return '<div class="bi"><div>'+text('booking.biz.'+i+'.he','שם בעברית')+'</div><div class="en">'+text('booking.biz.'+i+'.en','English',{ltr:true})+'</div></div>';},{he:'',en:''}))
+   +card('שעות לשיחת ייעוץ','<p style="color:var(--mut);margin:0 0 10px">שעה אחת בכל שורה, למשל <code>10:00</code>.</p>'+text('booking.slots','שעות',{area:true,lines:true,ltr:true}));};
+R.stories=function(){ensure('stories',[]);
+  return card('סיפורי חתונה – כותרות',help(DEFAULT_HINT)+bi('stories','kicker','כותרת קטנה')+bi('stories','title','כותרת')+bi('stories','text','טקסט',{area:true}))
+  +card('סיפורים',help('סיפור מוצג באתר רק כשמסומן "פרסום" ויש לו תמונת שער וגלריה. כדאי לפרסם שמות רק באישור הזוג או המשפחה.')+list('stories','סיפור',function(i,it){var b='stories.'+i;
+    return (it&&it.note?'<div class="help">📝 '+esc(it.note)+'</div>':'')+'<div class="grid2">'+toggle(b+'.published','פרסום באתר')+text(b+'.id','מזהה לקישור (אנגלית)',{ltr:true})+text(b+'.date','תאריך (לא חובה)',{type:'date',ltr:true})+text(b+'.video','קישור לסרט (YouTube / Vimeo / MP4, לא חובה)',{ltr:true})+'</div>'
+     +image(b+'.cover','תמונת שער')+biItem('stories',i,'names','שמות')+biItem('stories',i,'location','מקום')+biItem('stories',i,'text','תיאור',{area:true})
+     +'<h3>גלריית הסיפור</h3><div class="grid2">'+list(b+'.gallery','תמונה',function(k){return image(b+'.gallery.'+k,'תמונה');},'')+'</div>';},
+    {id:'story-'+Date.now().toString(36),published:false,cover:'',date:'',video:'',gallery:[],he:{names:'',location:'',text:''},en:{names:'',location:'',text:''}}));};
+R.video=function(){ensure('videos',[]);
+  return card('סרטים – כותרות',help(DEFAULT_HINT)+bi('video','kicker','כותרת קטנה')+bi('video','title','כותרת')+bi('video','text','טקסט'))
+  +card('סרטונים',help('האזור מוסתר באתר עד שמוסיפים לפחות סרטון אחד. נתמכים קישורי YouTube (כולל Shorts), Vimeo וקובץ MP4. הסרטון נטען רק כשלוחצים, בלי צליל אוטומטי.')+list('videos','סרטון',function(i){var b='videos.'+i;
+    return '<div class="grid2">'+text(b+'.url','קישור לסרטון',{ltr:true})+sel(b+'.ratio','יחס',[['16:9','רוחבי 16:9'],['9:16','אנכי 9:16 (רילס)']])+toggle(b+'.hidden','הסתרה')+text(b+'.date','תאריך העלאה (לנתונים מובנים בגוגל)',{type:'date',ltr:true})+'</div>'
+     +image(b+'.poster','תמונת תצוגה (לא חובה ל-YouTube)')+biItem('videos',i,'title','כותרת')+biItem('videos',i,'desc','תיאור קצר');},{url:'',ratio:'16:9',poster:'',date:'',he:{title:'',desc:''},en:{title:'',desc:''}}));};
+R.packages=function(){ensure('packages',[]);
+  return card('חבילות – כותרות',help(DEFAULT_HINT)+bi('packages','kicker','כותרת קטנה')+bi('packages','title','כותרת')+bi('packages','text','טקסט')+bi('packages','cta','כפתור'))
+  +card('חבילות',help('חבילה מוצגת רק כשמסומן "פרסום" ויש לה שם ותוכן. המחיר מוסתר כברירת מחדל ומוצג רק אם מסמנים "הצגת מחיר".')+list('packages','חבילה',function(i){var b='packages.'+i;
+    return '<div class="grid2">'+toggle(b+'.published','פרסום באתר')+toggle(b+'.featured','סימון כ"מומלצת"')+toggle(b+'.showPrice','הצגת מחיר')+text(b+'.price','מחיר (למשל ₪7,900)')+'</div>'
+     +biItem('packages',i,'name','שם החבילה')+biItem('packages',i,'tagline','משפט קצר')+'<div class="bi"><div>'+text(b+'.he.items','מה כלול · עברית (שורה = פריט)',{area:true,lines:true})+'</div><div class="en">'+text(b+'.en.items','Included · English (one per line)',{area:true,lines:true,ltr:true})+'</div></div>'
+     +biItem('packages',i,'duration','משך צילום')+biItem('packages',i,'photographers','צלמים')+biItem('packages',i,'video','וידאו')+biItem('packages',i,'album','אלבום')+biItem('packages',i,'extras','תוספות');},
+    {key:'',published:false,featured:false,showPrice:false,price:'',he:{name:'',tagline:'',items:[]},en:{name:'',tagline:'',items:[]}}));};
+R.faq=function(){ensure('faq',[]);
+  return card('שאלות נפוצות – כותרות',help(DEFAULT_HINT)+bi('faq','kicker','כותרת קטנה')+bi('faq','title','כותרת')+bi('faq','more','קישור לוואטסאפ בסוף'))
+  +card('שאלות ותשובות',help('התשובות נכתבו בלי להתחייב לזמנים, מחירים או תנאים. כדאי לעבור עליהן ולעדכן לפי מה שנכון לסטודיו. השאלות נכנסות גם לנתונים המובנים של גוגל.')+list('faq','שאלה',function(i){return toggle('faq.'+i+'.hidden','הסתרה')+biItem('faq',i,'q','שאלה')+biItem('faq',i,'a','תשובה',{area:true});},{he:{q:'',a:''},en:{q:'',a:''}}));};
+function secList(b,l){return list(b+'.'+l+'.sections',l==='he'?'פסקה (עברית)':'Section (English)',function(k){return text(b+'.'+l+'.sections.'+k+'.h',l==='he'?'כותרת':'Heading',l==='en'?{ltr:true}:{})+text(b+'.'+l+'.sections.'+k+'.p',l==='he'?'טקסט':'Text',l==='en'?{area:true,ltr:true}:{area:true});},{h:'',p:''});}
+R.pages=function(){ensure('pages',[]);
+  return card('עמודי שירות ועמודים מקומיים',help('כל עמוד מקבל כתובת משלו, למשל <code>…/wedding-photographer-haifa/</code>. שינוי טקסטים כאן מופיע לגולשים מיד אחרי פרסום. כותרת ה-SEO, התיאור וקובץ ה-sitemap בקוד העמוד מתעדכנים כשמריצים את <code>node tools/build_pages.js</code> במאגר. עמוד חדש מחייב הרצה כזו כדי שהכתובת שלו תהיה קיימת.'))
+  +card('עמודים',list('pages','עמוד',function(i,it){var b='pages.'+i;
+    return '<div class="grid2">'+text(b+'.slug','כתובת (אנגלית, מקפים)',{ltr:true})+sel(b+'.j','סוג טופס',[['private','פרטי / אירועים'],['business','עסקים'],['lesson','שיעורי צילום']])+toggle(b+'.footer','קישור בתחתית האתר')+toggle(b+'.hidden','הסתרה')+'</div>'
+     +'<label class="f"><span>קטגוריות לגלריה בעמוד (מפתחות מופרדים בפסיק)</span><input dir="ltr" value="'+esc((it&&it.cats||[]).join(', '))+'" data-cats="'+i+'"></label>'
+     +biItem('pages',i,'nav','שם קצר (לקישורים)')+biItem('pages',i,'title','כותרת SEO (עד כ-60 תווים)')+biItem('pages',i,'description','תיאור SEO (עד כ-155 תווים)',{area:true})
+     +biItem('pages',i,'kicker','כותרת קטנה')+biItem('pages',i,'h1','כותרת ראשית (H1)')+biItem('pages',i,'intro','פתיח',{area:true})+biItem('pages',i,'cta','כפתור')+biItem('pages',i,'wa','פתיחת הודעת וואטסאפ')
+     +'<div class="bi"><div>'+secList(b,'he')+'</div><div class="en">'+secList(b,'en')+'</div></div>';},
+    {slug:'',type:'local',j:'private',cats:[],footer:true,he:{nav:'',title:'',description:'',h1:'',kicker:'',intro:'',sections:[],cta:'',wa:''},en:{nav:'',title:'',description:'',h1:'',kicker:'',intro:'',sections:[],cta:'',wa:''}}));};
+R.legal=function(){ensure('legal',{});
+  return ['accessibility','privacy'].map(function(k){ensure('legal.'+k,{updated:'',he:{title:'',description:'',sections:[]},en:{title:'',description:'',sections:[]}});var b='legal.'+k,o=get(b);
+    return card(k==='accessibility'?'הצהרת נגישות':'מדיניות פרטיות',(o.note?help('📝 '+esc(o.note)):'')+text(b+'.updated','תאריך עדכון אחרון',{type:'date',ltr:true})
+      +'<div class="bi"><div>'+text(b+'.he.title','כותרת')+text(b+'.he.description','תיאור לגוגל',{area:true})+'</div><div class="en">'+text(b+'.en.title','Title',{ltr:true})+text(b+'.en.description','Description',{area:true,ltr:true})+'</div></div>'
+      +'<div class="bi"><div>'+secList(b,'he')+'</div><div class="en">'+secList(b,'en')+'</div></div>');}).join('');};
+R.seo=function(){ensure('seo',{});ensure('analytics',{ga4:'',pixel:'',consent:true});
+  return card('SEO',help('כתובת האתר משמשת לקישורים קנוניים, ל-sitemap ולתמונת השיתוף. כשעוברים לדומיין משלכם, מעדכנים כאן ומריצים את <code>node tools/build_pages.js</code>.')
+    +'<div class="grid2">'+text('seo.siteUrl','כתובת האתר המלאה',{ltr:true})+text('seo.gscVerification','קוד אימות Google Search Console (meta, לא חובה)',{ltr:true})+'</div>'+image('seo.ogImage','תמונת שיתוף (1200×630)'))
+  +card('מדידה (Google Analytics 4 / Meta Pixel)',help('כבוי עד שמזינים מזהה. גם אז המדידה מופעלת רק אחרי שהגולש מאשר בהודעת ההסכמה. לא נשלחים שמות, טלפונים או מיילים. לחיצה על וואטסאפ נמדדת כלחיצה בלבד, לא כהזמנה.')
+    +'<div class="grid2">'+text('analytics.ga4','מזהה GA4 (G-XXXXXXX)',{ltr:true})+text('analytics.pixel','מזהה Meta Pixel (מספר)',{ltr:true})+toggle('analytics.consent','לבקש הסכמה לפני מדידה (מומלץ מאוד)')+'</div>');};
+document.addEventListener('input',function(e){var el=e.target;if(!el||!el.dataset||el.dataset.cats==null)return;set('pages.'+el.dataset.cats+'.cats',el.value.split(',').map(function(s){return s.trim();}).filter(Boolean));});
 function hideNote(){var n=$('#draftNote');if(n)n.hidden=true;}
 function render(){
   $('#tabs').innerHTML=TABS.map(function(t){return '<button data-tab="'+t[0]+'" class="'+(t[0]===tab?'on':'')+'">'+t[1]+'</button>';}).join('');
