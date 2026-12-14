@@ -25,7 +25,7 @@
   },
   "media": {
     "hero": "assets/portfolio/ziv-hero-garden-bw.jpg",
-    "about": "assets/portfolio/about-ziv.jpg",
+    "about": "assets/portfolio/about-ziv-2.jpg",
     "evf": "assets/portfolio/ziv-bat-mitzvah-fountain.jpg",
     "manifesto": "assets/portfolio/ziv-wedding-mirror-bw.jpg",
     "logoLight": "assets/img/logo-light.png",
@@ -33,7 +33,7 @@
     "icon": "assets/img/icon-light.png",
     "pos": {
       "hero": "56% 35%",
-      "about": "50% 15%",
+      "about": "50% 0%",
       "evf": "50% 25%",
       "manifesto": "45% 35%"
     }
@@ -247,7 +247,7 @@
       "pos": "50% 40%"
     },
     {
-      "img": "assets/portfolio/step-shoot.jpg",
+      "img": "assets/portfolio/ziv-bat-mitzvah-bts.jpg",
       "he": {
         "title": "תכנון וקונספט",
         "text": "שיחת היכרות, לוח זמנים, לוקיישנים ורשימת הרגעים שאסור לפספס. לעסקים: מסר, קהל וסגנון תוכן."
