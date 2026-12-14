@@ -184,18 +184,6 @@
       }
     },
     {
-      "img": "assets/portfolio/ziv-portrait-studio-1.jpg",
-      "cat": "portrait",
-      "he": {
-        "title": "פורטרט סטודיו",
-        "place": ""
-      },
-      "en": {
-        "title": "Studio portrait",
-        "place": ""
-      }
-    },
-    {
       "img": "assets/portfolio/ziv-wedding-garden-embrace.jpg",
       "cat": "weddings",
       "he": {
@@ -256,18 +244,6 @@
       }
     },
     {
-      "img": "assets/portfolio/ziv-bat-mitzvah-terrace.jpg",
-      "cat": "mitzvah",
-      "he": {
-        "title": "בת מצווה על המרפסת",
-        "place": ""
-      },
-      "en": {
-        "title": "Bat Mitzvah on the terrace",
-        "place": ""
-      }
-    },
-    {
       "img": "assets/portfolio/ziv-wedding-veil-kiss.jpg",
       "cat": "weddings",
       "he": {
@@ -280,18 +256,6 @@
       }
     },
     {
-      "img": "assets/portfolio/ziv-mitzvah-field-embrace.jpg",
-      "cat": "mitzvah",
-      "he": {
-        "title": "חיבוק בשדה",
-        "place": ""
-      },
-      "en": {
-        "title": "An embrace in the field",
-        "place": ""
-      }
-    },
-    {
       "img": "assets/portfolio/ziv-couple-underwater.jpg",
       "cat": "couples",
       "he": {
@@ -300,18 +264,6 @@
       },
       "en": {
         "title": "Underwater couple session",
-        "place": ""
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-portrait-studio-2.jpg",
-      "cat": "portrait",
-      "he": {
-        "title": "פורטרט סטודיו",
-        "place": ""
-      },
-      "en": {
-        "title": "Studio portrait",
         "place": ""
       }
     },
@@ -365,18 +317,6 @@
       }
     },
     {
-      "img": "assets/portfolio/ziv-bar-mitzvah-bw-dog.jpg",
-      "cat": "mitzvah",
-      "he": {
-        "title": "פורטרט בשחור-לבן",
-        "place": ""
-      },
-      "en": {
-        "title": "Black & white portrait",
-        "place": ""
-      }
-    },
-    {
       "img": "assets/portfolio/ziv-wedding-garden-arch.jpg",
       "cat": "weddings",
       "he": {
@@ -413,18 +353,6 @@
       }
     },
     {
-      "img": "assets/portfolio/ziv-mitzvah-evening-white.jpg",
-      "cat": "mitzvah",
-      "he": {
-        "title": "בלבן, באור הערב",
-        "place": ""
-      },
-      "en": {
-        "title": "In white, in the evening light",
-        "place": ""
-      }
-    },
-    {
       "img": "assets/portfolio/ziv-bat-mitzvah-flower-wall.jpg",
       "cat": "mitzvah",
       "he": {
@@ -449,18 +377,6 @@
       }
     },
     {
-      "img": "assets/portfolio/ziv-bar-mitzvah-portrait-white.jpg",
-      "cat": "portrait",
-      "he": {
-        "title": "פורטרט בחולצה לבנה",
-        "place": ""
-      },
-      "en": {
-        "title": "Portrait in a white shirt",
-        "place": ""
-      }
-    },
-    {
       "img": "assets/portfolio/ziv-wedding-bride-portrait.jpg",
       "cat": "weddings",
       "he": {
@@ -469,18 +385,6 @@
       },
       "en": {
         "title": "Bridal portrait",
-        "place": ""
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-mitzvah-orchard-walk.jpg",
-      "cat": "mitzvah",
-      "he": {
-        "title": "הליכה בין העצים",
-        "place": ""
-      },
-      "en": {
-        "title": "A walk among the trees",
         "place": ""
       }
     },
@@ -543,18 +447,6 @@
       },
       "en": {
         "title": "Bat Mitzvah by the sea",
-        "place": ""
-      }
-    },
-    {
-      "img": "assets/portfolio/ziv-portrait-studio-4.jpg",
-      "cat": "portrait",
-      "he": {
-        "title": "פורטרט סטודיו",
-        "place": ""
-      },
-      "en": {
-        "title": "Studio portrait",
         "place": ""
       }
     },
