@@ -184,19 +184,6 @@
    }
   },
   {
-   "img": "assets/portfolio/ziv-bat-mitzvah-fountain.jpg",
-   "cat": "mitzvah",
-   "he": {
-    "title": "בת מצווה ליד המזרקה",
-    "place": "חיפה"
-   },
-   "en": {
-    "title": "Bat Mitzvah by the fountain",
-    "place": "Haifa"
-   },
-   "pos": "50% 25%"
-  },
-  {
    "img": "assets/portfolio/ziv-wedding-garden-embrace.jpg",
    "cat": "weddings",
    "he": {
@@ -389,6 +376,19 @@
     "place": "Krayot"
    },
    "pos": "90% 40%"
+  },
+  {
+   "img": "assets/portfolio/ziv-bat-mitzvah-fountain.jpg",
+   "cat": "mitzvah",
+   "he": {
+    "title": "בת מצווה ליד המזרקה",
+    "place": "חיפה"
+   },
+   "en": {
+    "title": "Bat Mitzvah by the fountain",
+    "place": "Haifa"
+   },
+   "pos": "50% 25%"
   },
   {
    "img": "assets/portfolio/ziv-product-sunglasses.jpg",
