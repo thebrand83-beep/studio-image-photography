@@ -439,18 +439,6 @@
       }
     },
     {
-      "img": "assets/portfolio/ziv-bat-mitzvah-sea.jpg",
-      "cat": "mitzvah",
-      "he": {
-        "title": "בת מצווה בחוף הים",
-        "place": ""
-      },
-      "en": {
-        "title": "Bat Mitzvah by the sea",
-        "place": ""
-      }
-    },
-    {
       "img": "assets/portfolio/brit-family.jpg",
       "cat": "brit",
       "he": {
@@ -545,6 +533,20 @@
         "title": "Plated dish photography",
         "place": ""
       }
+    },
+    {
+      "img": "assets/portfolio/upload-1797258838586-1.jpg",
+      "cat": "portrait",
+      "he": {
+        "title": "בסטודיו",
+        "place": ""
+      },
+      "en": {
+        "title": "In Studio",
+        "place": ""
+      },
+      "hidden": false,
+      "temp": false
     }
   ],
   "process": [
