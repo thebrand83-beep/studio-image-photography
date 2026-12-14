@@ -87,7 +87,9 @@ html[lang=he] .quote blockquote{font-style:normal;font-weight:300}
 .about{padding:140px 0;background:var(--cream)}
 .about .wrap{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:center}
 .about-img{position:relative}
-.about-img img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 15%}
+/* v10: About photo shown whole, at its own natural aspect ratio (no cropping), whatever photo is set */
+.about-img{width:fit-content;max-width:100%;justify-self:center}
+.about-img img{width:auto;height:auto;max-width:100%;max-height:min(760px,82vh);object-fit:contain;aspect-ratio:auto}
 .about-img::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:1px solid var(--gold);z-index:-1}
 html[dir=rtl] .about-img::before{inset:22px 22px -22px -22px}
 .about h2{margin:14px 0 26px}
@@ -277,6 +279,7 @@ html.sip-preview .hdr nav.open{top:calc(var(--pbb,calc(var(--pbh) + env(safe-are
 .hdr .lang{margin-inline-start:auto}}
 @media (max-width:900px){
 .svc-grid,.about .wrap,.mf .wrap{grid-template-columns:1fr}.about .wrap{gap:60px}
+.about-img{margin-inline:auto}.about-img img{max-height:min(820px,85vh)}
 .pf{grid-auto-columns:78%}
 .steps::before,.step::after{display:none}.step{grid-template-columns:1fr;gap:24px}.step:nth-child(even) .step-media{order:0}
 .cred{grid-template-columns:repeat(2,1fr)}
