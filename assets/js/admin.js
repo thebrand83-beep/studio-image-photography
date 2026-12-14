@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-var KEY_DRAFT='sip_draft_v1',KEY_GH='sip_gh_v1';
+var KEY_DRAFT='sip_draft_v1',KEY_GH='sip_gh_v1',KEY_BASE='sip_draft_base_v1',KEY_ARCHIVE='sip_draft_archive_v1';
 var BKD={"slots": ["10:00", "11:00", "12:00", "14:00", "16:00", "18:00", "19:30", "20:30"], "types": [{"he": "חתונה", "en": "Wedding"}, {"he": "בר/בת מצווה", "en": "Bar / Bat Mitzvah"}, {"he": "צילום סושיאל ותדמית לעסקים", "en": "Business & Social Media"}, {"he": "ברית/בריתה", "en": "Brit / Naming"}, {"he": "אירוע עסקי", "en": "Corporate Event"}, {"he": "יום הולדת", "en": "Birthday"}, {"he": "שיעור / קורס צילום", "en": "Photography Lesson / Course"}, {"he": "אחר", "en": "Other"}], "he": {"kicker": "קביעת פגישה", "title": "ספרו לנו על האירוע שלכם", "text": "מלאו את הפרטים, והבקשה תישלח אלינו ישירות בוואטסאפ. נחזור אליכם בהקדם עם זמינות והצעה מותאמת אישית. בלי התחייבות.", "heroCta": "קביעת פגישה", "step1": "פרטים אישיים", "step2": "פרטי האירוע", "step3": "פגישת ייעוץ", "step3hint": "לא חובה – אפשר לבחור מועד נוח לשיחת היכרות", "name": "שם מלא", "namePh": "הכניסו את השם המלא", "phone": "טלפון", "phonePh": "050-000-0000", "email": "אימייל", "emailPh": "your@email.com", "optional": "לא חובה", "eventType": "סוג אירוע", "eventDate": "תאריך האירוע", "consultDate": "תאריך פגישת ייעוץ", "consultTime": "שעת פגישת ייעוץ", "timeHint": "בחרו שעה נוחה · לחיצה נוספת מבטלת", "location": "מיקום האירוע", "locationPh": "חיפה / קריות / אולם...", "guests": "מספר אורחים משוער", "guestsPh": "לדוגמה 250", "notes": "הערות נוספות", "notesPh": "ספרו לנו על האירוע שלכם...", "summary": "סיכום הבקשה", "summaryEmpty": "הפרטים שתבחרו יופיעו כאן", "sumEvent": "אירוע", "sumConsult": "פגישת ייעוץ", "send": "שלחו בקשה בוואטסאפ", "note": "בלחיצה ייפתח וואטסאפ עם הבקשה מסודרת – נשאר רק ללחוץ שליחה.", "doneTitle": "הבקשה שלכם מוכנה!", "doneText": "אם וואטסאפ לא נפתח אוטומטית, לחצו על \"פתיחה בוואטסאפ\". אפשר גם לשלוח את הבקשה במייל או להעתיק את הפרטים.", "openWa": "פתיחה בוואטסאפ", "mail": "שליחה במייל", "copy": "העתקת פרטי הבקשה", "copied": "✓ הפרטים הועתקו", "copyFail": "לא הצלחנו להעתיק – אפשר לסמן ולהעתיק ידנית", "fixErrors": "נא להשלים את השדות המסומנים", "errName": "נא להזין שם מלא", "errPhone": "נא להזין מספר טלפון", "errPhoneBad": "מספר הטלפון לא נראה תקין", "errEmail": "כתובת האימייל לא תקינה", "errType": "נא לבחור סוג אירוע", "errDate": "נא לבחור את תאריך האירוע", "errPast": "התאריך כבר עבר – נא לבחור תאריך עתידי", "msgHeader": "שלום זיו, אשמח לקבוע פגישת ייעוץ / צילום דרך האתר:", "mailSubject": "בקשת פגישה מהאתר"}, "en": {"kicker": "Book a Meeting", "title": "Tell us about your event", "text": "Fill in the details and your request will be sent straight to us on WhatsApp. We'll get back to you soon with availability and a tailored offer. No obligation.", "heroCta": "Book a Meeting", "step1": "Your details", "step2": "Event details", "step3": "Consultation", "step3hint": "Optional – pick a convenient time for a first conversation", "name": "Full Name", "namePh": "Enter your full name", "phone": "Phone", "phonePh": "050-000-0000", "email": "Email", "emailPh": "your@email.com", "optional": "optional", "eventType": "Event Type", "eventDate": "Event Date", "consultDate": "Consultation Date", "consultTime": "Consultation Time", "timeHint": "Choose a convenient time · tap again to clear", "location": "Event Location", "locationPh": "Haifa / Krayot / venue...", "guests": "Estimated Guests", "guestsPh": "e.g. 250", "notes": "Additional Notes", "notesPh": "Tell us about your event...", "summary": "Booking Summary", "summaryEmpty": "Your selections will appear here", "sumEvent": "Event", "sumConsult": "Consultation", "send": "Send Booking Request via WhatsApp", "note": "WhatsApp will open with your request neatly filled in – just press send.", "doneTitle": "Your request is ready!", "doneText": "If WhatsApp didn't open automatically, tap \"Open in WhatsApp\". You can also send the request by email or copy the details.", "openWa": "Open in WhatsApp", "mail": "Send by Email", "copy": "Copy Request Details", "copied": "✓ Details copied", "copyFail": "Couldn't copy – please select and copy manually", "fixErrors": "Please complete the highlighted fields", "errName": "Please enter your full name", "errPhone": "Please enter your phone number", "errPhoneBad": "This phone number doesn't look valid", "errEmail": "This email address isn't valid", "errType": "Please choose an event type", "errDate": "Please choose the event date", "errPast": "This date has passed – please choose a future date", "msgHeader": "Hello Ziv, I would like to book a consultation / photography meeting via the website:", "mailSubject": "Booking request from the website"}};
 var data=null,orig=null,tab=localStorage.getItem('sip_admin_tab')||'design';
 var gh=Object.assign({owner:'thebrand83-beep',repo:'studio-image-photography',branch:'main',token:''},JSON.parse(localStorage.getItem(KEY_GH)||'{}'));
@@ -9,12 +9,33 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return
 function toast(m,ms){var t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(function(){t.style.display='none';},ms||3200);}
 function get(p){return p.split('.').reduce(function(o,k){return o==null?o:o[k];},data);}
 function set(p,v){var ks=p.split('.'),o=data;for(var i=0;i<ks.length-1;i++){if(o[ks[i]]==null)o[ks[i]]={};o=o[ks[i]];}o[ks[ks.length-1]]=v;save();}
-var saveT;function saveNow(){clearTimeout(saveT);if(!data)return;try{localStorage.setItem(KEY_DRAFT,JSON.stringify(data));}catch(e){toast('⚠️ הזיכרון של הדפדפן מלא – כדאי לפרסם עכשיו או להקטין תמונות',6000);}}
+var saveT;function saveNow(){clearTimeout(saveT);if(!data)return;try{if(orig&&JSON.stringify(data)===JSON.stringify(orig)){clearDraft();return;}localStorage.setItem(KEY_DRAFT,JSON.stringify(data));if(orig)localStorage.setItem(KEY_BASE,JSON.stringify(orig));}catch(e){toast('⚠️ הזיכרון של הדפדפן מלא – כדאי לפרסם עכשיו או להקטין תמונות',6000);}}
 function save(){clearTimeout(saveT);saveT=setTimeout(saveNow,250);}
+function clearDraft(){localStorage.removeItem(KEY_DRAFT);localStorage.removeItem(KEY_BASE);}
+function imagePaths(o,out){out=out||[];if(typeof o==='string'){if(/^(assets\/|\.\/|\/)/.test(o)||/\.(jpe?g|png|webp|gif|avif|svg)$/i.test(o)){if(o.indexOf('data:')!==0&&out.indexOf(o)<0)out.push(o);}}else if(o&&typeof o==='object'){for(var k in o)imagePaths(o[k],out);}return out;}
+function missingImages(o){var paths=imagePaths(o);return Promise.all(paths.map(function(pth){return new Promise(function(res){if(/^(https?:)?\/\//.test(pth)){res(null);return;}var im=new Image();im.onload=function(){res(null);};im.onerror=function(){res(pth);};im.src=pth;});})).then(function(r){return r.filter(Boolean);});}
+function showNote(html,mode){var n=$('#draftNote');if(!n)return;n.innerHTML=html;n.hidden=false;n.dataset.mode=mode||'';wireNote();}
+function noteRestored(){showNote('<span>📝 טיוטה שטרם פורסמה שוחזרה – השינויים שלכם נשמרו.</span><button class="sm" id="draftDiscard" type="button">ביטול הטיוטה (חזרה לגרסה שבאתר)</button><button class="sm x" id="draftHide" type="button" aria-label="סגירת ההודעה">×</button>','restored');}
+function noteStale(why){showNote('<span>⚠️ נמצאה טיוטה ישנה שנשמרה בדפדפן לפני עדכון של האתר ('+esc(why)+'). כדי לא להחזיר בטעות תוכן ישן, מוצג כאן התוכן שמפורסם כרגע באתר. הטיוטה הישנה נשמרה בצד ולא נמחקה.</span><button class="sm" id="draftOldShow" type="button">הצגת הטיוטה הישנה</button><button class="sm dng" id="draftOldDelete" type="button">מחיקת הטיוטה הישנה</button><button class="sm x" id="draftHide" type="button" aria-label="סגירת ההודעה">×</button>','stale');}
+function noteArchive(){var a=localStorage.getItem(KEY_ARCHIVE);if(!a)return;showNote('<span>📦 שמורה בצד טיוטה ישנה מהדפדפן הזה.</span><button class="sm" id="draftOldShow" type="button">הצגת הטיוטה הישנה</button><button class="sm dng" id="draftOldDelete" type="button">מחיקת הטיוטה הישנה</button><button class="sm x" id="draftHide" type="button" aria-label="סגירת ההודעה">×</button>','archive');}
+function discardDraft(){if(!confirm('לבטל את כל השינויים שלא פורסמו ולחזור לגרסה שבאתר?'))return;clearDraft();data=JSON.parse(JSON.stringify(orig));hideNote();render();toast('הטיוטה בוטלה');noteArchive();}
+function wireNote(){
+  var h=$('#draftHide');if(h)h.onclick=hideNote;
+  var d=$('#draftDiscard');if(d)d.onclick=discardDraft;
+  var s=$('#draftOldShow');if(s)s.onclick=function(){var a=localStorage.getItem(KEY_ARCHIVE);if(!a)return;if(!confirm('להציג את הטיוטה הישנה? היא עלולה להכיל תמונות ותוכן שכבר הוחלפו באתר. שום דבר לא יפורסם עד שתלחצו "שמור ופרסם".'))return;try{data=JSON.parse(a);}catch(e){toast('הטיוטה הישנה פגומה');return;}localStorage.removeItem(KEY_ARCHIVE);localStorage.setItem(KEY_DRAFT,JSON.stringify(data));localStorage.setItem(KEY_BASE,JSON.stringify(orig));render();noteRestored();toast('הטיוטה הישנה נטענה לעריכה (לא פורסמה)');};
+  var x=$('#draftOldDelete');if(x)x.onclick=function(){if(!confirm('למחוק את הטיוטה הישנה שנשמרה בצד?'))return;localStorage.removeItem(KEY_ARCHIVE);hideNote();toast('הטיוטה הישנה נמחקה');};
+}
 function load(){
-  fetch('data/site-content.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){orig=j;var d=localStorage.getItem(KEY_DRAFT);data=d?JSON.parse(d):JSON.parse(JSON.stringify(j));render();
-    var restored=false;try{restored=!!d&&JSON.stringify(JSON.parse(d))!==JSON.stringify(j);}catch(e){}
-    if(restored){var n=$('#draftNote');if(n)n.hidden=false;}})
+  fetch('data/site-content.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){orig=j;
+    var d=localStorage.getItem(KEY_DRAFT),draft=null;try{draft=d?JSON.parse(d):null;}catch(e){draft=null;}
+    if(!draft||JSON.stringify(draft)===JSON.stringify(j)){if(d)clearDraft();data=JSON.parse(JSON.stringify(j));render();noteArchive();return;}
+    var base=localStorage.getItem(KEY_BASE),baseObj=null;try{baseObj=base?JSON.parse(base):null;}catch(e){}
+    function keep(){data=draft;render();noteRestored();}
+    function stale(why){try{localStorage.setItem(KEY_ARCHIVE,JSON.stringify(draft));}catch(e){}clearDraft();data=JSON.parse(JSON.stringify(j));render();noteStale(why);}
+    if(baseObj){if(JSON.stringify(baseObj)===JSON.stringify(j))keep();else stale('האתר עודכן מאז שהטיוטה נשמרה');return;}
+    /* legacy draft without a recorded base: stale if it points at images that no longer exist on the site */
+    missingImages(draft).then(function(miss){if(miss.length)stale(miss.length+' תמונות מהטיוטה כבר לא קיימות באתר');else{localStorage.setItem(KEY_BASE,JSON.stringify(j));keep();}});
+  })
   .catch(function(){toast('שגיאה בטעינת התוכן');});
 }
 /* ---------- field builders ---------- */
@@ -28,18 +49,23 @@ function color(p,label){var id='c'+Math.random().toString(36).slice(2);setTimeou
   return '<label class="f"><span>'+esc(label)+'</span><div class="col"><input type="color" id="'+id+'" value="'+esc(get(p))+'"><input id="'+id+'t" value="'+esc(get(p))+'" dir="ltr"></div></label>';}
 function toggle(p,label){var id='t'+Math.random().toString(36).slice(2);setTimeout(function(){document.getElementById(id).onchange=function(e){set(p,e.target.checked);};});return '<label class="tog"><input type="checkbox" id="'+id+'"'+(get(p)!==false?' checked':'')+'> '+esc(label)+'</label>';}
 function image(p,label){var id='i'+Math.random().toString(36).slice(2);
-  setTimeout(function(){var f=document.getElementById(id+'f'),u=document.getElementById(id+'u');
-    f.onchange=function(){var file=f.files[0];if(!file)return;compress(file,function(d){set(p,d);document.getElementById(id+'p').src=d;u.value='(תמונה חדשה – תועלה בפרסום)';toast('✓ התמונה נוספה ודוחסה');});};
-    u.oninput=function(){if(u.value&&u.value.indexOf('(')!==0){set(p,u.value);document.getElementById(id+'p').src=u.value;}};});
-  var v=get(p)||'';return '<div class="f"><span>'+esc(label)+'</span><div class="img"><img id="'+id+'p" src="'+esc(v)+'" alt=""><div class="c"><input type="file" accept="image/*" id="'+id+'f"><input id="'+id+'u" dir="ltr" value="'+esc(v.indexOf('data:')===0?'(תמונה חדשה – תועלה בפרסום)':v)+'" placeholder="assets/portfolio/..."></div></div>'+focal(p)+'</div>';}
+  setTimeout(function(){var f=document.getElementById(id+'f'),u=document.getElementById(id+'u'),pv=document.getElementById(id+'p');
+    f.onchange=function(){var file=f.files[0];if(!file)return;var local=null;try{local=URL.createObjectURL(file);pv.src=local;pv.classList.remove('bad');}catch(e){}
+      compress(file,function(dd){set(p,dd);pv.src=dd;u.value='(תמונה חדשה – תועלה בפרסום)';toast('✓ התמונה נוספה ודוחסה');if(local)setTimeout(function(){URL.revokeObjectURL(local);},5000);},
+      function(){toast('⚠️ לא הצלחנו לקרוא את הקובץ הזה. נסו לשמור אותו כ-JPG או PNG ולנסות שוב',6000);});};
+    u.onchange=function(){var val=u.value.trim();if(val&&val.indexOf('(')!==0){set(p,val);pv.src=val;}};});
+  var v=get(p)||'';return '<div class="f"><span>'+esc(label)+'</span><div class="img"><img id="'+id+'p" src="'+esc(v)+'" alt="" decoding="async"><div class="c"><input type="file" accept="image/*,.heic,.heif" id="'+id+'f"><input id="'+id+'u" dir="ltr" value="'+esc(v.indexOf('data:')===0?'(תמונה חדשה – תועלה בפרסום)':v)+'" placeholder="assets/portfolio/..."></div></div>'+focal(p)+'</div>';}
 function posPath(p){if(/\.img$/.test(p))return p.replace(/\.img$/,'.pos');var m=p.match(/^media\.(hero|about|evf|manifesto)$/);return m?'media.pos.'+m[1]:null;}
 var FOCAL=[['','אוטומטי (מרכז)'],['50% 0%','למעלה'],['50% 15%','מרכז-עליון'],['50% 30%','שליש עליון'],['50% 50%','מרכז'],['50% 80%','למטה'],['20% 30%','שמאל-עליון'],['80% 30%','ימין-עליון']];
 function focal(p){var pp=posPath(p);if(!pp)return '';var id='fp'+Math.random().toString(36).slice(2),v=get(pp)||'';
   setTimeout(function(){var el=document.getElementById(id);if(!el)return;el.onchange=function(){set(pp,el.value);var im=el.closest('.f').querySelector('.img img');if(im)im.style.objectPosition=el.value||'';toast('✓ מיקוד התמונה עודכן');};var im=el.closest('.f').querySelector('.img img');if(im&&v)im.style.objectPosition=v;});
   var opts=FOCAL.slice();if(v&&!FOCAL.some(function(o){return o[0]===v;}))opts.push([v,'מותאם: '+v]);
   return '<label class="f focal"><span>מיקוד תמונה (כדי שראשים ופנים לא ייחתכו)</span><select id="'+id+'">'+opts.map(function(o){return '<option value="'+esc(o[0])+'"'+(o[0]===v?' selected':'')+'>'+esc(o[1])+'</option>';}).join('')+'</select></label>';}
-function compress(file,cb){var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var max=2000,w=im.width,h=im.height,s=Math.min(1,max/Math.max(w,h));var c=document.createElement('canvas');c.width=Math.round(w*s);c.height=Math.round(h*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
-  var d=c.toDataURL('image/webp',.82);if(d.indexOf('data:image/webp')!==0)d=c.toDataURL('image/jpeg',.84);cb(d);};im.src=r.result;};r.readAsDataURL(file);}
+function compress(file,cb,fail){var r=new FileReader();r.onerror=function(){fail&&fail();};r.onload=function(){var im=new Image();im.onerror=function(){fail&&fail();};im.onload=function(){try{var max=2000,w=im.naturalWidth||im.width,h=im.naturalHeight||im.height,sc=Math.min(1,max/Math.max(w,h));var c=document.createElement('canvas');c.width=Math.round(w*sc);c.height=Math.round(h*sc);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+  var d=c.toDataURL('image/webp',.82);if(d.indexOf('data:image/webp')!==0)d=c.toDataURL('image/jpeg',.84);if(d.length<100)throw new Error('empty');cb(d);}catch(e){fail&&fail();}};im.src=r.result;};r.readAsDataURL(file);}
+/* thumbnail fallback: a missing image gets a clear label instead of a blank black box */
+document.addEventListener('error',function(e){var im=e.target;if(!im||im.tagName!=='IMG'||!im.closest||!im.closest('.img'))return;im.classList.add('bad');var box=im.parentNode;if(box&&!box.querySelector('.img-miss')){var m=document.createElement('span');m.className='img-miss';m.textContent='הקובץ לא נמצא';box.appendChild(m);}},true);
+document.addEventListener('load',function(e){var im=e.target;if(!im||im.tagName!=='IMG'||!im.closest||!im.closest('.img'))return;im.classList.remove('bad');var m=im.parentNode&&im.parentNode.querySelector('.img-miss');if(m)m.remove();},true);
 function list(arrP,title,itemFn,tpl){var arr=get(arrP)||[];
   var h=arr.map(function(it,i){return '<div class="item"><div class="item-h"><b>'+esc(title)+' '+(i+1)+'</b><button class="sm" data-mv="'+arrP+'|'+i+'|-1">▲</button><button class="sm" data-mv="'+arrP+'|'+i+'|1">▼</button><button class="sm dng" data-del="'+arrP+'|'+i+'">מחיקה</button></div>'+itemFn(i,it)+'</div>';}).join('');
   return h+'<button data-add="'+arrP+'" data-tpl="'+esc(JSON.stringify(tpl))+'">+ הוספת '+esc(title)+'</button>';}
@@ -98,8 +124,6 @@ publish:function(){return card('חיבור ל-GitHub','<div class="help"><b>הג
   +card('גיבוי ושחזור','<div style="display:flex;gap:10px;flex-wrap:wrap"><button id="exp">⬇ ייצוא JSON</button><label class="b">⬆ ייבוא JSON<input type="file" accept="application/json" id="imp" hidden></label><button id="revert">ביטול טיוטה (חזרה לגרסה שבאתר)</button><button class="dng" id="reset">איפוס לברירת המחדל</button></div>');}
 };
 function hideNote(){var n=$('#draftNote');if(n)n.hidden=true;}
-var _dh=$('#draftHide');if(_dh)_dh.onclick=hideNote;
-var _dd=$('#draftDiscard');if(_dd)_dd.onclick=function(){if(!confirm('לבטל את כל השינויים שלא פורסמו ולחזור לגרסה שבאתר?'))return;localStorage.removeItem(KEY_DRAFT);data=JSON.parse(JSON.stringify(orig));hideNote();render();toast('הטיוטה בוטלה');};
 function render(){
   $('#tabs').innerHTML=TABS.map(function(t){return '<button data-tab="'+t[0]+'" class="'+(t[0]===tab?'on':'')+'">'+t[1]+'</button>';}).join('');
   $('#main').innerHTML=R[tab]();
@@ -118,7 +142,7 @@ function wire(){
     $('#publish2').onclick=publish;
     $('#exp').onclick=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='site-content-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();};
     $('#imp').onchange=function(e){var f=e.target.files[0];if(!f)return;f.text().then(function(t){data=JSON.parse(t);save();render();toast('✓ יובא');}).catch(function(){toast('קובץ לא תקין');});};
-    $('#revert').onclick=function(){if(!confirm('לבטל את כל השינויים שלא פורסמו?'))return;localStorage.removeItem(KEY_DRAFT);data=JSON.parse(JSON.stringify(orig));hideNote();render();toast('הטיוטה בוטלה');};
+    $('#revert').onclick=function(){if(!confirm('לבטל את כל השינויים שלא פורסמו?'))return;clearDraft();data=JSON.parse(JSON.stringify(orig));hideNote();render();toast('הטיוטה בוטלה');};
     $('#reset').onclick=function(){if(!confirm('לאפס לתוכן ברירת המחדל המקורי?'))return;fetch('data/default-content.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){data=j;save();render();toast('אופס לברירת המחדל (עדיין צריך לפרסם)');});};}
 }
 /* ---------- GitHub ---------- */
@@ -136,7 +160,7 @@ function publish(){
   ups.forEach(function(u,i){chain=chain.then(function(){L('מעלה תמונה '+(i+1)+'/'+ups.length+'…');return api('PUT',u.path,{message:'Admin: upload '+u.path,content:u.b64,branch:gh.branch});});});
   chain.then(function(){L('שומר תוכן…');return api('GET','data/site-content.json?ref='+gh.branch).catch(function(){return {};});})
   .then(function(cur){return api('PUT','data/site-content.json',{message:'Admin: update site content',content:b64utf8(JSON.stringify(copy,null,2)),branch:gh.branch,sha:cur.sha});})
-  .then(function(){data=copy;orig=JSON.parse(JSON.stringify(copy));clearTimeout(saveT);localStorage.removeItem(KEY_DRAFT);hideNote();L('✓ פורסם! האתר יתעדכן תוך 1–2 דקות.');render();})
+  .then(function(){data=copy;orig=JSON.parse(JSON.stringify(copy));clearTimeout(saveT);clearDraft();hideNote();L('✓ פורסם! האתר יתעדכן תוך 1–2 דקות.');render();})
   .catch(function(e){L('✗ שגיאה: '+e.message);});
 }
 $('#publish').onclick=publish;
